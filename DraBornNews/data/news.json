@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-11-29T19:05:08.875253Z",
+  "generatedAt": "2026-11-30T01:14:46.516251Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "d0c51b79b3cf79b313",
+      "title": "Açlık Oyunları serisi yeni filmi Hasatta Gündoğumu ile tekrar zirvede",
+      "summary": "Ana seriyi tamamladıktan sonra hikâyenin geçmişine uzanan filmlerle sinemalardaki yolculuğunu sürdüren Açlık Oyunları serisi, kısa süre önce çıkan Hasatta Gündoğumu ile yeniden zirvede.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/aclik-oyunlari-serisi-yeni-filmiyle-tekrar-zirvede--213543",
+      "publishedAt": "2026-11-29T19:30:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/213543/1200x675aclik-oyunlari-serisi-yeni-filmiyle-tekrar-zirvede.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "3a3a93ba17b07d8922",
       "title": "HMD'den yapay zekalı ucuz Android telefon",
@@ -287,30 +299,6 @@
       "publishedAt": "2026-11-29T07:30:00Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/213518/1200x675intel-razor-lake-s-yeni-iddia-12-p-core-ve-120-mb-onbellek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "83f6645f729d9a6717",
-      "title": "Epic Games'in yeni ücretsiz oyunları belli oldu: İşte bu haftanın oyunları",
-      "summary": "Epic Games Store'un yeni ücretsiz oyunları belli oldu. 3 Aralık 10 Aralık tarihleri arasında bir oyun ücretsiz olarak kütüphaneye eklenebilecek. İşte detaylar.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/epic-games-in-yeni-ucretsiz-oyunlari-belli-oldu-bu-hafta-ne-var--213515",
-      "publishedAt": "2026-11-29T06:30:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/213515/1200x675epic-games-in-yeni-ucretsiz-oyunlari-belli-oldu-bu-hafta-ne-var.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "fc0f6e55777c136b5e",
-      "title": "Ünlü yönetmen, yeni filmini yapay zekâ aracı Seedance 2.0 ile yapıyor",
-      "summary": "Yapay zekâ araçları artık ünlü yönetmenlerin bile film yapacağı seviyeye ulaşmış durumda. Nitekim bu hafta bir yönetmen daha yeni filmini yapay zekâ ile yapacağını duyurdu.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/unlu-yonetmen-yapay-zeka-araci-seedance-2-0-ile-film-hazirliyor--213524",
-      "publishedAt": "2026-11-28T20:30:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/213524/1200x675unlu-yonetmen-yapay-zeka-araci-seedance-2-0-ile-film-hazirliyor.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-10-27T16:01:38Z",
       "category": "Yapay Zeka",
       "image": "https://blogs.microsoft.com/wp-content/uploads/2026/10/OMB-FY27Q1-Image-1-FINAL.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "62377f17395c9d4ef1",
+      "title": "Introducing a Voluntary Exit Offer",
+      "summary": "Amy Coleman, Executive Vice President and Chief People Officer, shared the below communication with Microsoft employees today. Today, we’re introducing a new Voluntary Exit Offer (VEO) to eligible employees within participating organizations. This offer gives eligible employees who may be considering a future outside the company a new choice to make that transition now with...",
+      "source": "Microsoft Blog",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/10/26/introducing-a-voluntary-exit-offer/",
+      "publishedAt": "2026-10-26T15:33:56Z",
+      "category": "Teknoloji",
+      "image": "",
       "language": "en",
       "editorial": false
     }
