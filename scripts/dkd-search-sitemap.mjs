@@ -10,10 +10,10 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://www.draborneagle.com';
 const directories = [
   '', 'DogancanKartal', 'Hakkimizda', 'Support', 'DraBornGames',
-  'DraBornGames/LastMile', 'DraBornGames/shifterror', 'DraBornGarage',
+  'DraBornGames/LastMile', 'DraBornGames/shifterror', 'DraBornQuiz', 'DraBornGarage',
   'DraBornGate', 'DraBornLand/Office', 'DraBornNews', 'DraBornOdds',
   'DraBornOdds/App', 'DraBornPark', 'DraBornPortal', 'DraBornPortal/App',
-  'DraBornSeries', 'DraBornStyle', 'DraBornBuy', 'DraBornZikir', 'draborngo',
+  'DraBornSeries', 'DraBornStyle', 'DraBornBuy', 'DraBornZikir', 'DraBornAPK', 'draborngo',
   'DraBornStudio', 'DraBornStudio/Coconut-app', 'DraBornStudio/Banana-edits', 'DraBornStudio/clipboard-app'
 ];
 const sitemapPath = resolve(root, 'sitemap.xml');
@@ -27,9 +27,23 @@ try {
   if (existsSync(shallow)) boundaries = new Set(readFileSync(shallow, 'utf8').trim().split(/\s+/));
 } catch { /* Exported source archives may not include .git. */ }
 
-const pageHead = html => html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? '';
-const canonical = html => pageHead(html).match(/<link\b(?=[^>]*\brel=["']canonical["'])[^>]*\bhref=["']([^"']+)["']/i)?.[1];
-const noindex = html => /<meta\b(?=[^>]*\bname=["'](?:robots|googlebot)["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)[^>]*>/i.test(pageHead(html));
+const excludesIndexing = directive => /\b(?:noindex|none)\b/i.test(directive);
+
+function assertIndexablePage(html, url) {
+  const head = html.match(/<head\b[^>]*>([\s\S]*?)<\/head>/i)?.[1] ?? '';
+  const canonicals = [...head.matchAll(/<link\b(?=[^>]*\srel\s*=\s*["']canonical["'])[^>]*\shref\s*=\s*["']([^"']+)["']/gi)];
+  if (canonicals.length !== 1 || canonicals[0][1] !== url) {
+    throw new Error(`Expected one self-referencing canonical: ${url}`);
+  }
+  const robots = [...head.matchAll(/<meta\b(?=[^>]*\sname\s*=\s*["'](?:robots|googlebot)["'])[^>]*\scontent\s*=\s*["']([^"']*)["']/gi)];
+  if (robots.some(([, directive]) => excludesIndexing(directive))) {
+    throw new Error(`Sitemap page forbids indexing: ${url}`);
+  }
+  if (/<meta\b(?=[^>]*\shttp-equiv\s*=\s*["']refresh["'])(?=[^>]*\scontent\s*=\s*["'][^"']*;\s*url\s*=)/i.test(head)) {
+    throw new Error(`Sitemap page uses a refresh redirect: ${url}`);
+  }
+  dkdAssertStructuredData(html, url);
+}
 
 function modifiedAt(sources, url) {
   try {
@@ -49,10 +63,7 @@ const entries = directories.map(directory => {
   const url = `${origin}/${directory ? directory + '/' : ''}`;
   const file = directory ? `${directory}/index.html` : 'index.html';
   if (!existsSync(resolve(root, file))) throw new Error(`Missing public page: ${file}`);
-  const html = readFileSync(resolve(root, file), 'utf8');
-  dkdAssertStructuredData(html, file);
-  if (noindex(html)) throw new Error(`Sitemap page is noindex: ${url}`);
-  if (canonical(html) !== url) throw new Error(`Canonical mismatch: ${file}: ${canonical(html)} != ${url}`);
+  assertIndexablePage(readFileSync(resolve(root, file), 'utf8'), url);
   const sources = directory ? [directory] : ['index.html', 'DraBornPS/index.html', 'DraBornPS/js', 'DraBornPS/css', 'DraBornPS/games'];
   return { url, lastmod: modifiedAt(sources, url) };
 });
@@ -74,10 +85,8 @@ if (process.argv.includes('--check-live')) {
     for (let entry; (entry = queue.shift());) {
       const response = await fetch(entry.url, { signal: AbortSignal.timeout(25000), redirect: 'manual' });
       if (response.status !== 200) throw new Error(`${entry.url}: HTTP ${response.status}`);
-      if (/noindex/i.test(response.headers.get('x-robots-tag') ?? '')) throw new Error(`${entry.url}: HTTP noindex`);
-      const html = await response.text();
-      dkdAssertStructuredData(html, entry.url);
-      if (noindex(html) || canonical(html) !== entry.url) throw new Error(`${entry.url}: live canonical/indexing mismatch`);
+      if (excludesIndexing(response.headers.get('x-robots-tag') ?? '')) throw new Error(`${entry.url}: HTTP indexing excluded`);
+      assertIndexablePage(await response.text(), entry.url);
       console.log(`200 indexable ${entry.url}`);
     }
   }));

@@ -49,11 +49,11 @@ const dkdWebsite = {
 const dkdCoreMetadata = new Map([
   [dkdHome, {
     title: 'Doğancan Kartal | DrabornEagle Resmî Web Sitesi',
-    description: 'Doğancan Kartal (Dogancan Kartal), DrabornEagle kurucusu, oyun geliştirici ve oyun tasarımcısı. Oyunları, Android ve web projeleri, resmî sosyal hesapları.'
+    description: 'Doğancan Kartal’ın (Dogancan Kartal) resmî web sitesi DrabornEagle. Geliştirdiği oyunları, Android uygulamalarını, web projelerini ve resmî hesaplarını keşfet.'
   }],
   [dkdProfile, {
-    title: 'Doğancan Kartal (DrabornEagle) | Kurucu Profili',
-    description: 'Doğancan Kartal (Dogancan Kartal): DrabornEagle kurucusu, oyun geliştirici ve oyun tasarımcısı. Biyografisi, projeleri ve resmî sosyal medya hesapları.'
+    title: 'Doğancan Kartal (DrabornEagle) | Oyun Geliştirici ve Kurucu',
+    description: 'DrabornEagle kurucusu Doğancan Kartal (Dogancan Kartal). Biyografisi, geliştirdiği oyunlar, Android ve web projeleri, resmî sosyal medya hesapları.'
   }],
   [`${dkdHome}Hakkimizda/`, {
     title: 'DrabornEagle Hakkında | Doğancan Kartal ve Projeleri',
@@ -64,6 +64,10 @@ const dkdEncode = dkdValue => dkdValue.replaceAll('&', '&amp;').replaceAll('"', 
 const dkdDecode = dkdValue => dkdValue.replace(/&#(x[0-9a-f]+|\d+);/gi, (_, dkdCode) => String.fromCodePoint(dkdCode[0].toLowerCase() === 'x' ? parseInt(dkdCode.slice(1), 16) : +dkdCode))
   .replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&apos;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
 const dkdJson = dkdValue => JSON.stringify(dkdValue).replaceAll('<', '\\u003c');
+const dkdAlternateFiles = new Map([
+  [dkdHome, 'DraBornPS/index.html'],
+  [`${dkdHome}DraBornQuiz/`, 'DraBornQuiz/play.html']
+]);
 
 export function dkdApplyIdentity(dkdHtml, dkdUrl) {
   const dkdHeadMatch = dkdHtml.match(/<head\b[^>]*>[\s\S]*?<\/head>/i);
@@ -129,7 +133,8 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   for (const dkdUrl of dkdUrls) {
     if (new URL(dkdUrl).origin !== new URL(dkdHome).origin) throw new Error(`Unexpected sitemap origin: ${dkdUrl}`);
     const dkdFiles = [resolve(dkdRoot, `.${new URL(dkdUrl).pathname}index.html`)];
-    if (dkdUrl === dkdHome) dkdFiles.push(resolve(dkdRoot, 'DraBornPS/index.html'));
+    const dkdAlternateFile = dkdAlternateFiles.get(dkdUrl);
+    if (dkdAlternateFile) dkdFiles.push(resolve(dkdRoot, dkdAlternateFile));
     for (const dkdFile of dkdFiles) {
       const dkdOriginal = readFileSync(dkdFile, 'utf8');
       const dkdUpdated = dkdApplyIdentity(dkdOriginal, dkdUrl);
@@ -140,7 +145,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
       }
     }
   }
-  console.log(`${dkdUrls.length} canonical public pages plus homepage alias: official identity ${process.argv.includes('--check') ? 'verified' : `synchronized (${dkdChanged} changed)`}.`);
+  console.log(`${dkdUrls.length} canonical public pages and their alternate entry points: official identity ${process.argv.includes('--check') ? 'verified' : `synchronized (${dkdChanged} changed)`}.`);
   if (process.argv.includes('--check-live')) {
     const dkdQueue = [...dkdUrls];
     await Promise.all(Array.from({ length: 4 }, async () => {
