@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-05T00:04:57.758840Z",
+  "generatedAt": "2026-12-05T07:27:50.380069Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "c7a7fc834c747eb946",
+      "title": "Amazon Luna Aralık 2026 ücretsiz oyunları açıklandı",
+      "summary": "Amazon Prime abonelerine Aralık 2026'da sunulacak ücretsiz oyunlar belli oldu. Bu ay Amazon Luna kütüphanesine farklı türlerden 6 oyun ekleniyor. İşte Aralık ayının ücretsiz oyunları.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/amazon-luna-aralik-2026-ucretsiz-oyunlari-aciklandi--213786",
+      "publishedAt": "2026-12-05T06:30:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/213786/1200x675amazon-luna-aralik-2026-ucretsiz-oyunlari-aciklandi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "6ac2d19b18e57c6714",
       "title": "Survival Machine Arrives on XBOX: How We Built a Base on Wheels",
@@ -611,18 +623,6 @@
       "publishedAt": "2026-12-04T13:16:00Z",
       "category": "Donanım",
       "image": "https://www.donanimhaber.com/images/images/haber/213736/1200x675cin-in-teknoloji-devleri-nvidia-ya-sirtini-donuyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f119b3863ea8997f23",
-      "title": "OpenAI Dots ajanlarını ChatGPT Plus abonelerine açıyor",
-      "summary": "OpenAI, Dot yapay zeka ajanını ChatGPT Plus abonelerine sunuyor. Kullanıcılar artık alışverişten rezervasyona, e-posta yönetiminden toplantılara kadar birçok görevi yapay zekaya devredebilecek.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/openai-dots-ajanlarini-chatgpt-plus-abonelerine-aciyor--213728",
-      "publishedAt": "2026-12-04T12:32:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/213728/1200x675openai-dots-ajanlarini-chatgpt-plus-abonelerine-aciyor.jpg",
       "language": "tr",
       "editorial": false
     },
