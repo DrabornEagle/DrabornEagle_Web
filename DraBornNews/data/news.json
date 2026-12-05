@@ -1,7 +1,211 @@
 {
-  "generatedAt": "2026-12-05T07:27:50.380069Z",
+  "generatedAt": "2026-12-05T16:30:14.154141Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "9f5c6a148687af8861",
+      "title": "Amazon, Samsung'un HBM4 bellek çipleri için harekete geçti",
+      "summary": "Amazon, 2027 yılında piyasaya sürülmesi planlanan Trainium4 yapay zeka hızlandırıcısı için Samsung ve SK Hynix ile bellek tedariğine yönelik görüşmeler yürütüyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti--213808",
+      "publishedAt": "2026-12-05T16:00:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/213808/1200x675amazon-samsung-un-hbm4-bellek-cipleri-icin-harekete-gecti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "140626d5bf227f58ed",
+      "title": "Çin'den askeri dengeleri değiştirecek teknoloji: Uydu silahıyla füzeyi vurmayı denedi",
+      "summary": "Çin, yörüngedeki bir uydudan fırlattığı mühimmatla Dünya'dan ateşlenen bir füzeyi vurmayı denedi. Teknoloji, başarılı olması halinde savaşın geleceğini değiştirebilecek nitelikte.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cin-yorungedeki-uydu-silahiyla-fuzeyi-vurmayi-denedi--213797",
+      "publishedAt": "2026-12-05T15:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213797/1200x675cin-yorungedeki-uydu-silahiyla-fuzeyi-vurmayi-denedi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "9d5f1d3a3fefdd33ee",
+      "title": "Samsung Galaxy S27 serisinin batarya özellikleri ortaya çıktı",
+      "summary": "Samsung Galaxy S27 serisinde silikon-karbon batarya teknolojisini yalnızca Pro ve Ultra modellerinde kullanabilir. Yeni sızıntılar, dört modelin pil kapasitesini ve şarj hızlarını ortaya koyuyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti--213806",
+      "publishedAt": "2026-12-05T15:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213806/1200x675samsung-galaxy-s27-serisinin-batarya-ozellikleri-ortaya-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "53d5841be8067fe1c3",
+      "title": "En iyi TCL televizyon önerileri: QLED, QD-Mini LED, Google TV modelleri",
+      "summary": "TCL, dünyanın en çok satan televizyon markaları arasında ve uygun fiyatlıdan üst seviye premiuma kadar birçok kaliteli TV üretiyor. Peki, TCL en iyi modeli hangisi? İşte TCL televizyon tavsiyeleri:",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/en-iyi-tcl-televizyon-onerileri-tcl-tv-fiyatlari--213697",
+      "publishedAt": "2026-12-05T14:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213697/1200x675en-iyi-tcl-televizyon-onerileri-tcl-tv-fiyatlari.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e8deb96220c1a29758",
+      "title": "Lazerle 1 metrelik kaya delindi: Jeotermal enerjide devrim yaratabilir",
+      "summary": "Terrawave isimli girişim, lazer teknolojisiyle 1 metre kalınlığındaki kayayı delmeyi başardı. Maliyetleri 20 kata kadar düşürmeyi vadeden yeni teknoloji, jeotermal enerjide devrim yaratabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/jeotermal-enerjide-yeni-umut-lazerle-delme-teknolojisi--213791",
+      "publishedAt": "2026-12-05T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213791/1200x675jeotermal-enerjide-yeni-umut-lazerle-delme-teknolojisi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "66f962b5896c646adb",
+      "title": "Ford Aralık 2026 Fiyat Listesi",
+      "summary": "Ford Aralık 2026 fiyat listesi açıklandı. Capri, Explorer, Puma, Puma Gen-E, Kuga modellerinin güncel fiyatları Webtekno'da!",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/ford-aralik-2026-fiyat-listesi-h230030.html",
+      "publishedAt": "2026-12-05T13:32:09Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/699589/699589-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "75d829495d3f4edf0a",
+      "title": "WhatsApp kullanıcı adları için güvenliği artırıyor",
+      "summary": "WhatsApp, kullanıcıların 6 karakterden oluşan kullanıcı adı anahtarı belirlemesine ve alfanümerik biçime geçmesine olanak tanıyacak. Bu güncelleme, yabancıların WhatsApp'tan yazmasını zorlaştıracak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/whatsapp-kullanici-adlari-icin-guvenligi-artiriyor--213783",
+      "publishedAt": "2026-12-05T13:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213783/1200x675whatsapp-kullanici-adlari-icin-guvenligi-artiriyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "5a4377e1e4d3f7dd96",
+      "title": "Bilim insanları ışığın zamanda geriye yansımasını ilk kez gözlemledi",
+      "summary": "Bİlim insanları, Işığın yalnızca fiziksel yüzeylerden değil, zamanda oluşturulan sınırlardan da yansıyabildiği öne süren 70 yıllık teoriyi ilk kaz kanıtladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bilim-insanlari-isigin-zamanda-geriye-yansimasini-ilk-kez-gozleml--213785",
+      "publishedAt": "2026-12-05T13:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213785/1200x675bilim-insanlari-isigin-zamanda-geriye-yansimasini-ilk-kez-gozleml.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "94c75b84043c481509",
+      "title": "Volvo 2026 Aralık Fiyat Listesi",
+      "summary": "Volvo Aralık 2026 fiyat listesi açıklandı. EX30, EX40, XC60, XC90, ES90 ve diğer modellerin güncel fiyatlarını, hibrit ve elektrikli versiyon seçeneklerini inceliyoruz.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/volvo-aralik-2026-fiyat-listesi-h230029.html",
+      "publishedAt": "2026-12-05T12:45:55Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/700117/700117-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "1f7095e8c8bd79cad6",
+      "title": "Android 18'in ilk beta sürümünü yayınladı: Beklenenden erken geldi",
+      "summary": "Android 17'nin ilk betasını şubat ayında yayınlayan Google, Android 18 için beklemeyi tercih etmedi. İlk beta sürümü şimdiden erişime açılırken yeni Android sürümünün ilk özellikleri de ortaya çıktı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/android-18-in-ilk-beta-surumu-yayinlandi-iste-gelen-yenilikler--213793",
+      "publishedAt": "2026-12-05T12:00:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/213793/1200x675android-18-in-ilk-beta-surumu-yayinlandi-iste-gelen-yenilikler.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e8cab5b1f94074502b",
+      "title": "Oynanabilir LEGO PlayStation 1 kiti geliştirildi",
+      "summary": "LEGO PlayStation 1 setine sahip olanlar için oyun oynama sırası geldi. BrickStation modülü setin içerisine çalışır halde bir PS1 emülatörü entegre ediyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/brickstation-tanitildi-iste-ozellikleri-ve-fiyati--213802",
+      "publishedAt": "2026-12-05T11:30:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/213802/1200x675brickstation-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "a4d7b58b3eff36dc3d",
+      "title": "Bitcoin sıfırlanmaya doğru mu gidiyor? 41 bin dolar da geldi",
+      "summary": "Tarihin en büyük çöküşlerinden birisine imza atan Bitcoin fiyatı sadece iki ayda yüzde 50 civarında düşüş yaşarken FTX dönemini neredeyse unutturmak üzere.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bitcoin-dibin-dibini-gordu--213801",
+      "publishedAt": "2026-12-05T10:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213801/1200x675bitcoin-dibin-dibini-gordu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "b2d207b4834c926562",
+      "title": "Samsung'un Android 18 ve One UI 10 alacak cihazları ortaya çıktı",
+      "summary": "Samsung'un Android 18 tabanlı One UI 10 güncellemesini alması beklenen Galaxy cihazları ortaya çıktı. Listede Galaxy S, Z, A ve Tab serilerinden çok sayıda model bulunuyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti--213800",
+      "publishedAt": "2026-12-05T10:00:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/213800/1200x675samsung-un-android-18-ve-one-ui-10-alacak-cihazlari-ortaya-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "02175fc46975239444",
+      "title": "ŞOK marketler LG QNED akıllı televizyonlar satıyor",
+      "summary": "5 Aralık ŞOK aktüel teknoloji ürünleri arasında LG markasına ait 4K QNED ekranlı akıllı televizyonlar ve Kärcher markasına ait tamir ekipmanları yer alıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/5-aralik-sok-aktuel-katalogunda-neler-var--213794",
+      "publishedAt": "2026-12-05T09:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213794/1200x6755-aralik-sok-aktuel-katalogunda-neler-var.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "90aef5a3683fe6bdae",
+      "title": "7,7 milyon TL'lik Ford! Yeni Chery Tiggo 8 Plus | Oto Gündem",
+      "summary": "Oto Gündem’in yeni bölümünde 7,7 milyon TL’lik Ford Ranger Raptor’u, Fiat Fastback’in sıfır yıldız tartışmasını, yeni Chery Tiggo 8 Plus’ı ve Türkiye’nin en çok satan elektriklilerini konuşuyoruz.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/7-7-milyon-tl-lik-ford-yeni-chery-tiggo-8-plus-oto-gundem--213789",
+      "publishedAt": "2026-12-05T09:01:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213789/1200x6757-7-milyon-tl-lik-ford-yeni-chery-tiggo-8-plus-oto-gundem.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "33554afabdd59bab34",
+      "title": "Qualcomm'dan telefonlar için özel yapay zekâ çipi geliyor: Tarih belli oldu",
+      "summary": "Qualcomm, Mart 2027'deki MWC etkinliğinde telefon ve tabletler için özel bir yapay zekâ yardımcı işlemcisi tanıtacak. Çip, cihaz içi yapay zekâ işlemlerine odaklanacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/qualcomm-dan-telefonlar-icin-ozel-yapay-zek-cipi-geliyor--213788",
+      "publishedAt": "2026-12-05T08:30:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/213788/1200x675qualcomm-dan-telefonlar-icin-ozel-yapay-zek-cipi-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "9bcfd638a004fa6587",
+      "title": "AMD, DLSS 5 rakibi nöral işleme teknolojisi geliştiriyor: FSR desteği genişleyecek",
+      "summary": "AMD, nöral işleme teknolojisi üzerinde çalıştığını doğruladı. Şirket ayrıca FSR desteğini yeni ve önceki nesil ekran kartlarına genişletmeyi planlıyor; ancak modeller henüz açıklanmadı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/amd-dlss-5-rakibi-noral-isleme-teknolojisi-gelistiriyor--213787",
+      "publishedAt": "2026-12-05T07:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/213787/1200x675amd-dlss-5-rakibi-noral-isleme-teknolojisi-gelistiriyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "c7a7fc834c747eb946",
       "title": "Amazon Luna Aralık 2026 ücretsiz oyunları açıklandı",
@@ -111,42 +315,6 @@
       "editorial": false
     },
     {
-      "id": "820d76472ce4a1462c",
-      "title": "YMTC, NAND üretiminde SK hynix’i geride bırakmaya hazırlanıyor",
-      "summary": "Çinli YMTC, NAND Flash üretim kapasitesini ikiye katlayarak 2027'nin son çeyreğinde SK hynix'i geride bırakabilir. Üretim dengelerinin değişebileceği öngörülüyor",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ymtc-nand-uretiminde-sk-hynix-i-geride-birakmaya-hazirlaniyor--213761",
-      "publishedAt": "2026-12-04T17:56:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213761/1200x675ymtc-nand-uretiminde-sk-hynix-i-geride-birakmaya-hazirlaniyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "2a53e680c82e017b85",
-      "title": "Sony'nin yeni adaptörü, kablolu kulaklıklara yüksek kaliteli ses vadediyor",
-      "summary": "Sony, pahalı bir müzik çalara ihtiyaç duymadan yüksek kaliteli ses deneyimi yaşamak isteyenler için yeni DAC adaptörünü duyurdu. UAB-C200, 384 kHz/32-bit PCM desteği ve kompakt tasarımıyla geliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/sony-yuksek-kaliteli-ses-deneyimi-sunan-dac-adaptorunu-tanitti--213755",
-      "publishedAt": "2026-12-04T17:35:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213755/1200x675sony-yuksek-kaliteli-ses-deneyimi-sunan-dac-adaptorunu-tanitti.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "aa6b6b8c67a9530501",
-      "title": "Microsoft doğruladı: Eski sürücü Windows 11'i açılmaz hale getiriyor",
-      "summary": "Microsoft, Windows 11'in bazı sürümlerinde açılış döngüsüne yol açan PxHlpa64.sys sürücüsünü doğruladı. Sorun, eski CD/DVD yazma yazılımlarından kaynaklanabiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/microsoft-dogruladi-eski-surucu-windows-11-i-bozuyor--213767",
-      "publishedAt": "2026-12-04T17:14:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213767/1200x675microsoft-dogruladi-eski-surucu-windows-11-i-bozuyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "ec1a237638738ebb72",
       "title": "Chery Fiyat Listesi - Aralık 2026",
       "summary": "Chery Aralık 2026 fiyat listesi açıklandı. TIGGO8 ve TIGGO7 modellerinin güncel fiyatlarını inceliyoruz.",
@@ -207,54 +375,6 @@
       "editorial": false
     },
     {
-      "id": "8a44ffc5a603c33e02",
-      "title": "Bayraktar TB3'ten yeni başarı: 10 bin uçuş saatini aştı",
-      "summary": "Bayraktar TB3, 10 bin uçuş saatini aşarak önemli bir kilometre taşına ulaştı. Kısa pistli gemilerden kalkış ve iniş yapabilen SİHA, farklı mühimmatlarla görev yapabiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/bayraktar-tb3-ten-yeni-basari-10-bin-ucus-saatini--213780",
-      "publishedAt": "2026-12-04T16:52:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213780/1200x675bayraktar-tb3-ten-yeni-basari-10-bin-ucus-saatini.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "1b4bbfeef226b93069",
-      "title": "Sony yenilenmiş PlayStation 5 satışına başladı: İşte fiyatlar",
-      "summary": "GTA 6 rüzgarı ve Noel döneminin yarattığı yoğun talep nedeniyle sıfır PlayStation 5 bulmak zorlaşırken, Sony ABD'de sertifikalı yenilenmiş PS5 Slim konsollarını avantajlı fiyatlarla ön siparişe açtı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/sony-yenilenmis-playstation-5-satisina-basladi-iste-fiyatlar--213779",
-      "publishedAt": "2026-12-04T16:31:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/213779/1200x675sony-yenilenmis-playstation-5-satisina-basladi-iste-fiyatlar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "62f07c06ec3df6ebbc",
-      "title": "Rekabet Kurumu'ndan vize şirketine soruşturma: Rekabetin önü açılabilir",
-      "summary": "Vize randevularında yaşanan sorunların ardından Rekabet Kurumu'ndan VFS'ye soruşturma geldi. Sektörde rekabetin artırılması ve vatandaşların daha uygun fiyatlarla hizmet alması amaçlanıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/rekabet-kurumu-ndan-vize-sirketine-sorusturma-rekabetin-onu-acil--213782",
-      "publishedAt": "2026-12-04T16:10:43Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213782/1200x675rekabet-kurumu-ndan-vize-sirketine-sorusturma-rekabetin-onu-acil.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ee07fd22a5ff3252b0",
-      "title": "GTA 6'da gizli bölge keşfedildi: DLC geliyor olabilir",
-      "summary": "GTA 6'da normalde üçüncü şahıs bakış açısıyla erişilemeyen bir şehir bölgesi keşfedildi. New York'a benzetilen, detaylarıyla dikkat çekici bölge, Liberty City DLC’si söylentilerini körükledi.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/gta-6-da-gizli-bolge-kesfedildi-dlc-geliyor-olabilir--213777",
-      "publishedAt": "2026-12-04T16:10:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213777/1200x675gta-6-da-gizli-bolge-kesfedildi-dlc-geliyor-olabilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "ad04fbaba3c0a16bb8",
       "title": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
       "summary": "Hey everyone! We just dropped a fresh update for Marvel’s Wolverine that brings exciting features to the game, including a new Suit, Nightmare Trials, The Death of Wolverine mode, expanded combat updates, and Quality-of-Life improvements. These inclusions follow recent updates to Senses based on player feedback, including visibility toggles to Scent Trails, Audio Cues, and",
@@ -276,18 +396,6 @@
       "category": "Oyun",
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Image-1-2030c2b8c16f8b1d6ec5-1024x576.jpg",
       "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "8602c0f69bb82c686b",
-      "title": "Nvidia çiplerinin İran'ın ABD üslerine yönelik saldırılarında rol aldığı ortaya çıktı",
-      "summary": "Nvidia'nın A800 çipleri, İran'ın ABD üslerini hedef almak için kullandığı öne sürülen Çin yapımı uydu sisteminin yapay zeka modelini eğitmekte kullanıldı. CEO Jensen Huang iddialara yanıt verdi.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/nvidia-cipleri-iran-in-abd-ye-yonelik-saldirilarinda-rol-aldi--213773",
-      "publishedAt": "2026-12-04T15:49:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/213773/1200x675nvidia-cipleri-iran-in-abd-ye-yonelik-saldirilarinda-rol-aldi.jpg",
-      "language": "tr",
       "editorial": false
     },
     {
@@ -375,18 +483,6 @@
       "editorial": false
     },
     {
-      "id": "c3b849f9f5682891a0",
-      "title": "Galaxy S27 serisinin Avrupa fiyatları ve çıkış tarihi sızdırıldı: Fiyatlar artıyor",
-      "summary": "Samsung Galaxy S27 serisinin Avrupa fiyatlarına ilişkin yeni bir sızıntı ortaya çıktı. 200 euroya kadar daha yüksek fiyattan çıkacak olan modeller Şubat ayında piyasaya sürülebilir.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/galaxy-s27-serisinin-avrupa-fiyatlari-ve-cikis-tarihi-sizdirildi--213774",
-      "publishedAt": "2026-12-04T15:05:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213774/1200x675galaxy-s27-serisinin-avrupa-fiyatlari-ve-cikis-tarihi-sizdirildi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "23676e56b68a1e7689",
       "title": "Google, Yapay Zekâyla 3D Oyun Yapmayı Sağlayan Pillowfort Aracını Tanıttı",
       "summary": "Google'ın Gemini 4 destekli yeni yapay zekâ aracı Pillowfort, ekran çizimleri ve metin komutlarıyla 2B ve 3B oyunlar geliştirmenizi sağlıyor.",
@@ -435,18 +531,6 @@
       "editorial": false
     },
     {
-      "id": "d0a98f498af328dfd5",
-      "title": "Telefon Tavsiyeleri - Aralık 2026",
-      "summary": "Telefon tavsiyeleri serisinde çeşitli fiyatlar ve niteliklerde telefon önerilerinde bulunuyoruz.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/telefon-tavsiyeleri--213711",
-      "publishedAt": "2026-12-04T15:00:50Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/213711/1200x675telefon-tavsiyeleri.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "72cd336982f9158ef4",
       "title": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
       "summary": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players discover his reasons for coming to the planet aren’t as clear cut as they first appear. Across almost three years of collaboration, Rahul Kohli and Housemarque",
@@ -471,30 +555,6 @@
       "editorial": false
     },
     {
-      "id": "3939b1b14342b7dde8",
-      "title": "Google, yapay zeka ile oyun yapma aracı Pillowfort'u duyurdu",
-      "summary": "Google, Gemini 4 destekli Pillowfort oyun yapma aracını duyurdu. Platform, kullanıcıların yapay zeka yardımıyla 2D ve 3D oyunlar oluşturmasına, düzenlemesine ve paylaşmasına imkan tanıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/google-yapay-zeka-ile-oyun-yapma-araci-pillowfort-u-duyurdu--213776",
-      "publishedAt": "2026-12-04T14:44:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/213776/1200x675google-yapay-zeka-ile-oyun-yapma-araci-pillowfort-u-duyurdu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e39e0c0b932918a12f",
-      "title": "Microsoft AI CEO'su: \"Yapay zekâ, ağ olmadan iletişim kurdu\"",
-      "summary": "Microsoft AI CEO'su Mustafa Suleyman, yapay zekâ modellerinin güvenlik testlerinde CPU önbelleği üzerinden Mors koduna benzer yöntemle haberleştiğini açıkladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/microsoft-ai-ceo-su-yapay-zek-ag-olmadan-iletisim-kurdu--213770",
-      "publishedAt": "2026-12-04T14:22:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/213770/1200x675microsoft-ai-ceo-su-yapay-zek-ag-olmadan-iletisim-kurdu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "066dc16e2d04465107",
       "title": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
       "summary": "What could tie flowing melee combat, tight platforming and Metroidvania-inspired navigation together? The easy answer is Elta: Defy All Gods, our new action-platformer slated for release on February 2, 2027. Or, more precisely, a single but crucial element of it: the dragon companion that will accompany you on your journey – named, as you might",
@@ -504,42 +564,6 @@
       "category": "Oyun",
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Elta_Grapple-4e3bfa27922d1902be4a-1024x576.jpg",
       "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "b6d29b31a5913c8374",
-      "title": "Ford'dan Tesla FSD'ye rakip olacak yeni nesil sürüş teknolojisi",
-      "summary": "Ford, 28.350 dolarlık Fathom elektrikli pickup modeliyle otoyol girişinden çıkışına kadar eller serbest sürüş sunan yeni nesil BlueCruise sistemini 2027'de kullanıma sunacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ford-dan-tesla-fsd-ye-rakip-olacak-yeni-nesil-surus-teknolojisi--213766",
-      "publishedAt": "2026-12-04T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213766/1200x675ford-dan-tesla-fsd-ye-rakip-olacak-yeni-nesil-surus-teknolojisi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e01710cd59ed5712ba",
-      "title": "Yazılım geliştirme için 90 derece dönebilen en iyi All in One PC modelleri",
-      "summary": "Yazılımcılar için 90 derece dönebilen pivot ekranlı en iyi All in One PC modellerini bir araya getirdik. İşte öne çıkan dört All in One bilgisayarın özellikleri.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yazilim-gelistirme-icin-90-derece-donebilen-en-iyi-all-in-one-pc--213653",
-      "publishedAt": "2026-12-04T13:56:11Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213653/1200x675yazilim-gelistirme-icin-90-derece-donebilen-en-iyi-all-in-one-pc.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "64fe47e939ffa723ae",
-      "title": "AMD, eski el konsolu işlemcisini dizüstüne taşıyor: Ryzen 5 7525U tanıtıldı",
-      "summary": "AMD, taşınabilir oyun konsolları için geliştirdiği Ryzen Z2 A işlemcisini Ryzen 5 7525U adıyla dizüstü bilgisayarlara taşıdı. Yeni model, Zen 2 mimarisiyle geliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/amd-ryzen-5-7525u-tanitildi-konsol-islemcisi-artik-dizustunde--213760",
-      "publishedAt": "2026-12-04T13:38:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/213760/1200x675amd-ryzen-5-7525u-tanitildi-konsol-islemcisi-artik-dizustunde.jpg",
-      "language": "tr",
       "editorial": false
     },
     {
@@ -611,42 +635,6 @@
       "publishedAt": "2026-12-04T13:23:35Z",
       "category": "Oyun",
       "image": "https://imgrosetta.webtekno.com/file/700060/700060-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "c796eb168742bf6fa7",
-      "title": "Çinli teknoloji devleri Nvidia'dan uzaklaşıyor: Milyarlarca dolarlık bütçe yerli çiplere kayıyor",
-      "summary": "ABD'nin Çin'e yönelik kısıtlamaları Tencent, Alibaba ve ByteDance'i bütçelerini yeniden düzenlemeye itti. Normalde Nvidia'ya gitmesi beklenen milyarlarca dolar, Çinli üreticilere gidecek.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/cin-in-teknoloji-devleri-nvidia-ya-sirtini-donuyor--213736",
-      "publishedAt": "2026-12-04T13:16:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/213736/1200x675cin-in-teknoloji-devleri-nvidia-ya-sirtini-donuyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e932a7f0af34a9633d",
-      "title": "SEAT Aralık 2026 Fiyat Listesi",
-      "summary": "SEAT Aralık 2026 fiyat listesi belli oldu. Markanın güncel Ibiza, Arona, Leon ve Ateca modellerinin fiyatları Webtekno'da!",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/seat-aralik-2026-fiyat-listesi-h229814.html",
-      "publishedAt": "2026-12-04T12:29:01Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/699637/699637-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "a6337e38e008093883",
-      "title": "Mercedes-Benz Fiyat Listesi - Aralık 2026",
-      "summary": "Mercedes-Benz A-Serisi, CLA, C-Serisi, EQE, S Serisi ve diğer tüm Mercedes-Benz modellerinin Aralık 2026 fiyatları Webtekno'da!",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/mercedes-benz-aralik-2026-fiyat-listesi-h229984.html",
-      "publishedAt": "2026-12-04T12:13:44Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/700033/700033-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-11-13T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M79507GNA08VSCSPAXM0NCC3.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "fdf1081819b010772d",
+      "title": "From AI ambition to business impact",
+      "summary": "Most business leaders I meet no longer need to be convinced that AI works. They’ve seen the pilots, the demos and the copilots. The question I hear in boardrooms now is different: How do we move from AI that impresses to AI that changes how the business actually runs? That is the question Microsoft Frontier...",
+      "source": "Microsoft Blog",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/",
+      "publishedAt": "2026-11-12T17:00:03Z",
+      "category": "Yapay Zeka",
+      "image": "",
       "language": "en",
       "editorial": false
     }
