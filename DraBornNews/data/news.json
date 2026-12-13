@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-12T18:48:34.238728Z",
+  "generatedAt": "2026-12-13T07:54:38.947161Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "03817206571b373084",
+      "title": "GitHub'tan siber saldırı doğrulaması: 4.300 dahili kod deposu çalındı",
+      "summary": "GitHub, Mayıs 2026'da yaşanan siber saldırıda yaklaşık 4.300 dahili kod deposunun kopyalandığını doğruladı. Şirket, müşteri verilerinin etkilenmediğini açıkladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi--214132",
+      "publishedAt": "2026-12-13T07:30:00Z",
+      "category": "Güvenlik",
+      "image": "https://www.donanimhaber.com/images/images/haber/214132/1200x675github-tan-siber-saldiri-dogrulamasi-4-300-kod-deposu-calindi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "00667377793457b0a0",
+      "title": "Nissan Qashqai Aile İçin İyi mi? Bagaj, Koltuk, Güvenlik, Uzun Yol",
+      "summary": "Nissan Qashqai 4-5 kişilik aileler için iyi bir SUV: 504 litreye kadar bagaj, 85° açılan arka kapılar, tüm paketlerde ISOFIX ve standart çarpışma önleme sistemi. ProPILOT ve panoramik tavan Skypack'ten itibaren sunuluyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/nissan-qashqai-aile-icin-iyi-bir-suv-mu-bagaj-koltuklar-guvenlik-ve-uzun-yol-konforu-h229912.html",
+      "publishedAt": "2026-12-13T06:30:02Z",
+      "category": "Güvenlik",
+      "image": "https://imgrosetta.webtekno.com/file/699779/699779-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "bfa847233887ffe77b",
+      "title": "Samsung Exynos 2700 iddialı geliyor: 3 kata kadar daha verimli",
+      "summary": "Samsung, ikinci nesil 2 nm üretim teknolojisi SF2P'nin ayrıntılarını paylaştı. Şirket, yeni sürecin eski 4 nm teknolojisine kıyasla 2,6 kat daha verimli olduğunu belirtiyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli--214131",
+      "publishedAt": "2026-12-13T06:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214131/1200x675samsung-exynos-2700-iddiali-geliyor-3-kata-kadar-daha-verimli.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "8fc9062db144516dbb",
+      "title": "GeForce Now'a eklenecek yeni oyunlar açıklandı",
+      "summary": "GeForce Now kütüphanesine 10 yeni oyun ekleniyor. BioShock Remastered, BioShock 2 Remastered ve BioShock Infinite dahil birçok yapım bulut üzerinden oynanabilir olacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/geforce-now-a-eklenecek-yeni-oyunlar-aciklandi--214104",
+      "publishedAt": "2026-12-13T06:15:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214104/1200x675geforce-now-a-eklenecek-yeni-oyunlar-aciklandi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "2a9268a33fa2506da4",
+      "title": "HDMI aktarımlarını kopyalamaya karşı koruyan HDCP de yapay zekâ ile kırıldı",
+      "summary": "Bir yapay zekâ ajanı, 303 farklı monitör modelinin yazılımını inceleyerek HDCP korumasını aşmayı sağlayan 12 gizli anahtar buldu. Bunlarla 4K Netflix görüntüleri de çözülebiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/hdmi-in-kopyalama-korumasi-yapay-zek-ile-kirildi--214126",
+      "publishedAt": "2026-12-12T19:35:04Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214126/1200x675hdmi-in-kopyalama-korumasi-yapay-zek-ile-kirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "78755d476a2cade087",
+      "title": "iPhone Air piyasadan erken silinebilir",
+      "summary": "iPhone Air 2'nin 2027 baharında tanıtılması bekleniyor ancak bu, Apple'ın ultra ince telefonu satın almak için son şans olabilir. Şirketin 2028'de çıkaracağı cihazlar arasında olmadığı söyleniyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/iphone-air-piyasadan-erken-silinebilir--214122",
+      "publishedAt": "2026-12-12T19:00:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214122/1200x675iphone-air-piyasadan-erken-silinebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "04a9b69d1279edd2a9",
       "title": "Qualcomm'un yeni amiral gemisi işlemcisi telefonların pil kapasitesini düşürebilir",
@@ -231,54 +303,6 @@
       "editorial": false
     },
     {
-      "id": "a7845c887a3aa5fbc7",
-      "title": "WhatsApp'a sıkıştırmasız fotoğraf ve video gönderme özelliği geliyor",
-      "summary": "WhatsApp, Android beta kullanıcıları için fotoğraf ve videoları orijinal kalitede göndermeyi sağlayan yeni bir seçenek üzerinde çalışıyor. Özellik şimdilik WhatsApp Plus abonelerine sunuluyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/whatsapp-a-sikistirmasiz-fotograf-ve-video-gonderme-geliyor--214103",
-      "publishedAt": "2026-12-12T08:30:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214103/1200x675whatsapp-a-sikistirmasiz-fotograf-ve-video-gonderme-geliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "25b5fd760af163380f",
-      "title": "Yeni Hyundai TUCSON'un seri üretimi Çekya'da başlıyor",
-      "summary": "Yeni TUCSON’un seri üretim öncesi test araçları, Avrupa yollarında 1 milyon kilometreyi aşarak modelin dayanıklılığını ve fabrikanın üretim kalitesini doğruladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yeni-hyundai-tucson-un-seri-uretimi-cekya-da-basliyor--214108",
-      "publishedAt": "2026-12-12T08:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214108/1200x675yeni-hyundai-tucson-un-seri-uretimi-cekya-da-basliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "29bd24e7752c4f37e2",
-      "title": "PS Plus Aralık 2026 oyunları açıklandı! Extra ve Premium",
-      "summary": "Playstation kullanıcılarına sunulan abonelik servisi Playstation Plus'ın Aralık 2026 oyunları belli oldu. İşte Aralık ayında PS Plus Extra ve Premium katmanlarına eklenecek ücretsiz oyunlar...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ps-plus-aralik-2026-oyunlari-aciklandi-extra-ve-premium--214102",
-      "publishedAt": "2026-12-12T07:30:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214102/1200x675ps-plus-aralik-2026-oyunlari-aciklandi-extra-ve-premium.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "8c1a95bfc804151449",
-      "title": "Google'dan 8 saate kadar ses kaydını yazıya döken yapay zeka",
-      "summary": "Google, Gemini için geliştirdiği yeni ses modelleriyle 8 saate kadar kayıtları metne dönüştürebiliyor. Daha hızlı ve doğru olan modellerin Türkçe dil desteği de bulunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/google-dan-8-saate-kadar-ses-kaydini-yaziya-doken-yapay-zeka--214081",
-      "publishedAt": "2026-12-12T07:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214081/1200x675google-dan-8-saate-kadar-ses-kaydini-yaziya-doken-yapay-zeka.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "d8c445b96a4e2eb919",
       "title": "Curved Monitör mü Düz Monitör mü? Kavisli ve Düz Monitör Farkı",
       "summary": "Tek monitörle sürükleyici oyun için kavisli, dikey kullanım ve çoklu ekran için düz monitör daha uygun. Casper Excalibur E27FVC-E (7.999 TL) 1500R ve 300 Hz, E27QIF-D (10.999 TL) düz IPS, 2K ve 240 Hz sunuyor.",
@@ -287,18 +311,6 @@
       "publishedAt": "2026-12-12T06:30:02Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/702499/702499-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "de869f091b8d940308",
-      "title": "OpenAI, yapay zekânın su ve elektrik tüketimi konusunda kendi verilerini paylaştı",
-      "summary": "OpenAI, ChatGPT'nin elektrik ve su tüketimine ilişkin verilerini paylaştı. Şirketin açıkladığı rakamlar, bağımsız araştırmalarla karşılaştırıldığında dikkat çekici bir tablo ortaya koyuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/openai-yapay-zekanin-su-ve-elektrik-tuketim-rakamlarini-paylasti--214083",
-      "publishedAt": "2026-12-12T06:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214083/1200x675openai-yapay-zekanin-su-ve-elektrik-tuketim-rakamlarini-paylasti.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -675,18 +687,6 @@
       "editorial": false
     },
     {
-      "id": "f44958995ad5a79f9d",
-      "title": "2027'de Akıllı Telefon Satışları Düşecek: Sevkiyatlarda Tarihi Gerileme",
-      "summary": "Küresel akıllı telefon sevkiyatlarının 2027'de yüzde 12,6 düşmesi bekleniyor. Yapay zeka kaynaklı bellek krizi, telefon fiyatlarını ve üreticileri nasıl etkileyecek?",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/akilli-telefon-pazari-dusus-h230458.html",
-      "publishedAt": "2026-12-11T08:08:54Z",
-      "category": "Mobil",
-      "image": "https://imgrosetta.webtekno.com/file/699895/699895-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "07d28b7421506ad2db",
       "title": "The Game Awards 2026 highlights: 32 games coming to PlayStation",
       "summary": "The red carpet was rolled out tonight at The Game Awards in Los Angeles to celebrate the best games from the year and the teams and talent behind them. Of course the TGAs are as much about big announcements as they are awardsCheck out some of the most exciting news, trailers, and updates for games",
@@ -767,18 +767,6 @@
       "publishedAt": "2026-12-11T02:55:00Z",
       "category": "Oyun",
       "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Reveal_Scale_06_1920x1080_BRANDED_FINAL-5e6d3c7b1a8ac4f3c2b1-1024x576.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "0d29182774b96cdba0",
-      "title": "How the Umbral Grapple is Evolving Combat for Lords of the Fallen II",
-      "summary": "The wait is almost over. CI Games officially announced at The Game Awards that Lords of the Fallen II will launch April 29, 2027, for XBOX Series X|S, unveiling an action-packed gameplay trailer set to the unmistakable sound of Whitesnake’s “Still of the Night.” – it’s now available for pre-order on the XBOX Store. In",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/10/how-the-umbral-grapple-is-evolving-combat-for-lords-of-the-fallen-ii/",
-      "publishedAt": "2026-12-11T02:40:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/GIF1-12d20f9aec2e1c342e74.gif",
       "language": "en",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-11-25T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "6c9e35ea9179d576f3",
+      "title": "Probing DNS at Cloudflare",
+      "summary": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+      "publishedAt": "2026-11-23T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNSAD6F3PP947NHEMWKBFV.png",
       "language": "en",
       "editorial": false
     }
