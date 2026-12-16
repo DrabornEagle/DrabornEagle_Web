@@ -1,7 +1,307 @@
 {
-  "generatedAt": "2026-12-16T15:52:50.331976Z",
+  "generatedAt": "2026-12-16T22:58:14.418858Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "0b9d45cb4555313f65",
+      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+      "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the Blue Bomber celebrates his 39th anniversary, continuing to commemorate a rich legacy of varying Mega Man iterations across several mediums like games, TV shows, and",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "publishedAt": "2026-12-16T22:31:16Z",
+      "category": "Oyun",
+      "image": "https://live.staticflickr.com/65535/55701886092_f8a65390bb_4k.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "38cbd1113b0f5d57c5",
+      "title": "İki Redis mühendisinin GitHub hesapları hacklendi: Kritik anahtarlar hedef alındı",
+      "summary": "Redis'e ait iki mühendisin GitHub hesaplarını ele geçiren saldırganlar, dokuz kod deposuna gizli bilgileri toplamaya yönelik zararlı iş akışları ekledi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/redis-e-siber-saldiri-kritik-anahtarlar-hedef-alindi--214301",
+      "publishedAt": "2026-12-16T21:20:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214301/1200x675redis-e-siber-saldiri-kritik-anahtarlar-hedef-alindi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "9f5c5241e318cfdc81",
+      "title": "LG'nin televizyon testlerinde hile yaptığı ortaya çıktı: RTINGS sonuçlarını manipüle etti",
+      "summary": "LG televizyonlarının testlerde daha başarılı sonuçlar elde etmek için özel yazılım hileleri kullandığı ortaya çıktı. Samsung, Hisense ve TCL TV'lerin yazılımlarında da RTINGS referanslarına rastlandı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/lg-nin-televizyon-testlerinde-hile-yaptigi-ortaya-cikti--214300",
+      "publishedAt": "2026-12-16T20:55:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214300/1200x675lg-nin-televizyon-testlerinde-hile-yaptigi-ortaya-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "16a247a39dfdb836a0",
+      "title": "Motorola Razr Flex 27'nin tüm özellikleri sızdırıldı",
+      "summary": "Motorola'nın yeni geniş ekranlı katlanabilir telefonu Razr Flex 2027'nin teknik özellikleri ve tanıtım görselleri sızdırıldı. Peki yeni model neler sunacak?",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/motorola-razr-flex-27-nin-tum-ozellikleri-sizdirildi--214291",
+      "publishedAt": "2026-12-16T20:52:59Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214291/1200x675motorola-razr-flex-27-nin-tum-ozellikleri-sizdirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "eb98f3c92c9b6e6b76",
+      "title": "Yeni bir bilgisayar virüsü türünün ilk izleri ortaya çıktı",
+      "summary": "Yapay zeka kodlama ajanlarını hedef alan yeni AI-Hulud virüsü ortaya çıktı. Henüz sınırlı bir alana ulaşsa da kullandığı yöntem, yeni nesil siber saldırıların habercisi olabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti--214297",
+      "publishedAt": "2026-12-16T20:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214297/1200x675yeni-bir-bilgisayar-virusu-turunun-ilk-izleri-ortaya-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "60d4e40d2a128ea71a",
+      "title": "GPT-6.3 Astra, telefon şifresini yalnızca parmak hareketlerinden tahmin edebiliyor",
+      "summary": "OpenAI'ın GPT-6.3 Astra modeli, akıllı telefon ekranını görmeden yalnızca kullanıcının başparmak hareketlerini analiz ederek telefon şifrelerini tahmin etmeyi başardı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor--214299",
+      "publishedAt": "2026-12-16T20:05:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214299/1200x675gpt-6-3-astra-telefon-sifrelerini-uzaktan-tahmin-edebiliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "82c960500bae17b2a7",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "3f047fbfba8735ce1f",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "9b121b3df0dca45075",
+      "title": "Dünya liderlerinden uyarı: Çok yakında yapay zekâ kaynaklı bir felaket yaşanabilir",
+      "summary": "Dünya liderlerine göre yapay zekânın kontrolden çıkması artık uzak bir ihtimal değil. Üç Avrupa ülkesinin lideri, önümüzdeki aylarda ciddi bir felaket yaşanabileceğini düşünüyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/liderlerden-uyari-yapay-zek-kaynakli-bir-felaket-yasanabilir--214290",
+      "publishedAt": "2026-12-16T18:37:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214290/1200x675liderlerden-uyari-yapay-zek-kaynakli-bir-felaket-yasanabilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e793433618a466bf9a",
+      "title": "G20 Liderler Zirvesi’nde Erdoğan'dan Fransa ve Almanya'ya Made in EU uyarısı",
+      "summary": "AB'nin “Made in Europe” düzenlemesinin dışında kalma riskiyle karşı karşıya olan Türkiye, 28,4 milyar dolarlık otomotiv ihracatını korumak için G20 Zirvesi’nde harekete geçti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/turkiye-g20-kapsaminda-made-in-eu-baskisini-artiriyor--214289",
+      "publishedAt": "2026-12-16T18:16:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214289/1200x675turkiye-g20-kapsaminda-made-in-eu-baskisini-artiriyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "8a722a45b32462f6ea",
+      "title": "Akıllı saat tavsiyesi isteyenlere en iyi akıllı kol saatleri (2026)",
+      "summary": "Giyilebilir teknolojiler hayatımızda daha fazla yer edinmeye başlıyor. Bu alandaki en iyi aksesuarlar ise akıllı kol saatleri. Biz de sizler için en iyi akıllı saat (smart watch) önerileri hazırladık.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/en-iyi-akilli-saat-onerileri--159833",
+      "publishedAt": "2026-12-16T18:05:41Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/159833/1200x675en-iyi-akilli-saat-onerileri.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "7d0c9a2a72bb75093d",
+      "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "publishedAt": "2026-12-16T18:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "1eeada3b31d32bebf2",
+      "title": "AMD Zen 6 ile Windows laptoplarda pil ömrü ciddi şekilde artabilir",
+      "summary": "AMD'nin 2027 yılında piyasaya sürmesi beklenen Zen 6 tabanlı Medusa Point işlemcileri, aynı saat hızında Zen 5'e kıyasla yüzde 20 ila yüzde 50 arasında daha yüksek enerji verimliliği sunabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/amd-zen-6-ile-windows-laptoplarda-pil-omru-artacak--214288",
+      "publishedAt": "2026-12-16T17:55:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/214288/1200x675amd-zen-6-ile-windows-laptoplarda-pil-omru-artacak.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "960729f0cf2ee1449e",
+      "title": "Meta'nın platformlarında çocuk istismarı içeren reklamlar gösterildiği ortaya çıktı",
+      "summary": "Facebook, Instagram ve diğer Meta platformlarında çocuk istismarı içeren yapay zekâ reklamlarının aylarca yayımlandığı ortaya çıktı. Şirket, reklamları ancak incelemelerin ardından kaldırdı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/meta-cocuk-istismari-iceriklerinin-reklamini-yapti--214287",
+      "publishedAt": "2026-12-16T17:32:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214287/1200x675meta-cocuk-istismari-iceriklerinin-reklamini-yapti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "a593bec1dcfa3ddae1",
+      "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
+      "summary": "Somewhere in Roumen, a small harbor town in the world of Isya, a Slime is bouncing around the same patch of grass it has been bouncing around since day one. Over the years, it has greeted millions of new adventurers. Almost everyone clicked on it. Starting today, some of them will press a button instead.",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
+      "publishedAt": "2026-12-16T17:30:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FiestaUnicorn_1920x1080-37537a957c36855fc95c-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "d0b80d7baaf108cb1a",
+      "title": "Bilgisayar biliminde 35 yıllık sır çözüldü",
+      "summary": "Google araştırmacıları, bilgisayarların verileri hızlı şekilde saklayıp bulabilmesi için rastgeleliğin neden gerekli olduğunu 35 yıl sonra kanıtladı. İspatın geliştirilmesinde Gemini de rol aldı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bilgisayar-biliminde-35-yillik-sir-cozuldu--214295",
+      "publishedAt": "2026-12-16T17:11:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214295/1200x675bilgisayar-biliminde-35-yillik-sir-cozuldu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "eed4b6935e623cc213",
+      "title": "It’s the Most Plunder-ful Time in Sea of Thieves: Season 22",
+      "summary": "Whether your holiday plans are all ship-shape or you’re still trying to untangle the decorations, be sure to slot Sea of Thieves into your seasonal schedule this week, as its annual Festival of Giving begins tomorrow, December 17, and brings a surge of good tidings to the waves. The celebration includes daily Voyages, where the",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/its-the-most-plunder-ful-time-in-sea-of-thieves-season-22/",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/SailorScrap_ModeImage_1080p-63a495bd87609ee7aed3-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "42bffd18f024d576f0",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "01e966d6e6c0d33ad4",
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "a401bf9a814485ebac",
+      "title": "Yapay zekâ, sunucu gelirlerini uçurdu",
+      "summary": "Bu yıl sunucu sistemlerine olan inanılmaz talep gelirleri de uçuruyor. Önceki yıla göre gelirler iki kat artarken ortalama fiyatlar da rekor seviyelere yükseldi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/sunucu-gelirleri-rekor-kirdi--214296",
+      "publishedAt": "2026-12-16T16:50:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214296/1200x675sunucu-gelirleri-rekor-kirdi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "08b27d59b9e8203860",
+      "title": "Müthiş bir organizasyon: GITEX 2026! Yapay zekâ ekranlardan çıkıp şehirlere indi, aramıza katıldı",
+      "summary": "Teknolojinin kalbi Dubai'de GITEX Global 2026'da attı: uçan taksiler, insansı robotlar, kuantum ve milyar dolarlık anlaşmalar. Yapay zekânın artık sokağa indiğini sahadan anlatıyoruz.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gitex-2026-sahadan-anlatim-yapay-zek-ekranlardan-sehirlere-indi--214298",
+      "publishedAt": "2026-12-16T16:29:55Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214298/1200x675gitex-2026-sahadan-anlatim-yapay-zek-ekranlardan-sehirlere-indi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "064b41599db954631a",
+      "title": "Hackintosh geri döndü: Snapdragon işlemcili Windows laptopta macOS 27 çalıştırıldı",
+      "summary": "macOS 27, Snapdragon işlemcili Windows laptopta doğrudan çalıştırıldı. Bu, Apple'ın Intel desteğini sonlandırmasının ardından Hackintosh'un geri dönüşüne dair ilk somut adım.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/hackintosh-geri-dondu-windows-laptopta-macos-27-calistirildi--214279",
+      "publishedAt": "2026-12-16T16:19:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/214279/1200x675hackintosh-geri-dondu-windows-laptopta-macos-27-calistirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "ca276324674d4982b2",
+      "title": "Providing schools and parents controls for AI products",
+      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "publishedAt": "2026-12-16T16:16:00Z",
+      "category": "Teknoloji",
+      "image": "",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "ebba7d7b1d91adf38a",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "e91cadb4ba299ecefd",
+      "title": "Nvidia RTX 50 serisi rekor kırdı: Önceki üç nesli geride bırakıyor",
+      "summary": "GeForce RTX 50 serisi, piyasaya çıkışından sonraki ilk yılında Steam oyuncularının yüzde 10,1'ine ulaştı. Böylece son üç RTX neslini geride bırakarak Pascal'a yaklaştı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/nvidia-rtx-50-serisinden-rekor-en-hizli-benimsenen-2-seri--214280",
+      "publishedAt": "2026-12-16T15:57:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214280/1200x675nvidia-rtx-50-serisinden-rekor-en-hizli-benimsenen-2-seri.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "0fe3270bb4a4d1a5c2",
       "title": "Oracle'da 24 yıllık kritik güvenlik açığı bulundu",
@@ -171,6 +471,18 @@
       "editorial": false
     },
     {
+      "id": "f6ccd34c0e4f46bead",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "summary": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
       "id": "5f9ed9728d5f8b83c8",
       "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
       "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
@@ -190,7 +502,7 @@
       "sourceUrl": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "publishedAt": "2026-12-16T14:00:00Z",
       "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA0830F64FT4GD50V0G3RP2V.01MA0830RK6H82HGS7W3FN2D1E.png",
       "language": "en",
       "editorial": false
     },
@@ -243,30 +555,6 @@
       "editorial": false
     },
     {
-      "id": "c88c950a50409ea695",
-      "title": "Yapay zekada tarihi evrim: Son günlerin popüler konusu JEPA nedir, neden önemli?",
-      "summary": "Yapay zeka dünyasının son günlerdeki en çok konuşulan konularından JEPA, büyük dil modellerine alternatif olabilecek yeni bir yaklaşım sunuyor. Peki JEPA nedir, nasıl çalışıyor ve neden çok önemli?",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yapay-zekada-tarihi-evrim-son-gunlerin-populer-konusu-jepa--214278",
-      "publishedAt": "2026-12-16T13:35:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214278/1200x675yapay-zekada-tarihi-evrim-son-gunlerin-populer-konusu-jepa.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "9c2ce79eb9efc01cc7",
-      "title": "Xbox, 2027'de Microsoft'tan ayrılabilir",
-      "summary": "Xbox'ın Microsoft'tan ayrılıp, bağımsız bir şirket olarak yoluna devam edeceği iddiaları giderek daha somut bir hâlıyor. Alinea Analytics analisti Rhys Elliott'e göre dönüşüm 2027'de başlayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/xbox-2027-de-microsoft-tan-ayrilabilir--214273",
-      "publishedAt": "2026-12-16T13:14:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214273/1200x675xbox-2027-de-microsoft-tan-ayrilabilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "5d0386516d021cc27a",
       "title": "Meta’nın Dolandırıcıları Engellemek Yerine Onlardan Daha Fazla Para Aldığı İddia Edildi!",
       "summary": "ABD’nin Michigan eyaleti, Facebook ve Instagram’daki dolandırıcılık reklamlarından bilerek gelir elde ettiği iddiasıyla Meta’ya dava açtı. Dava dosyasına giren şirket içi belgeler arasında Meta’nın bu reklamlardan ne kadar kazanacağını hesapladığı kayıtlar da var.",
@@ -287,30 +575,6 @@
       "publishedAt": "2026-12-16T13:13:23Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703324/703324-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "b76631cb345f671a26",
-      "title": "Çarpıcı deney: İnsanlığın yok olduğu bir dünyada yapay zekalar ne yapar?",
-      "summary": "17 yaşındaki bir yazılımcının gerçekleştirdiği deneyde, insanlığın yok olduğu bir dünyada beş yapay zeka modeli test edildi. Dört model görevini tamamlayıp dururken Gemini ise insanları aradı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/insanligin-yok-oldugu-bir-dunyada-yapay-zekalar-ne-yapar--214271",
-      "publishedAt": "2026-12-16T12:53:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214271/1200x675insanligin-yok-oldugu-bir-dunyada-yapay-zekalar-ne-yapar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "1b021de4d1954eb5e4",
-      "title": "iOS 27.4 Beta 1'de neler yeni? İşte iPhone'lara gelecek özellikler",
-      "summary": "Apple, iOS 27.3'ün ardından iOS 27.4 Beta 1 sürümünü geliştiricilere sundu. Yeni güncelleme Safari'ye görsel arama, Siri'ye ses ayarları ve uygulamalara yapay zeka araması getiriyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ios-27-4-beta-1-de-neler-yeni-iste-iphone-a-gelecek-ozellikler--214272",
-      "publishedAt": "2026-12-16T12:35:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214272/1200x675ios-27-4-beta-1-de-neler-yeni-iste-iphone-a-gelecek-ozellikler.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -339,30 +603,6 @@
       "editorial": false
     },
     {
-      "id": "4480e422693b239a8d",
-      "title": "All in One mı Mini PC mi? Hangisi Daha Mantıklı?",
-      "summary": "All in One ve Mini PC modellerini hem donanım hem de kullanım kolaylığı açısından ele alıyoruz. Peki hangisi daha mantıklı? İşte All in One mı Mini PC tavsiyeleri...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/all-in-one-mi-mini-pc-mi-iste-oneriler-ve-tavsiyeler--214234",
-      "publishedAt": "2026-12-16T12:15:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214234/1200x675all-in-one-mi-mini-pc-mi-iste-oneriler-ve-tavsiyeler.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3e762298a164042273",
-      "title": "Redmi Note 18 serisi tanıtım tarihi açıklandı: İşte ilk detaylar",
-      "summary": "Xiaomi, Redmi Note 18 serisinin tanıtım tarihini açıkladı. 22 Aralık'ta Çin'de tanıtılacak ailede ilk kez Pro Max modeli yer alırken, batarya ve kamera detayları da ortaya çıktı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar--214265",
-      "publishedAt": "2026-12-16T12:03:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214265/1200x675redmi-note-18-serisi-tanitim-tarihi-aciklandi-iste-ilk-detaylar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "4ebff407113c69cb62",
       "title": "Land Rover Aralık 2026 Fiyat Listesi ve Güncel Kampanyalar",
       "summary": "Land Rover Aralık 2026 sıfır araç fiyatları ve kampanyalarını inceliyoruz. Range Rover, Defender ve Discovery güncel fiyatları, kampanyaları ve indirimleri Webtekno'da!",
@@ -371,18 +611,6 @@
       "publishedAt": "2026-12-16T12:02:28Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/702658/702658-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "afbc783b9e1a26d03f",
-      "title": "ABD'de süpersonik yolcu uçaklarına yönelik 50 yıllık yasak kalkıyor",
-      "summary": "ABD Kongresi, 1973'ten bu yana uygulanan karada süpersonik uçuş yasağını kaldıracak düzenlemeyi onayladı. Yeni kurallar, ses patlaması oluşturmayan yolcu uçaklarının önünü açabilir.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/abd-de-supersonik-ucuslara-yonelik-50-yillik-yasak-kalkiyor--214263",
-      "publishedAt": "2026-12-16T11:42:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214263/1200x675abd-de-supersonik-ucuslara-yonelik-50-yillik-yasak-kalkiyor.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -399,18 +627,6 @@
       "editorial": false
     },
     {
-      "id": "98fd6c0ddb44e18408",
-      "title": "Yapay zekâ ajanları kendi bürokratik sistemlerini oluşturdu, bürokrasi işi yavaşlattı",
-      "summary": "Yapay zekâ ajanlarının birlikte çalışarak işleri kolaylaştırması beklenirken Anthropic'in sistemlerinde tam tersi yaşandı. Ajanlar, basit görevleri bile içinden çıkılmaz bir bürokrasiye dönüştürdü.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yapay-zek-ajanlari-kendi-burokrasilerini-olusturdu--214262",
-      "publishedAt": "2026-12-16T11:21:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214262/1200x675yapay-zek-ajanlari-kendi-burokrasilerini-olusturdu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "5ebd98dd17fb93689a",
       "title": "Ford Aralık 2026 Fiyat Listesi ve Güncel Kampanyalar",
       "summary": "Ford Aralık 2026 sıfır araç fiyatlarını, indirimlerini ve güncel kampanyalarını inceliyoruz.",
@@ -419,18 +635,6 @@
       "publishedAt": "2026-12-16T11:13:34Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/702655/702655-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "d52fa46f186823faa1",
-      "title": "LG, dünyanın ilk dört renk ışık kaynağına sahip RGB TV'sini tanıttı",
-      "summary": "LG Electronics, mevcut modellerinde bulunan kırmızı, yeşil ve mavi ışık kaynağına camgöbeği rengini de ekleyen 116 inç Micro RGB TV'yi tanıttı. LG Quad Color Micro RGB AI olarak satışa çıkacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/116-inc-lg-quad-color-micro-rgb-ai-tv-mrgb99-tanitildi--214260",
-      "publishedAt": "2026-12-16T10:39:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214260/1200x675116-inc-lg-quad-color-micro-rgb-ai-tv-mrgb99-tanitildi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -447,18 +651,6 @@
       "editorial": false
     },
     {
-      "id": "0e84cfa10ce8e56dbc",
-      "title": "Samsung, 48 GB HBM4E belleklerin üretiminde gaza basıyor",
-      "summary": "Samsung, 48 GB kapasiteli yeni HBM4E belleklerinin seri üretimini erkene çekiyor. Şirket, bu hamleyle SK hynix karşısında erken üretim avantajı elde etmeyi hedefliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/samsung-48-gb-hbm4e-belleklerin-uretiminde-gaza-basiyor--214259",
-      "publishedAt": "2026-12-16T10:18:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214259/1200x675samsung-48-gb-hbm4e-belleklerin-uretiminde-gaza-basiyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "12904aeb72764da1d7",
       "title": "Samsung, Galaxy AI Premium’u Daha Tanıtmadan Rafa mı Kaldırdı?",
       "summary": "Samsung’un bazı yapay zekâ özelliklerini ücretli hâle getirme planlarını şimdilik ertelediği konuşuluyor. Galaxy S26 serisi için yayımlanan One UI 9.5 beta sürümünde Galaxy AI Premium aboneliğine dair pek çok iz ortadan kalktı.",
@@ -471,30 +663,6 @@
       "editorial": false
     },
     {
-      "id": "fa282b8351dee44ca8",
-      "title": "Google Gemini'nin bilgisayar kontrol özelliği ücretsiz oldu",
-      "summary": "Google, Gemini'nin Mac uygulamasındaki Computer Use özelliğini ücretsiz kullanıcılara da açtı. Yapay zeka asistanı artık çok adımlı masaüstü görevlerini kullanıcı adına gerçekleştirebiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/google-gemini-nin-bilgisayar-kontrol-ozelligi-ucretsiz-oldu--214267",
-      "publishedAt": "2026-12-16T09:57:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214267/1200x675google-gemini-nin-bilgisayar-kontrol-ozelligi-ucretsiz-oldu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ed2a0ad83b51e64b41",
-      "title": "iPhone 20 Pro tasarımı hakkında tüm bilinenler",
-      "summary": "Apple, iPhone 20 Pro ile titanyuma geri dönebilir. Cihazın titanyum kamera bölgesi, cam arka panel, seramik iç bileşenler, daha yuvarlak titanyum çerçeve ve yeni ekranla gelmesi bekleniyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/iphone-20-pro-tasarimi-hakkinda-tum-bilinenler--214270",
-      "publishedAt": "2026-12-16T09:51:38Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214270/1200x675iphone-20-pro-tasarimi-hakkinda-tum-bilinenler.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "22b8f59be0fab206ce",
       "title": "Volvo Aralık 2026 Fiyat Listesi, Güncel Kampanyalar, İndirimler ve Kredi Fırsatları",
       "summary": "Volvo Aralık 2026 sıfır araç fiyatlarını, güncel kampanyaları ve kredi fırsatlarını inceliyoruz.",
@@ -503,18 +671,6 @@
       "publishedAt": "2026-12-16T09:41:52Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/702592/702592-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "09daba9f2af73913a1",
-      "title": "Bir ayda ikinci kritik VMware açığı: 1 saniyede sistem ele geçirildi",
-      "summary": "VMware vCenter'da ortaya çıkan kritik güvenlik açığı, saldırganların bir saniyeden kısa sürede yönetici yetkileri elde etmesine ve hassas verileri çalmasına imkan tanıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/bir-ayda-ikinci-vmware-acigi-1-saniyede-sistem-ele-gecirildi--214256",
-      "publishedAt": "2026-12-16T09:36:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214256/1200x675bir-ayda-ikinci-vmware-acigi-1-saniyede-sistem-ele-gecirildi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -539,18 +695,6 @@
       "publishedAt": "2026-12-16T09:23:38Z",
       "category": "Mobil",
       "image": "https://imgrosetta.webtekno.com/file/703297/703297-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "d35cae90fd1a5bb6f0",
-      "title": "Türkiye'de üretilen Hyundai IONIQ 3, Euro NCAP'ten 5 yıldız aldı",
-      "summary": "İzmit'te üretilen tam elektrikli Hyundai IONIQ 3, Euro NCAP'in 2026 yılı için güncellediği daha zorlu güvenlik testlerinden en yüksek derece olan beş yıldız almayı başardı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/turkiye-de-uretilen-hyundai-ioniq-3-euro-ncap-ten-5-yildiz-aldi--214264",
-      "publishedAt": "2026-12-16T09:14:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214264/1200x675turkiye-de-uretilen-hyundai-ioniq-3-euro-ncap-ten-5-yildiz-aldi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -627,6 +771,18 @@
       "editorial": false
     },
     {
+      "id": "6aa745407325e8c679",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
       "id": "472a13cd5b8ace5261",
       "title": "A more helpful creative agent in Google Flow",
       "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
@@ -647,18 +803,6 @@
       "publishedAt": "2026-12-15T18:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_thumbnail.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "6aa745407325e8c679",
-      "title": "Introducing Lyria 4 in Google Flow Music",
-      "summary": "Lyria 4 launches in Google Flow Music with precise editing, audio references, stem separation, lyric translation, and more.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria_4_x_Flow_Music_copy.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -843,18 +987,6 @@
       "editorial": false
     },
     {
-      "id": "4dd9c8cf96f45883b8",
-      "title": "How the UK searched for love IRL in 2026",
-      "summary": "2026 UK Google Trends data shows Brits moving beyond dating apps to meet IRL through run clubs, creative classes and singles trips.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
-      "publishedAt": "2026-12-14T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Header_1_1.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "302d1f4667cff457af",
       "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
       "summary": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic story. It reinvented what was possible from not only role-playing games, but what a galaxy-spanning Star Wars adventure could look like on console. It",
@@ -939,54 +1071,6 @@
       "editorial": false
     },
     {
-      "id": "44beedae62425aaf7d",
-      "title": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
-      "summary": "On December 3, Gallipoli got its biggest update since launch. The Hanna Expedition is free for everyone who owns the game on XBOX Series X|S and PC, and it moves the fighting away from the beaches and ravines of the Dardanelles to somewhere far less forgiving: the waterlogged marshes along the River Tigris. I want",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
-      "publishedAt": "2026-12-11T20:30:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Hanna_flooded-2730ca0a0bf43d711c47.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "e582feeee840c9f962",
-      "title": "TMNT Shine Under Asphalt’s Spotlight",
-      "summary": "Why one slice is never enough Teenage Mutant Ninja Turtles are about to hit the Asphalt next season, as a brand-new collaboration arrives to Asphalt Legends. We’re rolling out the red carpet for the Turtles, with Turtle inspired decals, a new Spotlight Event, and a dedicated game mode to keep things fresh. Throughout the year,",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
-      "publishedAt": "2026-12-11T18:30:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/AL_UP16_BCNA9-38370_TMNT_Keyart_01_Resizes_1920x1080-c2a53fb88b29b60d0456-1024x576.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "4a7981af39193fa859",
-      "title": "14 of the top Nano Banana trends of 2026",
-      "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "publishedAt": "2026-12-11T17:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "7b6035ac2101c17440",
-      "title": "10 years of showing our work in health and AI",
-      "summary": "Ten years after our paper on detecting diabetic retinopathy, here’s what a decade of peer-reviewed health research has taught us.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
-      "publishedAt": "2026-12-11T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_Years_Health_Research_hero.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "136ecec649a432d2f4",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
@@ -1007,78 +1091,6 @@
       "publishedAt": "2026-12-11T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "07d28b7421506ad2db",
-      "title": "The Game Awards 2026 highlights: 32 games coming to PlayStation",
-      "summary": "The red carpet was rolled out tonight at The Game Awards in Los Angeles to celebrate the best games from the year and the teams and talent behind them. Of course the TGAs are as much about big announcements as they are awardsCheck out some of the most exciting news, trailers, and updates for games",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
-      "publishedAt": "2026-12-11T05:08:13Z",
-      "category": "Oyun",
-      "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "0c041e829714f0ad95",
-      "title": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
-      "summary": "Play indie hits like Dispatch and REPLACED on Google Play and Googlebook with cross-device saves. Get the details and pre-register today.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-      "publishedAt": "2026-12-11T03:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/10_New_Games_social_share.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "7a66fed6405e20371f",
-      "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-      "summary": "Google Fitbit Air adds swim heart rate tracking, 12 new workouts, and improved stats to help track your fitness. Get the details.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
-      "publishedAt": "2026-12-10T23:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "4d5c747c08844f016b",
-      "title": "Get more done in Chrome with 3 updates to skills",
-      "summary": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "publishedAt": "2026-12-10T18:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "cb97825bf01ead3857",
-      "title": "Accurate, robust transcription for real-world audio",
-      "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "da98d010a0f8efccac",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1187,18 +1199,6 @@
       "publishedAt": "2026-12-03T12:13:29Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "3b737076aa85219aa2",
-      "title": "Varlock is joining Cloudflare",
-      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "publishedAt": "2026-12-02T14:00:00Z",
-      "category": "Güvenlik",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png",
       "language": "en",
       "editorial": false
     }
