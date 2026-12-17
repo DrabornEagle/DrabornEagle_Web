@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-16T22:58:14.418858Z",
+  "generatedAt": "2026-12-17T03:07:41.145051Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "4a2144990703d2f7b8",
+      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+      "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen in the latest trailer. Please watch to discover the game’s new features and highlights! Mega Man: Dual Override is latest title in the",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+      "publishedAt": "2026-12-17T00:30:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/v2-5ca1b20cd6a21693a717-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
     {
       "id": "0b9d45cb4555313f65",
       "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
@@ -1187,18 +1199,6 @@
       "publishedAt": "2026-12-08T12:00:02Z",
       "category": "Teknoloji",
       "image": "",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "ec7310aae10d9a16fd",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
-      "publishedAt": "2026-12-03T12:13:29Z",
-      "category": "Güvenlik",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png",
       "language": "en",
       "editorial": false
     }
