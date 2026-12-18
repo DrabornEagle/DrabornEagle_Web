@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-12-18T17:49:28.879682Z",
+  "generatedAt": "2026-12-18T21:46:53.973587Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "f3a8859784e3b994b9",
+      "title": "Erikli, Teknosa ve Nestle hacklendi: 124 binden fazla kişi etkilendi",
+      "summary": "Erikli, Teknosa ve Nestle'de yaşanan siber saldırılar sonucunda 124 binden fazla kişinin kişisel verileri ihlal edildi. KVKK, üç şirkete ilişkin veri ihlallerini duyurdu.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/erikli-teknosa-ve-nestle-hacklendi-124-bin-kisi-etkilendi--214402",
+      "publishedAt": "2026-12-18T21:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214402/1200x675erikli-teknosa-ve-nestle-hacklendi-124-bin-kisi-etkilendi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "302164036cba68809c",
+      "title": "Microsoft geri adım attı: Klasik Outlook desteği uzatıldı",
+      "summary": "Microsoft, klasik Outlook for Windows desteğini en az 2035'e kadar uzattı. Şirket, kullanıcıları Mart 2027'de yeni Outlook'a otomatik geçirme planından da vazgeçti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/microsoft-geri-adim-atti-klasik-outlook-destegi-uzatildi--214372",
+      "publishedAt": "2026-12-18T21:15:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214372/1200x675microsoft-geri-adim-atti-klasik-outlook-destegi-uzatildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "db2c69e69dddb0aa19",
+      "title": "Bayraktar TB2 gökyüzünde 1,5 milyon uçuş saatini aştı",
+      "summary": "Bayraktar TB2, envantere girdiği 2014 yılından bu yana 1,5 milyon uçuş saatini geride bıraktı. Bayraktar TB2, askeri operasyonlardan afet yönetimine kadar farklı alanlarda görev yapıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti--214396",
+      "publishedAt": "2026-12-18T20:46:48Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214396/1200x675bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "557c553a5eaea96c9f",
+      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+      "summary": "Welcome to your new favorite arcade extravaganza! I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X|S and XBOX Play Anywhere today. If you read on, you may even learn some gameplay tips and secrets to start your adventure off with a bang. Old meets new",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+      "publishedAt": "2026-12-18T20:30:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/OVScreenshot1-491b49d8e2d21cb82765-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "260c07baf1afaa902b",
+      "title": "925 beygirlik elektrikli Zeekr 8X'in menzili belli oldu",
+      "summary": "Çinli Zeekr'in tamamen elektrikli SUV modeli 8X'in batarya ve menzil değerleri ortaya çıktı. 925 beygir güç üreten dev SUV, tek şarjla 765 kilometreye kadar menzil sunacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu--214376",
+      "publishedAt": "2026-12-18T20:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214376/1200x675925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "2f000343842e5ca228",
+      "title": "Apple ve Micron’dan dev anlaşma: ABD’de bellek üretilecek",
+      "summary": "Apple ve Micron, ABD'de bellek üretimi için 8,5 milyar dolarlık anlaşmaya imza attı. Apple modemlerinde kullanılacak LPDDR5X belleklerin üretimi 2028'de başlayacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/apple-ve-micron-dan-dev-anlasma-abd-de-bellek-uretilecek--214380",
+      "publishedAt": "2026-12-18T20:10:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214380/1200x675apple-ve-micron-dan-dev-anlasma-abd-de-bellek-uretilecek.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "94215ec4cd9ad19bc5",
+      "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
+      "summary": "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of the biggest changes in Beyond the Limits: Elite Tournaments, along with some other exciting features coming to CarX Street. Elite Tournaments: A New",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
+      "publishedAt": "2026-12-18T20:00:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Street_PC_1_17_0_1920x1080_screen_01-50587a6d1c5cc02206b2-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "9214435fe7a7813ff6",
+      "title": "GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor",
+      "summary": "OpenAI'ın yeni AI modeli GPT-6.3 Astra, dudak okuyarak konuşmaları çözme, el yazısını tahmin etme ve parçalanmış belgeleri yeniden oluşturma yetenekleriyle gizlilik tartışması başlattı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384",
+      "publishedAt": "2026-12-18T19:50:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214384/1200x675gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "091e3d41ed5fa18350",
+      "title": "007 First Light'ın devam oyunu geliyor: Çalışmalara resmen başlandı",
+      "summary": "James Bond yakında yeni bir macerayla oyunseverlerin karşısına çıkacak. 2026'nın en iyi oyunlarından olan 007 First Light'ın devam oyunu için çalışmalara resmen başlandı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/007-first-light-in-devam-oyunu-geliyor--214401",
+      "publishedAt": "2026-12-18T19:40:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214401/1200x675007-first-light-in-devam-oyunu-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "337c296109e321b4f8",
+      "title": "Thinking Machines, gerçek zamanlı etkileşim kurup konuşabilen yapay zekâsını yayınladı",
+      "summary": "OpenAI'ın eski CTO'su Mira Murati'nin kurduğu Thinking Machines, ses, görüntü ve ekran paylaşımını destekleyen gerçek zamanlı yapay zekâ modelini sınırlı erişimle kullanıma açtı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi--214389",
+      "publishedAt": "2026-12-18T19:10:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214389/1200x675thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "c133b86509cd1c7873",
+      "title": "Huawei’den büyük hedef: 2027'de 2 milyon AI çipi üretecek",
+      "summary": "Huawei, 2027'de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin'deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek--214392",
+      "publishedAt": "2026-12-18T18:47:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/214392/1200x675huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "8b21dcbd50ee754306",
+      "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
+      "summary": "Samsung Galaxy S27 serisinin LPDDR6 RAM ve UFS 5.0 depolama teknolojileriyle geleceği konuşuluyordu. Yeni bir sızıntıya göre Galaxy S27 Ultra dahil serinin hiçbir modeli bu yükseltmeleri sunmayacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
+      "publishedAt": "2026-12-18T18:25:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214394/1200x675samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "a09fb498594d231d13",
+      "title": "Dünyanın en büyük açık deniz rüzgar santrali ilk elektriğini üretti",
+      "summary": "2,9 GW kapasiteli Hornsea 3 açık deniz rüzgar santrali, ilk elektriğini İngiltere'nin ulusal şebekesine aktardı. Tamamlandığında 197 türbinle 3,3 milyon hanenin elektrik ihtiyacını karşılayacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/dunyanin-en-buyuk-acik-deniz-ruzgar-santrali-hizmete-girdi--214390",
+      "publishedAt": "2026-12-18T18:05:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214390/1200x675dunyanin-en-buyuk-acik-deniz-ruzgar-santrali-hizmete-girdi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "69ea960a308dedfd00",
       "title": "TOD Çöktü mü? TOD Yayın Donma Sorunu 18 Aralık 2026",
@@ -99,15 +255,15 @@
       "editorial": false
     },
     {
-      "id": "8acc80d00f17cb3db3",
-      "title": "OnePlus Turbo 7 Pro bataryasıyla dikkat çekiyor",
-      "summary": "OnePlus Turbo 7 Pro akıllı telefon modelinde 6.78 inçlik OLED ekran, Snapdragon 8 Gen 5 yonga seti, 9000mAh kapasiteli batarya, 100W hızlı şarj gibi özellikler yer alıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/oneplus-turbo-7-pro-tanitildi-iste-ozellikleri-ve-fiyati--214351",
-      "publishedAt": "2026-12-18T16:07:15Z",
+      "id": "5deaeedc4f145dbf66",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00Z",
       "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214351/1200x675oneplus-turbo-7-pro-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
-      "language": "tr",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+      "language": "en",
       "editorial": false
     },
     {
@@ -303,42 +459,6 @@
       "editorial": false
     },
     {
-      "id": "6f465650fe8920ca13",
-      "title": "Bütçe dostu Redmi Pad 3 tanıtıldı: İşte özellikleri ve fiyatı",
-      "summary": "Xiaomi, yeni uygun fiyatlı tableti Redmi Pad 3'ü satışa sundu. 11 inç ekran, Helio G100-Ultra+ işlemci ve 10.000 mAh pille gelen cihaz, eğitim odaklı yapay zeka özellikleriyle dikkat çekiyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati--214387",
-      "publishedAt": "2026-12-18T13:46:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214387/1200x675redmi-pad-3-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "9beace1592e257afe4",
-      "title": "AB'de Made in EU görüşmeleri askıya alındı",
-      "summary": "AB ülkeleri, Made in EU düzenlemesi üzerinde uzlaşma sağlayamayınca görüşmeleri askıya aldı. Otomotiv sektöründeki yerli üretim şartları ve emisyon hedefleri anlaşmazlığın merkezinde yer alıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ab-de-made-in-eu-gorusmeleri-askiya-alindi--214386",
-      "publishedAt": "2026-12-18T13:14:05Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214386/1200x675ab-de-made-in-eu-gorusmeleri-askiya-alindi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "a82a98d5f34e0a7a86",
-      "title": "Node.js 26'da kritik açık bulundu: Sunucularda kod çalıştırılabiliyor",
-      "summary": "Node.js 26'da sunucularda uzaktan kod çalıştırılmasına imkan tanıyan kritik bir güvenlik açığı keşfedildi. 10 üzerinden 9,8 risk puanı alan açık için yeni bir güncelleme yayınlandı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/node-js-26-da-kritik-acik-bulundu-sunucularda-kod-calistiriliyor--214377",
-      "publishedAt": "2026-12-18T13:03:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214377/1200x675node-js-26-da-kritik-acik-bulundu-sunucularda-kod-calistiriliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "8699117f4fde81a2ef",
       "title": "Kia Aralık 2026 Sıfır Araç Fiyat Listesi ve Güncel Kampanyalar",
       "summary": "Kia Aralık 2026 güncel fiyat listesinde modellere uygulanan indirimler, kampanyalar ve kredi finansmanlarını inceliyoruz.",
@@ -371,18 +491,6 @@
       "publishedAt": "2026-12-18T12:50:16Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/702688/702688-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "0372116b271747e14c",
-      "title": "Yılbaşı hediyesi olarak en iyi laptop önerileri",
-      "summary": "Yılbaşı laptop hediyesi arayanlar buraya! Farklı ihtiyaçlara ve kullanım senaryolarına hitap eden laptop modellerini bir araya getirdik. Peki, yılbaşı hediyesi olarak hangi laptop alınır?",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yilbasi-hediyesi-olarak-en-iyi-laptop-onerileri--214281",
-      "publishedAt": "2026-12-18T12:34:14Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214281/1200x675yilbasi-hediyesi-olarak-en-iyi-laptop-onerileri.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -423,18 +531,6 @@
       "editorial": false
     },
     {
-      "id": "7092455b729883b8ef",
-      "title": "Anthropic'te çalışan Türk matematikçi Levent Alpöge'ye boykot çağrısı",
-      "summary": "Anthropic'te çalışan Türk matematikçi Levent Alpöge'nin yapay zeka destekli ispatları bilim dünyasını ikiye böldü. Bağımsız kontroller sonuçları doğrularken matematikçiler boykot çağrısı yaptı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/turk-matematikci-levent-alpoge-ye-boykot-cagrisi--214370",
-      "publishedAt": "2026-12-18T12:17:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214370/1200x675turk-matematikci-levent-alpoge-ye-boykot-cagrisi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "973a4f4338ab3744f7",
       "title": "MG Aralık 2026 Sıfır Araç Fiyat Listesi: Güncel Kampanyalar ve Kredi Fırsatları",
       "summary": "MG Aralık 2026 sıfır araç fiyatları, kampanyaları ve kredi fırsatlarını inceliyoruz.",
@@ -443,54 +539,6 @@
       "publishedAt": "2026-12-18T11:40:17Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703678/703678-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "9b29b775b3979f7832",
-      "title": "Harvard'dan yaşlanmayı tersine çevirebilecek hap: Farelerde ömrü yüzde 35 uzattı",
-      "summary": "İnsan ömrünü uzatabilecek hap için çalışmalar hızlanıyor. Harvard araştırmacısı David Sinclair, farelerde başarılı sonuçlar veren SL-100'ün 2027'de insanlarda denenebileceğini söylüyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yaslanmayi-tersine-cevirebilecek-hap-test-asamasina-yaklasti--214360",
-      "publishedAt": "2026-12-18T11:33:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214360/1200x675yaslanmayi-tersine-cevirebilecek-hap-test-asamasina-yaklasti.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "aca5c2f90796c279d2",
-      "title": "Samsung Galaxy S27 Pro'nun ekran boyutu ve tasarımı sızdırıldı",
-      "summary": "Samsung Galaxy S27 Pro'nun ekran boyutu ve kasa ölçüleri sızdırıldı. Yeni modelin 6,5 inç OLED ekran, 5.200 mAh batarya ve 60W hızlı şarjla gelmesi bekleniyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi--214366",
-      "publishedAt": "2026-12-18T11:10:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214366/1200x675samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "eca26e3198743e56d9",
-      "title": "A101 marketlerde Xiaomi ürün geçidi var",
-      "summary": "17 Aralık A101 Ekstra teknoloji ürünleri arasında Xiaomi Smart 4 Compact hava temizleyici ve Xiaomi Smart Evaporative hava nemlendirici modelleri yer alıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/17-aralik-a101-ekstra-katalogunda-neler-var--214350",
-      "publishedAt": "2026-12-18T10:48:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214350/1200x67517-aralik-a101-ekstra-katalogunda-neler-var.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "1b9ebafb7e91f3be78",
-      "title": "Sony'den PlayStation 6 açıklaması: \"Aceleye gerek yok\"",
-      "summary": "Sony CEO'su Hiroki Totoki, PS5'in 100 milyon adedi aşan sevkiyatına dikkat çekerek PlayStation 6'ya geçişi hızlandırmak için henüz bir neden görmediklerini açıkladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/sony-den-playstation-6-aciklamasi-aceleye-gerek-yok--214361",
-      "publishedAt": "2026-12-18T10:24:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214361/1200x675sony-den-playstation-6-aciklamasi-aceleye-gerek-yok.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -539,18 +587,6 @@
       "publishedAt": "2026-12-18T10:14:53Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703655/703655-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "5a9e516b99290f5531",
-      "title": "Science dergisine göre yılın atılımı yapay zeka destekli matematik araştırmaları oldu",
-      "summary": "Science dergisi, 2026 yılının bilimsel atılımı olarak yapay zekanın matematik alanındaki ilerlemelerini seçti. İşte 2026 yılındaki önemli bilimsel gelişmeler...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yilin-atilimi-yapay-zeka-destekli-matematik-arastirmalari-oldu--214352",
-      "publishedAt": "2026-12-18T10:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214352/1200x675yilin-atilimi-yapay-zeka-destekli-matematik-arastirmalari-oldu.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -699,18 +735,6 @@
       "editorial": false
     },
     {
-      "id": "c55ac896ce09b9587d",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "e5453592470cc1dfb2",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
@@ -719,6 +743,18 @@
       "publishedAt": "2026-12-17T17:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "c55ac896ce09b9587d",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -783,18 +819,6 @@
       "editorial": false
     },
     {
-      "id": "4a2144990703d2f7b8",
-      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-      "summary": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen in the latest trailer. Please watch to discover the game’s new features and highlights! Mega Man: Dual Override is latest title in the",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
-      "publishedAt": "2026-12-17T00:30:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/v2-5ca1b20cd6a21693a717-1024x576.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "0b9d45cb4555313f65",
       "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
       "summary": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the Blue Bomber celebrates his 39th anniversary, continuing to commemorate a rich legacy of varying Mega Man iterations across several mediums like games, TV shows, and",
@@ -843,14 +867,14 @@
       "editorial": false
     },
     {
-      "id": "a593bec1dcfa3ddae1",
-      "title": "Achievement Unlocked: The Story Behind Fiesta Online on XBOX",
-      "summary": "Somewhere in Roumen, a small harbor town in the world of Isya, a Slime is bouncing around the same patch of grass it has been bouncing around since day one. Over the years, it has greeted millions of new adventurers. Almost everyone clicked on it. Starting today, some of them will press a button instead.",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/achievement-unlocked-the-story-behind-fiesta-online/",
-      "publishedAt": "2026-12-16T17:30:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FiestaUnicorn_1920x1080-37537a957c36855fc95c-1024x576.jpg",
+      "id": "42bffd18f024d576f0",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -863,18 +887,6 @@
       "publishedAt": "2026-12-16T17:00:00Z",
       "category": "Yapay Zeka",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "42bffd18f024d576f0",
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -975,18 +987,6 @@
       "editorial": false
     },
     {
-      "id": "472a13cd5b8ace5261",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "b56d6877563cbbc3d7",
       "title": "Lyria 4: Evolving music generation into co-production",
       "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
@@ -1007,30 +1007,6 @@
       "publishedAt": "2026-12-15T17:00:24Z",
       "category": "Oyun",
       "image": "https://live.staticflickr.com/65535/55703143630_dd778c7bfd_k.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "6c1d2ffe6674cc2aba",
-      "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
-      "summary": "There’s a moment after you cast a line when all there is to do is wait. You watch the ripples calmly spreading out, listen to the gently lapping water and watch the wildlife around you. That’s the feeling we wanted to capture in Cast n Chill, a deeply relaxing fishing game set in the Canadian",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
-      "publishedAt": "2026-12-15T13:00:10Z",
-      "category": "Oyun",
-      "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "2f65b5500a552af076",
-      "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
-      "summary": "Holiday season is upon us and 2026 is drawing to a close, but there’s still time for one more adventure. Starting today, Astro Bot joins the PlayStation Plus Game Catalog for Extra and Premium members, providing an opportunity for even more players to join in on his supersize space adventure. But before we leap into",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
-      "publishedAt": "2026-12-15T12:00:35Z",
-      "category": "Oyun",
-      "image": "https://blog.playstation.com/tachyon/2086/12/022b2493913ce664f1640982fb38b46da79d06da.jpeg",
       "language": "en",
       "editorial": false
     },
@@ -1199,6 +1175,30 @@
       "publishedAt": "2026-12-02T14:00:00Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "2095bf3e0f1c4325c7",
+      "title": "Post-quantum cryptography is still safe",
+      "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "publishedAt": "2026-12-01T01:04:14Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "a9bc069d7df2112171",
+      "title": "Introducing Search for Agents",
+      "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/search-for-agents/",
+      "publishedAt": "2026-11-25T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png",
       "language": "en",
       "editorial": false
     }
