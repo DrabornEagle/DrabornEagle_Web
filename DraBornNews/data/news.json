@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-17T21:01:33.709039Z",
+  "generatedAt": "2026-12-18T00:20:41.391766Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "28352f9752b07fb471",
+      "title": "Honor, 14.000 mAh batarya ve 7 inç ekranlı telefonunu duyurdu",
+      "summary": "Honor, büyük bataryalı yeni akıllı telefonu Power 3'ü duyurdu. 14.000 mAh batarya ve 7 inç ekranın yanı sıra iPhone 18 Pro'nun burgonya rengi, çift LED flaşıyla dikkat çekiyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/honor-power-3-duyuruldu-batarya-canavari-geliyor--214327",
+      "publishedAt": "2026-12-17T21:30:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214327/1200x675honor-power-3-duyuruldu-batarya-canavari-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "08ad755e90df1e0fc9",
       "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
@@ -639,30 +651,6 @@
       "editorial": false
     },
     {
-      "id": "4fd809089d4987e503",
-      "title": "Laptop soğutma sistemi oyun performansını nasıl etkiler?",
-      "summary": "Laptoplarda soğutma sistemi neden önemlidir, sıcaklık oyun performansını nasıl etkiler? Laptop ısınıyorsa ne yapılmalı? İşte yanıtı ve soğutucu stand gerektirmeyen en iyi oyun dizüstü bilgisayarları:",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/laptop-sogutma-sistemi-oyun-performansini-nasil-etkiler--214248",
-      "publishedAt": "2026-12-17T11:56:05Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214248/1200x675laptop-sogutma-sistemi-oyun-performansini-nasil-etkiler.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ef7870506ab6a98d03",
-      "title": "Intel Nova Lake işlemcilerin kalıp görüntüsü sızdırıldı: 288 MB BFC önbellek",
-      "summary": "Intel'in Nova Lake işlemcilerine ait ilk kalıp görüntüsü paylaşıldı. Yeni nesil masaüstü işlemcilerde 288 MB'a kadar BFC önbellek ve Intel ile TSMC üretim teknolojileri kullanılacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/intel-nova-lake-islemcilerin-goruntusu-sizdi-devasa-onbellek--214313",
-      "publishedAt": "2026-12-17T11:46:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214313/1200x675intel-nova-lake-islemcilerin-goruntusu-sizdi-devasa-onbellek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "01bfdd98f7c5029aef",
       "title": "Jeep Aralık 2026 Güncel Fiyatlar, İndirimler ve Kampanyalar",
       "summary": "Jeep Aralık 2026 sıfır araç fiyatları ve kampanyaları! Jeep modellerinin güncel fiyatlarını, indirimleri, kredi ve fırsatlarını inceleyin.",
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-08T19:06:08Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "b76c09e0d38d08d327",
+      "title": "AI safety can’t wait—We need bold action now to protect the public",
+      "summary": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving faster than our collective ability to keep the public safe. AI’s promise is enormous. From...",
+      "source": "Microsoft Blog",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "publishedAt": "2026-12-08T12:00:02Z",
+      "category": "Teknoloji",
+      "image": "",
       "language": "en",
       "editorial": false
     }
