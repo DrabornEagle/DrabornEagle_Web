@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-19T01:07:01.583581Z",
+  "generatedAt": "2026-12-19T06:05:25.519568Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "8982e0bba63c8e4c82",
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "summary": "Today, we’re excited to share that we’re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy, and Athena",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+      "publishedAt": "2026-12-19T01:42:00Z",
+      "category": "Oyun",
+      "image": "",
+      "language": "en",
+      "editorial": false
+    },
     {
       "id": "ca0ab9b35f4ff6463a",
       "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
@@ -767,18 +779,6 @@
       "publishedAt": "2026-12-17T17:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "88de4c99a453b8fce6",
-      "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
-      "summary": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas & Friends: Wonders of Sodor are available from Thursday, December 17 through Sunday, December 20. Bloodstained: Ritual of the Night, WWE 2K26 Standard Edition, and PGA TOUR 2K25 Standard",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
-      "publishedAt": "2026-12-17T16:00:00Z",
-      "category": "Oyun",
-      "image": "https://store-images.s-microsoft.com/image/apps.4715.13559635275456449.72d1efe7-e297-4b01-9ff5-81f9541bc9a1.a25cb344-59ba-49dd-8858-37563c544636?w=400&h=600",
       "language": "en",
       "editorial": false
     },
