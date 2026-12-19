@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-19T20:08:59.865973Z",
+  "generatedAt": "2026-12-19T23:21:05.414048Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "133179e9bdbad35a1c",
+      "title": "Google yeni yapay zekâsı Gemini Helium'u tanıttı: Hem daha hızlı, hem daha ucuz",
+      "summary": "Google, henüz bir ay önce tanıttığı Gemini Hydrogen modelinin yerini alacak yeni yapay zekâ modeli Gemini Helium'u duyurdu. Yeni model, kodlama maliyetlerini yüzde 30'a kadar düşürüyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti--214432",
+      "publishedAt": "2026-12-19T20:31:30Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214432/1200x675google-yeni-yapay-zeka-modeli-gemini-helium-u-tanitti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "5228322fdb2cb00150",
       "title": "Halo filmi geliyor: Xbox ve Skydance ortaklığında hazırlanacak",
@@ -263,18 +275,6 @@
       "publishedAt": "2026-12-19T08:00:00Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/214411/1200x675cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "d29a5832db315c8b28",
-      "title": "Ultra geniş monitör mü çift monitör mü? Hangisi daha verimli?",
-      "summary": "Tek monitörle hem oyun hem günlük kullanım gerçekleştirmek isteyenler için Ultra geniş monitör mü Çift monitör mü? İşte avantajları ve monitör tavsiyeleri...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ultra-genis-monitor-mu-cift-monitor-mu-hangisi-daha-verimli--214285",
-      "publishedAt": "2026-12-19T07:30:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214285/1200x675ultra-genis-monitor-mu-cift-monitor-mu-hangisi-daha-verimli.jpg",
       "language": "tr",
       "editorial": false
     },
