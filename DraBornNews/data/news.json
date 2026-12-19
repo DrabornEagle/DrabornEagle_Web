@@ -1,7 +1,115 @@
 {
-  "generatedAt": "2026-12-19T06:05:25.519568Z",
+  "generatedAt": "2026-12-19T11:52:10.106160Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "a39274f3bd7d0b6fac",
+      "title": "Samsung Galaxy Buds 4 uyuduğunuzda müziği kapatacak",
+      "summary": "Samsung Galaxy Buds 4 Galaxy Buds 4 Pro tam kablosuz kulaklık modelleri yeni bir güncelleme ile artık uykuya daldığınız anı tam olarak tespit edebilecek.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-buds-4-guncellemesi--214421",
+      "publishedAt": "2026-12-19T11:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214421/1200x675samsung-galaxy-buds-4-guncellemesi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "43d53d3e0e06a17723",
+      "title": "OnePlus Turbo 7 devasa bataryasıyla geliyor",
+      "summary": "OnePlus Turbo 7 akıllı telefon modelinde 6.78 inçlik AMOLED ekran, Dimensity 7550 Super yonga seti, 10000mAh kapasiteli batarya ve 80W hızlı şarj gibi özellikler yer alıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/oneplus-turbo-7-tanitildi-iste-ozellikleri-ve-fiyati--214419",
+      "publishedAt": "2026-12-19T10:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214419/1200x675oneplus-turbo-7-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "f97bd3daa5264a8c99",
+      "title": "Samsung, ekranlı akıllı gözlüklerini 2027'de piyasaya sürebilir",
+      "summary": "Samsung, Google Gemini entegrasyonuyla dikkat çeken yeni nesil akıllı gözlüklerini 2027 yılında piyasaya sürmeye hazırlanıyor. Cihaz, dahili ekranıyla bilgileri kullanıcıların görüş alanına taşıyacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-ekranli-akilli-gozluklerini-2027-de-piyasaya-surebilir--214418",
+      "publishedAt": "2026-12-19T10:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214418/1200x675samsung-ekranli-akilli-gozluklerini-2027-de-piyasaya-surebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "947f58df151a8101a6",
+      "title": "BİM marketler TCL akıllı televizyon ve soundbar satacak",
+      "summary": "20 Aralık BİM aktüel kataloğu teknoloji ürünleri arasında TCL markasına ait 55T61C QLED akıllı televizyon ve S45H kablosuz soundbar modelleri yer alıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/20-aralik-bim-aktuel-katalogunda-neler-var--214409",
+      "publishedAt": "2026-12-19T09:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214409/1200x67520-aralik-bim-aktuel-katalogunda-neler-var.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e0b6e32f5d8586cbad",
+      "title": "DÜNYANIN EN İLGİNÇ MİNİ SUV'U | Renault Twingo'ya sadece 2 yıldız!",
+      "summary": "Oto Gündem'de bu hafta sıra dışı elektrikli SUV Microverdi'yi, Euro NCAP'ten 2 yıldız alan Renault Twingo'yu, yeni Hyundai Bayon'u ve Türkiye'nin otomotivdeki geleceğini konuşuyoruz.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi--214414",
+      "publishedAt": "2026-12-19T09:00:25Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214414/1200x675dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "407e05ae4ec9545037",
+      "title": "GeForce RTX 3070 Ti tekrar satışa çıktı: 3080 Ti GPU'su ve dahası",
+      "summary": "Gainward, GeForce RTX 3070 Ti ekran kartını Çin'de yeniden satışa sundu. RTX 3080 Ti'dan alınan GPU'yu kullanan model, 320W güç tüketimiyle geliyor. İşte detaylar...",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi--214399",
+      "publishedAt": "2026-12-19T08:30:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/214399/1200x675geforce-rtx-3070-ti-tekrar-satisa-cikti-3080-ti-gpu-su-ve-dahasi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "7e026d6999ed332b2c",
+      "title": "Çinli Geely, Volvo'nun iki fabrikasını birden devralıyor",
+      "summary": "Çinli otomotiv devi Geely, Volvo'nun Belçika'daki fabrikasının yüzde 75'ini devralmak üzere anlaşmaya vardı. Tesiste Volvo'nun yanı sıra grubun diğer markalarına ait otomobiller de üretilecek.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor--214411",
+      "publishedAt": "2026-12-19T08:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214411/1200x675cinli-geely-volvo-nun-iki-fabrikasini-birden-devraliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "d29a5832db315c8b28",
+      "title": "Ultra geniş monitör mü çift monitör mü? Hangisi daha verimli?",
+      "summary": "Tek monitörle hem oyun hem günlük kullanım gerçekleştirmek isteyenler için Ultra geniş monitör mü Çift monitör mü? İşte avantajları ve monitör tavsiyeleri...",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/ultra-genis-monitor-mu-cift-monitor-mu-hangisi-daha-verimli--214285",
+      "publishedAt": "2026-12-19T07:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214285/1200x675ultra-genis-monitor-mu-cift-monitor-mu-hangisi-daha-verimli.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "14c3404e715a897b2a",
+      "title": "Ekran kartı fiyatları, satışları vurdu: Çin'de GPU krizi derinleşiyor",
+      "summary": "Çin'de ekran kartı sevkiyatları Kasım ayında yıllık bazda yüzde 56 geriledi. Yüksek fiyatlar, sınırlı RTX 50 stokları ve zayıflayan talep GPU pazarını baskılıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor--214398",
+      "publishedAt": "2026-12-19T06:30:00Z",
+      "category": "Donanım",
+      "image": "https://www.donanimhaber.com/images/images/haber/214398/1200x675ekran-karti-fiyatlari-satislari-vurdu-gpu-krizi-derinlesiyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "8982e0bba63c8e4c82",
       "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
@@ -243,54 +351,6 @@
       "editorial": false
     },
     {
-      "id": "b2ad27f0b612dd5e68",
-      "title": "ABD, çok güçlü Valkyrie lazer silahını teslim aldı: Seyir füzelerini durduracak",
-      "summary": "Lockheed Martin, 300 kW gücündeki Valkyrie lazer silahını ABD Ordusu'na teslim etti. Mevcut sistemden altı kat daha güçlü olan sistem, daha gelişmiş sistemlere yol açacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/abd-300-kw-gucundeki-dev-valkyrie-lazer-silahini-teslim-aldi--214364",
-      "publishedAt": "2026-12-18T16:35:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214364/1200x675abd-300-kw-gucundeki-dev-valkyrie-lazer-silahini-teslim-aldi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "43ac4d5fbe58426300",
-      "title": "Oyun telefonu arayanlar için en iyi oyuncu telefonları (2026)",
-      "summary": "PUBG için en iyi telefon hangisi diye merak edenler için tüm oyunları oynayabileceğiniz en iyi oyun telefonları burada. İşte Xiaomi, Asus ve Samsung gibi markaların oyuncu telefonları:",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/oyun-telefonu-arayanlar-icin-en-iyi-oyuncu-telefonlari--159692",
-      "publishedAt": "2026-12-18T16:28:01Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/159692/1200x675oyun-telefonu-arayanlar-icin-en-iyi-oyuncu-telefonlari.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3457183cdbd607ca82",
-      "title": "DeepSeek, V4.1-Flash-1214 ile yeniden zirvede: Bilgisayarı kendi başına kontrol edebiliyor",
-      "summary": "DeepSeek yeni modeliyle bir kez daha zirvede. DeepSeek-V4.1-Flash-1214, paralel araç kullanımı ve bilgisayar kontrolü yetenekleriyle önceki sürüme kıyasla önemli iyileştirmeler sunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi--214391",
-      "publishedAt": "2026-12-18T16:15:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214391/1200x675deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "32a35f75e4bb3c0609",
-      "title": "BOZULAN OLED TV'NİN SON DURUMU - Teknik Servis Eve Geldi!",
-      "summary": "Uygun fiyatlı OLED televizyonum bozuldu ve yaşadığım bu sorunu ilk videoda sizlerle paylaşmıştım. Bu bölümde beklenen teknik servis ziyareti gerçekleşti. Peki sonuç ne oldu? İyi seyirler!",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/bozulan-oled-tv-nin-son-durumu-teknik-servis-eve-geldi--214371",
-      "publishedAt": "2026-12-18T16:08:28Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214371/1200x675bozulan-oled-tv-nin-son-durumu-teknik-servis-eve-geldi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "5deaeedc4f145dbf66",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
@@ -312,30 +372,6 @@
       "category": "Yapay Zeka",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
       "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "68e9e4ba90c3dc8a41",
-      "title": "Dijital müzik çağında CD'lere beklenmedik ilgi: Satışlar hızla artıyor",
-      "summary": "CD satışları, özellikle Z kuşağının fiziksel müziğe yönelmesiyle yeniden yükselişe geçti. Dijital platformlara duyulan güvensizlik ve ekranlardan uzaklaşma isteği bu dönüşümü hızlandırıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/dijital-muzik-caginda-cd-lere-beklenmedik-ilgi--214395",
-      "publishedAt": "2026-12-18T15:55:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214395/1200x675dijital-muzik-caginda-cd-lere-beklenmedik-ilgi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "96db6c3126ed106c9f",
-      "title": "Honda Civic Type R tasarımlı Casio saat duyuruldu: İşte fiyatı ve özellikleri",
-      "summary": "Casio, Honda Civic Type R modellerinden ilham alan yeni Edifice saatini duyurdu. Güneş enerjisi, Bluetooth ve safir camla gelen model, 545 dolar fiyatla satışa çıkacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/honda-civic-type-r-tasarimli-casio-saat-duyuruldu--214362",
-      "publishedAt": "2026-12-18T15:14:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214362/1200x675honda-civic-type-r-tasarimli-casio-saat-duyuruldu.jpg",
-      "language": "tr",
       "editorial": false
     },
     {
@@ -387,18 +423,6 @@
       "editorial": false
     },
     {
-      "id": "1e5716cc2a9b58e723",
-      "title": "Anthropic, Claude ile yüzlerce yeni biyolojik keşif yaptı ve şimdi yardım istiyor",
-      "summary": "Anthropic, Claude yapay zekasıyla yüzlerce yeni biyolojik keşif önerisi ortaya çıkardı. Şirket, bulguların laboratuvarlarda test edilmesi için 100 milyon dolara kadar destek sağlayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti--214355",
-      "publishedAt": "2026-12-18T14:52:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214355/1200x675anthropic-claude-ile-yuzlerce-yeni-biyolojik-kesif-yapti.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "36da8a3354a89f6f4b",
       "title": "Samsung Galaxy A38 5G’nin Tasarımı Ortaya Çıktı: İşte İlk Görseller",
       "summary": "Galaxy A38 5G'nin sızdırılan kılıf görselleri tasarımın değişmeyeceğini, asıl yeniliklerin ise donanımda olacağını gösteriyor.",
@@ -407,18 +431,6 @@
       "publishedAt": "2026-12-18T14:43:07Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703727/703727-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f94faa7d208b427a28",
-      "title": "iPhone 18e ekran özellikleri ortaya çıktı: Çentiğe veda!",
-      "summary": "Apple'ın gelecek yıl tanıtacağı, serinin uygun fiyatlı modeli iPhone 18e'nin maket modeli ortaya çıktı. iPhone 17e, çentikli ekrana sahip son iPhone olacak gibi görünüyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/iphone-18e-ekran-ozellikleri-ortaya-cikti-centige-veda--214381",
-      "publishedAt": "2026-12-18T14:30:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214381/1200x675iphone-18e-ekran-ozellikleri-ortaya-cikti-centige-veda.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -635,18 +647,6 @@
       "publishedAt": "2026-12-18T08:33:47Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703585/703585-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "5655cfa11bdda2282b",
-      "title": "750 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [17-18 Aralık]",
-      "summary": "Epic Games'in bu hafta ücretsiz vereceği yeni oyun belli oldu. Her hafta oyuncuları yeni ücretsiz oyunlarla mutlu eden Epic Games peki bu hafta hangi oyunu ücretsiz yaptı?",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/epic-games-ucretsiz-oyun-17-18-aralik-h230866.html",
-      "publishedAt": "2026-12-18T07:43:55Z",
-      "category": "Oyun",
-      "image": "https://imgrosetta.webtekno.com/file/703603/703603-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
