@@ -1,7 +1,127 @@
 {
-  "generatedAt": "2026-12-19T11:52:10.106160Z",
+  "generatedAt": "2026-12-19T16:50:44.856605Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "0d89b92649ad91362c",
+      "title": "Erken evrende rekor kıran kara delik çifti keşfedildi",
+      "summary": "NASA'nın Chandra teleskobunu kullanan astronomlar, erken evrende birbirine yalnızca 570 ışık yılı uzaklıkta bulunan iki süper kütleli kara delik keşfetti. Bu keşif, yeni bir rekora işaret ediyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/erken-evrende-rekor-kiran-kara-delik-cifti-kesfedildi--214406",
+      "publishedAt": "2026-12-19T16:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214406/1200x675erken-evrende-rekor-kiran-kara-delik-cifti-kesfedildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "fdf94590bddfaaeedb",
+      "title": "WhatsApp'ın yeni sohbet çubuğu iPhone kullanıcılarına geliyor",
+      "summary": "WhatsApp, Android'in ardından iOS için de sohbet çubuğunu yeniden tasarlıyor. Yeni arayüz, genişletilmiş metin alanı ve birleşik mesaj kontrolleriyle mesajlaşma deneyimini iyileştiriyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor--214415",
+      "publishedAt": "2026-12-19T16:00:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214415/1200x675whatsapp-in-yeni-sohbet-cubugu-iphone-kullanicilarina-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "486eb6506382866752",
+      "title": "Avrupa, kendi insanlı uzay uçuşu programını başlatmak için ilk adımı attı",
+      "summary": "Avrupa, kendi astronotlarını uzaya göndermek için harekete geçti. ESA üyesi ülkeler, bağımsız insanlı uzay uçuşu programının hazırlıklarına başlanmasını onayladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/avrupa-kendi-insanli-uzay-ucusu-programini-baslatiyor--214403",
+      "publishedAt": "2026-12-19T15:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214403/1200x675avrupa-kendi-insanli-uzay-ucusu-programini-baslatiyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "0577046fb7abe625fc",
+      "title": "Meta, Muse ile kullanıcı sohbetlerini reklam verisine dönüştürüyor",
+      "summary": "Meta, Muse yapay zeka ajanıyla yapılan konuşmalardan elde edilen ilgi alanları ve alışveriş tercihlerini Facebook ve Instagram reklamlarında kullanarak reklam stratejisini genişletiyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/meta-muse-yapay-zeka-ajanini-reklam-stratejisine-dahil-ediyor--214413",
+      "publishedAt": "2026-12-19T15:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214413/1200x675meta-muse-yapay-zeka-ajanini-reklam-stratejisine-dahil-ediyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "19a90037afdc3580e1",
+      "title": "Bulut oyunlarında HDR10+ devri GeForce NOW ile başlıyor",
+      "summary": "Samsung ve NVIDIA, 2027'nin ilk yarısında HDR10+ GAMING ve HDR10+ ADAPTIVE teknolojilerini GeForce NOW'a getiriyor. Böylece GeForce NOW, bu formatları destekleyen ilk bulut oyun hizmeti olacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bulut-oyunlarinda-hdr10-devri-geforce-now-ile-basliyor--214423",
+      "publishedAt": "2026-12-19T14:30:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214423/1200x675bulut-oyunlarinda-hdr10-devri-geforce-now-ile-basliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "56a5b5bb87ddc2b637",
+      "title": "Redmi Note 18 Pro Max, 10.080 mAh'lik dev bataryayla geliyor",
+      "summary": "Xiaomi, yakında tanıtacağı Redmi Note 18 Pro Max'in batarya özelliklerini açıkladı. 10.080 mAh kapasiteli bataryayla gelecek telefon, beş yıl boyunca iki ücretsiz batarya değişimi desteği sunacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor--214405",
+      "publishedAt": "2026-12-19T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214405/1200x675redmi-note-18-pro-max-10-080-mah-lik-dev-bataryayla-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "0b4020dab3b49d411e",
+      "title": "Monitör alırken ergonomik ayak ve yükseklik ayarı neden önemli?",
+      "summary": "Monitörün ergonomik standa sahip olması sağlık açısından önemli. Peki, monitör yükseliği nasıl olmalı, kaç cm uzaklıkta olmalı? İşte yanıtı ve 2026'da alınabilecek ergonomik monitörler:",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli--214347",
+      "publishedAt": "2026-12-19T13:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214347/1200x675monitor-alirken-ergonomik-ayak-ve-yukseklik-ayari-neden-onemli.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "9d2033d5e2b809a7e1",
+      "title": "Anthropic kendi programlama dili Rattle’ı tanıttı: Rust’tan 10 kat hızlı",
+      "summary": "Anthropic, yapay zeka tarafından yazılan programların doğruluğunu matematiksel olarak kanıtlamayı hedefleyen Rattle adlı programlama dilini tanıttı. Rust’tan 10 kat daha yüksek hız vadediyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli--214416",
+      "publishedAt": "2026-12-19T13:22:12Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214416/1200x675anthropic-kendi-programlama-dilini-tanitti-rust-tan-10-kat-hizli.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "140e3bbb39d315f124",
+      "title": "İnsan refleksinden 1.000 kat hızlı tepki veren robot bacak geliştirildi",
+      "summary": "Almanya'daki Max Planck Akıllı Sistemler Enstitüsü araştırmacıları, elektrik devreleriyle kontrol edilen yapay kaslar sayesinde 0,1-0,2 milisaniyede tepki verebilen robot bacak geliştirdi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/insandan-1-000-kat-hizli-tepki-veren-robot-bacak-gelistirildi--214400",
+      "publishedAt": "2026-12-19T13:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214400/1200x675insandan-1-000-kat-hizli-tepki-veren-robot-bacak-gelistirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "5d8c53d269b96953af",
+      "title": "GPT-Live-1.2 tanıtıldı: ChatGPT artık aynı anda dinleyebiliyor, konuşabiliyor ve görebiliyor",
+      "summary": "OpenAI'ın yeni modeli GPT-Live-1.2, kullanıcıları dinlerken konuşabiliyor, telefon kamerasından gelen görüntüleri analiz edebiliyor ve ekran paylaşımı üzerinden adım adım rehberlik sunabiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor--214408",
+      "publishedAt": "2026-12-19T12:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214408/1200x675gpt-live-1-2-ile-chatgpt-artik-gordukleri-hakkinda-konusabiliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "a39274f3bd7d0b6fac",
       "title": "Samsung Galaxy Buds 4 uyuduğunuzda müziği kapatacak",
@@ -135,18 +255,6 @@
       "editorial": false
     },
     {
-      "id": "8b21dcbd50ee754306",
-      "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
-      "summary": "Samsung Galaxy S27 serisinin LPDDR6 RAM ve UFS 5.0 depolama teknolojileriyle geleceği konuşuluyordu. Yeni bir sızıntıya göre Galaxy S27 Ultra dahil serinin hiçbir modeli bu yükseltmeleri sunmayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
-      "publishedAt": "2026-12-18T22:50:22Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214394/1200x675samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "243daf884e1c3e13ca",
       "title": "Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex",
       "summary": "Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul'un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190'dan fazla ülkeye erişti.",
@@ -207,30 +315,6 @@
       "editorial": false
     },
     {
-      "id": "260c07baf1afaa902b",
-      "title": "925 beygirlik elektrikli Zeekr 8X'in menzili belli oldu",
-      "summary": "Çinli Zeekr'in tamamen elektrikli SUV modeli 8X'in batarya ve menzil değerleri ortaya çıktı. 925 beygir güç üreten dev SUV, tek şarjla 765 kilometreye kadar menzil sunacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu--214376",
-      "publishedAt": "2026-12-18T20:30:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214376/1200x675925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "2f000343842e5ca228",
-      "title": "Apple ve Micron’dan dev anlaşma: ABD’de bellek üretilecek",
-      "summary": "Apple ve Micron, ABD'de bellek üretimi için 8,5 milyar dolarlık anlaşmaya imza attı. Apple modemlerinde kullanılacak LPDDR5X belleklerin üretimi 2028'de başlayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/apple-ve-micron-dan-dev-anlasma-abd-de-bellek-uretilecek--214380",
-      "publishedAt": "2026-12-18T20:10:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214380/1200x675apple-ve-micron-dan-dev-anlasma-abd-de-bellek-uretilecek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "94215ec4cd9ad19bc5",
       "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
       "summary": "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of the biggest changes in Beyond the Limits: Elite Tournaments, along with some other exciting features coming to CarX Street. Elite Tournaments: A New",
@@ -243,66 +327,6 @@
       "editorial": false
     },
     {
-      "id": "9214435fe7a7813ff6",
-      "title": "GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor",
-      "summary": "OpenAI'ın yeni AI modeli GPT-6.3 Astra, dudak okuyarak konuşmaları çözme, el yazısını tahmin etme ve parçalanmış belgeleri yeniden oluşturma yetenekleriyle gizlilik tartışması başlattı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384",
-      "publishedAt": "2026-12-18T19:50:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214384/1200x675gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "091e3d41ed5fa18350",
-      "title": "007 First Light'ın devam oyunu geliyor: Çalışmalara resmen başlandı",
-      "summary": "James Bond yakında yeni bir macerayla oyunseverlerin karşısına çıkacak. 2026'nın en iyi oyunlarından olan 007 First Light'ın devam oyunu için çalışmalara resmen başlandı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/007-first-light-in-devam-oyunu-geliyor--214401",
-      "publishedAt": "2026-12-18T19:40:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214401/1200x675007-first-light-in-devam-oyunu-geliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "337c296109e321b4f8",
-      "title": "Thinking Machines, gerçek zamanlı etkileşim kurup konuşabilen yapay zekâsını yayınladı",
-      "summary": "OpenAI'ın eski CTO'su Mira Murati'nin kurduğu Thinking Machines, ses, görüntü ve ekran paylaşımını destekleyen gerçek zamanlı yapay zekâ modelini sınırlı erişimle kullanıma açtı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi--214389",
-      "publishedAt": "2026-12-18T19:10:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214389/1200x675thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "c133b86509cd1c7873",
-      "title": "Huawei’den büyük hedef: 2027'de 2 milyon AI çipi üretecek",
-      "summary": "Huawei, 2027'de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin'deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek--214392",
-      "publishedAt": "2026-12-18T18:47:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214392/1200x675huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "a09fb498594d231d13",
-      "title": "Dünyanın en büyük açık deniz rüzgar santrali ilk elektriğini üretti",
-      "summary": "2,9 GW kapasiteli Hornsea 3 açık deniz rüzgar santrali, ilk elektriğini İngiltere'nin ulusal şebekesine aktardı. Tamamlandığında 197 türbinle 3,3 milyon hanenin elektrik ihtiyacını karşılayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/dunyanin-en-buyuk-acik-deniz-ruzgar-santrali-hizmete-girdi--214390",
-      "publishedAt": "2026-12-18T18:05:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214390/1200x675dunyanin-en-buyuk-acik-deniz-ruzgar-santrali-hizmete-girdi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "69ea960a308dedfd00",
       "title": "TOD Çöktü mü? TOD Yayın Donma Sorunu 18 Aralık 2026",
       "summary": "TOD çöktü mü? Kasımpaşa-Fenerbahçe maçı sırasında izleyiciler TOD donma sorunu yaşıyor.",
@@ -311,18 +335,6 @@
       "publishedAt": "2026-12-18T17:42:54Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/616512/616512-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "61506094877a947b6f",
-      "title": "Apple, iki iPhone'un daha servis desteğini kesti",
-      "summary": "Apple, iPhone XS Max ve iPhone 6s Plus'ı resmen eskiyen ürünler listesine ekledi. Bu cihazlara sahip kullanıcılar artık Apple mağazaları ve yetkili servis sağlayıcılarda onarım hizmeti alamayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/apple-iki-iphone-un-daha-servis-destegini-kesti--214385",
-      "publishedAt": "2026-12-18T17:42:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214385/1200x675apple-iki-iphone-un-daha-servis-destegini-kesti.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -635,18 +647,6 @@
       "publishedAt": "2026-12-18T09:01:27Z",
       "category": "Oyun",
       "image": "https://imgrosetta.webtekno.com/file/703627/703627-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3a885f370766977c67",
-      "title": "Subaru Fiyat Listesi - Aralık 2026",
-      "summary": "Subaru Forester e-BOXER ve Crosstrek e-BOXER modellerinin Aralık 2026 güncel fiyatları, kampanyalı fiyatları ve donanım seçenekleri Webtekno’da!",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/subaru-aralik-2026-fiyat-listesi-h230857.html",
-      "publishedAt": "2026-12-18T08:33:47Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/703585/703585-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
