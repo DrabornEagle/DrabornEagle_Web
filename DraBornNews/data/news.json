@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-18T21:46:53.973587Z",
+  "generatedAt": "2026-12-19T01:07:01.583581Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "ca0ab9b35f4ff6463a",
+      "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+      "summary": "Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing the roof of a leaky shack in the Florida Keys. (Truly, the greatest medium.) But how many",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+      "publishedAt": "2026-12-18T23:00:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Screenshot-1-Dumpster-Gang-19ce3e14adc3133eef8f-1024x576.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "8b21dcbd50ee754306",
+      "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
+      "summary": "Samsung Galaxy S27 serisinin LPDDR6 RAM ve UFS 5.0 depolama teknolojileriyle geleceği konuşuluyordu. Yeni bir sızıntıya göre Galaxy S27 Ultra dahil serinin hiçbir modeli bu yükseltmeleri sunmayacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
+      "publishedAt": "2026-12-18T22:50:22Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214394/1200x675samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "243daf884e1c3e13ca",
+      "title": "Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex",
+      "summary": "Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul'un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190'dan fazla ülkeye erişti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor--214407",
+      "publishedAt": "2026-12-18T22:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214407/1200x675liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "f3a8859784e3b994b9",
       "title": "Erikli, Teknosa ve Nestle hacklendi: 124 binden fazla kişi etkilendi",
@@ -131,18 +167,6 @@
       "publishedAt": "2026-12-18T18:47:00Z",
       "category": "Donanım",
       "image": "https://www.donanimhaber.com/images/images/haber/214392/1200x675huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "8b21dcbd50ee754306",
-      "title": "Samsung Galaxy S27 serisinde LPDDR6 RAM ve UFS 5.0 depolama kullanılmayabilir",
-      "summary": "Samsung Galaxy S27 serisinin LPDDR6 RAM ve UFS 5.0 depolama teknolojileriyle geleceği konuşuluyordu. Yeni bir sızıntıya göre Galaxy S27 Ultra dahil serinin hiçbir modeli bu yükseltmeleri sunmayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir--214394",
-      "publishedAt": "2026-12-18T18:25:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214394/1200x675samsung-galaxy-s27-serisine-lpddr6-ram-ve-ufs-5-0-gelmeyebilir.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -395,18 +419,6 @@
       "publishedAt": "2026-12-18T14:15:36Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703681/703681-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "6d37f76ccad74d1e64",
-      "title": "Ekran kartları nefes alacak: Intel, VRAM tüketimini düşüren yeni teknolojisini duyurdu",
-      "summary": "Intel, oyunlardaki VRAM kullanımını yüzde 73'e kadar azaltabilen açık kaynaklı TSNC teknolojisini yayınladı. Sistem Nvidia ve AMD ekran kartlarında da çalışabiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/intel-den-devrim-niteliginde-teknoloji-vram-tuketimi-dusecek--214383",
-      "publishedAt": "2026-12-18T14:08:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214383/1200x675intel-den-devrim-niteliginde-teknoloji-vram-tuketimi-dusecek.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -767,18 +779,6 @@
       "publishedAt": "2026-12-17T16:00:00Z",
       "category": "Oyun",
       "image": "https://store-images.s-microsoft.com/image/apps.4715.13559635275456449.72d1efe7-e297-4b01-9ff5-81f9541bc9a1.a25cb344-59ba-49dd-8858-37563c544636?w=400&h=600",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "0e562501fc7638f8da",
-      "title": "How to Buy a Digital Game as a Gift This Holiday",
-      "summary": "If you want to give a game to a friend or family member this holiday season, gifting a digital game is a great and convenient option. With the Windows and XBOX stores available across consoles, PCs, handhelds, and the web, it’s easy to send a digital gift in just a few clicks. You can watch",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/xbox-digital-game-gift-gifting-holiday-2026/",
-      "publishedAt": "2026-12-17T15:00:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XBOX-FC-Gift-2026-aac6a632a43c14c3cd95-1024x540.jpg",
       "language": "en",
       "editorial": false
     },
