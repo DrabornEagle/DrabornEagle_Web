@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-20T19:30:12.508136Z",
+  "generatedAt": "2026-12-20T22:41:33.374187Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "db05ad0f0ee38a8bee",
+      "title": "Avengers: Doomsday kötü yorumlara rağmen gişede rekorla açılış yaptı",
+      "summary": "Marvel'ın bugüne kadar en düşük puan alan filmi olan Avengers: Doomsday, tüm bu kötü yorumlarlara rağmen gişede muazzam bir açılış yaptı. Öte yandan Dune 3 de beklentilerin altında kalmadı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/avengers-doomsday-kotu-yorumlara-ragmen-rekorla-acilis-yapti--214451",
+      "publishedAt": "2026-12-20T20:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214451/1200x675avengers-doomsday-kotu-yorumlara-ragmen-rekorla-acilis-yapti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "5eb300ee6d9e3a6451",
       "title": "GTA 6'ya Orta Doğu'da ikinci yasak: Satışı durduruldu!",
@@ -275,30 +287,6 @@
       "publishedAt": "2026-12-20T08:30:00Z",
       "category": "Oyun",
       "image": "https://www.donanimhaber.com/images/images/haber/214434/1200x675sony-playstation-6-teknolojisini-patentledi-iste-detaylar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "8d500f6b644056a606",
-      "title": "Araçlarda kamera zorunluluğu ertelendi! İşte yeni takvim",
-      "summary": "Resmî Gazete'de yayımlanan yönetmelik değişikliğiyle taksi, minibüs ve otobüslerde kamera zorunluluğu ertelendi. Araçların model yılına göre 2032'ye kadar uzanan yeni bir takvim belirlendi.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/araclarda-kamera-zorunlulugu-ertelendi-iste-yeni-takvim--214412",
-      "publishedAt": "2026-12-20T08:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214412/1200x675araclarda-kamera-zorunlulugu-ertelendi-iste-yeni-takvim.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "5047ee3f1c7df29bb0",
-      "title": "Grafik tasarım ve video düzenleme için monitör nasıl seçilir?",
-      "summary": "Grafik tasarım ve video düzenleme için monitör seçerken çözünürlük, panel türü ve renk doğruluğu büyük önem taşıyor. İşte farklı bütçelere uygun monitör önerileri.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri--214369",
-      "publishedAt": "2026-12-20T07:30:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214369/1200x675grafik-tasarim-icin-monitor-tavsiyeleri-ve-onerileri.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-01T01:04:14Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJ2BNEMDMP808PM28XP20T.01M8QJ2BY9QBVTW97FQN9CP9NG.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "a9bc069d7df2112171",
+      "title": "Introducing Search for Agents",
+      "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/search-for-agents/",
+      "publishedAt": "2026-11-25T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH6J3AHBJGMX9NR8JGR2V.png",
       "language": "en",
       "editorial": false
     }
