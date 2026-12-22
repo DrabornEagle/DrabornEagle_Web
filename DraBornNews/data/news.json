@@ -1,7 +1,271 @@
 {
-  "generatedAt": "2026-12-22T15:42:31.864575Z",
+  "generatedAt": "2026-12-22T21:19:47.471755Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "e586de200972b0a13e",
+      "title": "Güneş enerjisi santrallerini artık robotlar kuruyor",
+      "summary": "ABD'de güneş enerjisi kurulumlarındaki iş gücü açığı, şirketleri robotlara yöneltiyor. Yapay zeka destekli robotlar, günde 600'den fazla güneş panelinin yerleştirilmesini sağlıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gunes-enerjisi-santrallerini-artik-robotlar-kuruyor--214534",
+      "publishedAt": "2026-12-22T20:59:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214534/1200x675gunes-enerjisi-santrallerini-artik-robotlar-kuruyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e12c09c1f45ab13319",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf/",
+      "publishedAt": "2026-12-22T20:50:57Z",
+      "category": "Güvenlik",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "f2a324b8c13db4c58d",
+      "title": "Redmi Note 18 ve Note 18 Pro, dev bataryalarıyla tanıtıldı",
+      "summary": "Xiaomi, Redmi Note 18 ve Note 18 Pro modellerini Çin'de tanıttı. Dev bataryaları, büyük ekranları ve dayanıklılık özellikleriyle dikkatleri çeken modeller neler sunuyor?",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/redmi-note-18-ve-18-pro-tanitildi-iste-ozellikleri-ve-fiyatlari--214537",
+      "publishedAt": "2026-12-22T20:40:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214537/1200x675redmi-note-18-ve-18-pro-tanitildi-iste-ozellikleri-ve-fiyatlari.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "14ec5051b51c0f3f11",
+      "title": "Asus, CES’te tanıtacağı 5 yeni OLED monitör gösterdi",
+      "summary": "Asus, CES 2027'de 750 Hz'e varan yenileme hızları sunan beş yeni OLED oyuncu monitörünü tanıtacak. Şirket ayrıca ısı dağıtımını iyileştiren ThermalBridge teknolojisini duyurdu.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/asus-ces-te-tanitacagi-5-yeni-oled-monitor-gosterdi--214515",
+      "publishedAt": "2026-12-22T20:16:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214515/1200x675asus-ces-te-tanitacagi-5-yeni-oled-monitor-gosterdi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "48009c979b111ed3f2",
+      "title": "Samsung telefonlarda ilginç hata: Kendi kendine müzik çalıyor!",
+      "summary": "Bazı Samsung kullanıcıları, telefonlarının hiçbir uygulama açık değilken bile kendi kendine müzik çaldığını bildirmeye başladı. Tüm uygulamaları kapatmak da müziği durdurmuyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-telefonlarda-ilginc-sorun-kendi-kendine-muzik-caliyor--214514",
+      "publishedAt": "2026-12-22T19:54:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214514/1200x675samsung-telefonlarda-ilginc-sorun-kendi-kendine-muzik-caliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "324208a0117b6fe7e1",
+      "title": "PlayStation Store \"Yılbaşı İndirimleri\" başladı: İşte öne çıkan oyunlar",
+      "summary": "PlayStation Store Yılbaşı İndirimleri kapsamında PS5 ve PS4 oyunlarında yüzde 90'a varan indirimler başladı. Red Dead Redemption 2, Battlefield 6 ve Resident Evil 4 de kampanyada.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/playstation-store-yilbasi-indirimleri-basladi-yuzde-90-indirim--214516",
+      "publishedAt": "2026-12-22T19:32:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214516/1200x675playstation-store-yilbasi-indirimleri-basladi-yuzde-90-indirim.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "3dfee51dbd73b060c5",
+      "title": "How we got Gemini back to the frontier",
+      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "2026-12-22T19:20:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "a0eb88c6417397c0ab",
+      "title": "Avrupa'da elektrikliler, benzinli ve dizelin toplamını geçti",
+      "summary": "Avrupa Birliği'nde kasım ayında elektrikli otomobil satışları yüzde 61,9 arttı. Elektrikliler, benzinli ve dizel otomobillerin toplamını 100 bin adetten fazla geride bıraktı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/avrupa-da-elektrikliler-benzinli-ve-dizelin-toplamini-gecti--214517",
+      "publishedAt": "2026-12-22T19:10:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214517/1200x675avrupa-da-elektrikliler-benzinli-ve-dizelin-toplamini-gecti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "d58179150fd777c73a",
+      "title": "2026'nın en iyi oyunları: Yıla damga vuran 20 oyun",
+      "summary": "2026 dikkat çekici pek çok oyununun çıkışına sahne oldu. Bu listemizde, geride bıraktığımız yıla damga vuran en iyi oyunları derledik. İşte 2026'nın en iyi oyunları...",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/yilin-en-iyi-oyunlar-2026--214527",
+      "publishedAt": "2026-12-22T18:48:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214527/1200x675yilin-en-iyi-oyunlar-2026.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "64e0374e6a2edf29b4",
+      "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+      "summary": "Between endless notifications, busy schedules and the constant demands of everyday life, finding a moment of quiet can sometimes feel like a challenge. Even the video games we turn to for entertainment can demand our full attention, quick reactions and a constant drive to be “switched on”. But what if a game asked a little",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+      "publishedAt": "2026-12-22T18:30:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/CastnChill-TheFork-HD-638407da5f2352a571a7.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "e758e3490219672525",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "publishedAt": "2026-12-22T18:28:16Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "afcb09028b5ee0bf1c",
+      "title": "Çin, Dünya yörüngesinde yeni “Sputnik” anına sebep oldu",
+      "summary": "ABD, Çin'in yörüngeden füze fırlatma kabiliyetini yeni bir uzay yarışının başlangıcı olarak değerlendiriyor. Gelişme, ABD’nin Golden Dome füze savunma programını da yeniden gündeme taşıdı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cin-dunya-yorungesinde-yeni-sputnik-anina-sebep-oldu--214533",
+      "publishedAt": "2026-12-22T18:27:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214533/1200x675cin-dunya-yorungesinde-yeni-sputnik-anina-sebep-oldu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e5f350a2d260ff9e86",
+      "title": "Oppo A7 Ultra, 10 bin metreden düşme testinden sağ çıktı",
+      "summary": "Oppo, yeni A7 Ultra modelinin dayanıklılığını 10 bin metre yükseklikten gerçekleştirilen sıra dışı bir testle sergiledi. Kristal cam teknolojisine sahip telefon, testin ardından çalışmaya devam etti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/oppo-a7-ultra-10-bin-metreden-dusme-testinden-sag-cikti--214528",
+      "publishedAt": "2026-12-22T18:06:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214528/1200x675oppo-a7-ultra-10-bin-metreden-dusme-testinden-sag-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "64b2c6b093234fd0d9",
+      "title": "FSP, dahili bataryalı güç kaynaklarını tanıttı",
+      "summary": "FSP, geleneksel UPS cihazlarına alternatif olabilecek dahili bataryalı EnerXCube güç kaynağı serisini tanıttı. Yeni modeller, kesintisiz güç desteğini bilgisayarın güç kaynağına entegre ediyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/fsp-dahili-bataryali-guc-kaynaklarini-tanitti--214520",
+      "publishedAt": "2026-12-22T17:45:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214520/1200x675fsp-dahili-bataryali-guc-kaynaklarini-tanitti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "830438280164e130e6",
+      "title": "Elon Musk duyurdu: X (Twitter), beğeni ve etkileşim sayılarını gizleyecek",
+      "summary": "Sosyal medyadaki bilgi akışını kontrol etme çabası farklı şekilde tezahür etmeye devam ediyor. Son olarak da Elon Musk, X (Twitter) için tartışma yaratan bir karar aldı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/x-twitter-begeni-ve-etkilesim-sayilarini-gizleyecek--214521",
+      "publishedAt": "2026-12-22T17:24:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214521/1200x675x-twitter-begeni-ve-etkilesim-sayilarini-gizleyecek.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "4d01301b1d80e278d5",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "publishedAt": "2026-12-22T17:10:18Z",
+      "category": "Güvenlik",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "ebcbb3ca07c406c50a",
+      "title": "Enerji depolamada AI veri merkezlerinin rolü artıyor",
+      "summary": "Yapay zeka veri merkezlerinin artan elektrik ihtiyacı, enerji depolama pazarını da büyütüyor. Yeni küresel depolama talebinde bu tesislerin payının 2035'e kadar yüzde 24'e ulaşması bekleniyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
+      "publishedAt": "2026-12-22T17:03:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214523/1200x675enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "414681fe8c7ba4e3cb",
+      "title": "Simple Tools, Impossible Creations",
+      "summary": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Many XBOX games allow you to create within them. Building maps, inventing modes, designing liveries, and birthing entire worlds are all possible. But sometimes, players push things further than even the developers",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+      "publishedAt": "2026-12-22T17:00:00Z",
+      "category": "Oyun",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Minecraft-Option-A-8fb5f8a273d1b3782627-1024x438.jpg",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "00a4721a04aaa83516",
+      "title": "Manuel camlı, ekransız ve ucuz elektrikli pick-up Slate üretime girdi",
+      "summary": "Slate Auto, manuel camları ve ekransız sade kabiniyle dikkat çeken elektrikli pick-up modelinin üretimine başladı. Modüler yapıdaki araç, aksesuarlarla SUV'a da dönüştürülebiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/manuel-camli-ekransiz-elektrikli-pick-up-slate-uretime-girdi--214532",
+      "publishedAt": "2026-12-22T16:42:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214532/1200x675manuel-camli-ekransiz-elektrikli-pick-up-slate-uretime-girdi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "b5cc78522673b6c688",
+      "title": "Nvidia sayesinde Intel’e gün doğdu: Çin’den rekor yapay zeka çipi siparişi",
+      "summary": "Intel, Çinli teknoloji şirketlerinden Crescent Island yapay zeka hızlandırıcısı için dev bir sipariş aldığı bildirildi. Nvidia'nın pazardaki yokluğu Intel'e 20 milyar dolarlık gelir oluşturabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi--214529",
+      "publishedAt": "2026-12-22T16:21:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214529/1200x675intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "1220e455b88e4ffb1c",
+      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+      "summary": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026’s inclusions have only added to that growing number. As we shuffle towards the end of the year, it’s the perfect time to highlight some of the timeless games available to PlayStation Plus Premium members that you might",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+      "publishedAt": "2026-12-22T16:00:12Z",
+      "category": "Oyun",
+      "image": "",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "1defb686200bc265d7",
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "summary": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized2_OSAI_LYRIQ-HERO_2.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
     {
       "id": "daec26aa12ce61407f",
       "title": "10.080 mAh bataryalı Redmi Note 18 Pro Max tanıtıldı: İşte özellikleri ve fiyatı",
@@ -171,18 +435,6 @@
       "editorial": false
     },
     {
-      "id": "2e347c6d6c62a994b9",
-      "title": "Xbox'ta dev kesinti! Oyuncular saatlerdir oyunlarına erişemiyor",
-      "summary": "Xbox kullanıcıları bugün hiç beklemedikleri bir sorunla karşılaştı. Dünya genelinde yaşanan kesinti, oyuncuların hesaplarına giriş yapmasını engellerken oyunlara erişimi de sekteye uğratıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/xbox-ta-dev-kesinti-saatlerdir-oyun-oynanamiyor--214530",
-      "publishedAt": "2026-12-22T13:30:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214530/1200x675xbox-ta-dev-kesinti-saatlerdir-oyun-oynanamiyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "9eb1d8671def2318f7",
       "title": "Volkswagen Fabrikalarında Ocak Ayında Üretim Durabilir: İşte Sebebi",
       "summary": "G Metall oylamasının ardından Volkswagen'de 1 Ocak'tan itibaren uyarı grevleri gündeme geldi.",
@@ -219,18 +471,6 @@
       "editorial": false
     },
     {
-      "id": "72d67526a9ba064ce7",
-      "title": "İlk açık kaynak AV2 video kodlayıcısı yayınlandı",
-      "summary": "Intel destekli SVT-AV2 projesi, AV2 video standardı için ilk açık kaynak kodlayıcıyı yayımladı. Yeni yazılım, AV1'e kıyasla aynı görüntü kalitesini yaklaşık yüzde 30 daha düşük bit hızıyla sunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ilk-acik-kaynak-av2-video-kodlayicisi-yayinlandi--214510",
-      "publishedAt": "2026-12-22T12:50:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214510/1200x675ilk-acik-kaynak-av2-video-kodlayicisi-yayinlandi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "76c3362c88946ddb67",
       "title": "Google Önce İtiraf Etti, Sonra Yayından Kaldırdı: ‘’Arama Sonuçları ve Yapay Zekâ…‘’",
       "summary": "Google, Cloud blogundaki bir yazıda yapay zekâ aramalarının site tıklamalarını azalttığını kabul etti ancak yazıyı kısa sürede kaldırdı.",
@@ -255,30 +495,6 @@
       "editorial": false
     },
     {
-      "id": "2c39f1a9685d16b720",
-      "title": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
-      "summary": "Meta'nın yapay zeka modellerini eğitmek için 82 TB'tan fazla korsan kitap indirdiği iddia edildi. Mahkeme belgeleri, Mark Zuckerberg'in de söz konusu faaliyetlerden haberdar olduğunu öne sürüyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511",
-      "publishedAt": "2026-12-22T12:28:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214511/1200x675meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "a59a390b0f1438942a",
-      "title": "Galaxy Watch 6 ve Watch 7 için One UI 9 Watch yayınlandı",
-      "summary": "Samsung, Galaxy Watch 6, Watch 7 ve Watch Ultra için Wear OS 7 tabanlı One UI 9 Watch güncellemesini dağıtmaya başladı. Güncelleme ilk olarak Güney Kore ve Hindistan'da sunuluyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/galaxy-watch-6-ve-watch-7-icin-one-ui-9-watch-yayinlandi--214507",
-      "publishedAt": "2026-12-22T12:07:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214507/1200x675galaxy-watch-6-ve-watch-7-icin-one-ui-9-watch-yayinlandi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "fbd36d7ba672f1e739",
       "title": "Ferrari, 80. Yıl Dönümüne Özel Yeni Logosunu Tanıttı",
       "summary": "Ferrari'nin 80. yıl dönümü logosu gün yüzüne çıktı.",
@@ -287,18 +503,6 @@
       "publishedAt": "2026-12-22T12:05:16Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703966/703966-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "690ca4f8d8086f6b45",
-      "title": "PlayStation oyuncularının en çok ön sipariş verdiği 2027 oyunları belli oldu",
-      "summary": "Oyuncular için dolu dolu geçen bir yılın ardından 2027 de oldukça iddialı geliyor. Yayınlanan yeni bir rapor, PlayStation oyuncularının şimdiden hangi oyunlar için ön sipariş verdiğini gösteriyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/playstation-oyuncularinin-en-cok-on-siparis-verdigi-2027-oyunlari--214508",
-      "publishedAt": "2026-12-22T11:45:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214508/1200x675playstation-oyuncularinin-en-cok-on-siparis-verdigi-2027-oyunlari.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -327,18 +531,6 @@
       "editorial": false
     },
     {
-      "id": "27e5bd743ec068d32a",
-      "title": "FSR4, eski AMD ekran kartlarına Multi Frame Gen getiriyor!",
-      "summary": "Yeni NoExcuse modu, AMD FSR 4 Multi Frame Generation teknolojisini Radeon RX 6000, RX 7000 ve RX 9000 ekran kartlarına taşıyor. Desteklenen oyunlarda 6 kata kadar kare oluşturulabiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/fsr4-eski-amd-ekran-kartlarina-multi-frame-gen-getiriyor--214503",
-      "publishedAt": "2026-12-22T11:24:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214503/1200x675fsr4-eski-amd-ekran-kartlarina-multi-frame-gen-getiriyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "c2bae3ad7f0e2e142d",
       "title": "NASA Harekete Geçti: Uluslararası Uzay İstasyonu'nda Soğutma Sistemi Arızalandı",
       "summary": "NASA, Uluslararası Uzay İstasyonu'ndaki soğutma sistemi arızasını gidermek için çalışıyor.",
@@ -351,18 +543,6 @@
       "editorial": false
     },
     {
-      "id": "ca5d1fffb89978c252",
-      "title": "SpaceX, Starship’in ilk aşamasını yakaladı: Gözler ikincisinde",
-      "summary": "SpaceX, Starship'in 16. test uçuşunda Super Heavy güçlendiricisini havada yakaladı. Şirket şimdi Starship üst kademesini de kurtararak tarihi bir başarıya imza atmak istiyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/spacex-starship-in-ilk-asamasini-yakaladi-gozler-ikincisinde--214504",
-      "publishedAt": "2026-12-22T11:03:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214504/1200x675spacex-starship-in-ilk-asamasini-yakaladi-gozler-ikincisinde.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "f79ba9e8a1be385622",
       "title": "Hepsi 500 TL Altı! Amazon'da Bu Haftanın En Avantajlı Ürünleri",
       "summary": "Amazon'da fiyatı 500 TL ve altında olan ürünler arasından işinize yarayabilecek olanları sizler için seçtik.",
@@ -371,30 +551,6 @@
       "publishedAt": "2026-12-22T10:53:06Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703979/703979-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3324f3be4f106a3b69",
-      "title": "Uzun oyun akşamlarında laptop klavyesi ne kadar ısınır?",
-      "summary": "Oyun laptoplarında uzun süreli kullanımda klavye ne kadar ısınıyor? Casper Excalibur G915'in SGS test sonuçları, WASD bölgesi ve üst kasanın sıcaklığına ilişkin dikkat çekici veriler sunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/uzun-oyun-aksamlarinda-laptop-klavyesi-ne-kadar-isinir--214468",
-      "publishedAt": "2026-12-22T10:36:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214468/1200x675uzun-oyun-aksamlarinda-laptop-klavyesi-ne-kadar-isinir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "5be2278124a02fe309",
-      "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
-      "summary": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı. Şirket, yeni güvenlik önlemleriyle Claude'un yapay zeka araştırmalarına katkısını da sınırlandırmaya başlıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501",
-      "publishedAt": "2026-12-22T10:22:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214501/1200x675claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -443,54 +599,6 @@
       "publishedAt": "2026-12-22T10:01:32Z",
       "category": "Yapay Zeka",
       "image": "https://imgrosetta.webtekno.com/file/703942/703942-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "01979b924d34a3b25c",
-      "title": "Lenovo'dan katlanabilir Windows 11 bilgisayar geliyor",
-      "summary": "Lenovo Yoga Foldable Concept, 11,6 inç katlanabilir ekranı ve Windows 11 işletim sistemiyle ortaya çıktı. Konsept cihazın 5G bağlantısı ve 50 MP kamerası da bulunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/lenovo-dan-katlanabilir-windows-11-bilgisayar-geliyor--214505",
-      "publishedAt": "2026-12-22T10:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214505/1200x675lenovo-dan-katlanabilir-windows-11-bilgisayar-geliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "97976a1bc1a3f8e18c",
-      "title": "WhatsApp'tan gözden kaçan mesajlara yeni çözüm",
-      "summary": "WhatsApp'ta görmedim, duymadım dönemi bitiyor! WhatsApp, okunmamış mesajları, cevapsız aramaları ve grup davetlerini kullanıcılara e-posta yoluyla bildirecek yeni bir özelliği test ediyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/whatsapp-e-posta-hatirlatici-ozelligi-yolda--214506",
-      "publishedAt": "2026-12-22T09:38:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214506/1200x675whatsapp-e-posta-hatirlatici-ozelligi-yolda.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e704c64a94dad1866f",
-      "title": "Volkswagen'de kriz büyüyor: Ocak ayında üretim durabilir",
-      "summary": "Volkswagen'in 100 bin kişilik istihdam kesintisi ve ücretlerde düşüş öngören yeniden yapılanma planına karşı çıkan IG Metall sendikası, ocak ayında grevin önünü açtı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/volkswagen-de-kriz-buyuyor-ocak-ayinda-uretim-durabilir--214502",
-      "publishedAt": "2026-12-22T09:17:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214502/1200x675volkswagen-de-kriz-buyuyor-ocak-ayinda-uretim-durabilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3ac670130346b3598c",
-      "title": "Apple’dan iPhone'lar için kritik güvenlik güncellemesi: En kısa sürede yüklenmeli",
-      "summary": "Apple, iPhone ve iPad'leri etkileyen üç güvenlik açığını iOS 27.3.1 güncellemesiyle kapattı. Açıklardan birinin hedefli casus yazılım saldırılarında kullanılmış olabileceği belirtiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/apple-iphone-lardaki-uc-kritik-guvenlik-acigini-kapatti--214499",
-      "publishedAt": "2026-12-22T08:55:00Z",
-      "category": "Güvenlik",
-      "image": "https://www.donanimhaber.com/images/images/haber/214499/1200x675apple-iphone-lardaki-uc-kritik-guvenlik-acigini-kapatti.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -783,18 +891,6 @@
       "editorial": false
     },
     {
-      "id": "f3a24e04a0c0404f56",
-      "title": "Next Week on XBOX: New Games for December 21 to 25",
-      "summary": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Cast n Chill",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
-      "publishedAt": "2026-12-18T15:00:00Z",
-      "category": "Oyun",
-      "image": "https://store-images.s-microsoft.com/image/apps.27984.14099750867669652.829cb2e2-3fbb-4ecf-a530-e795712939c5.49c06d10-0361-4088-ba71-a476a8071c6a?w=400&h=600",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "307146aacdb011c895",
       "title": "Final Fantasy X: 25th Anniversary Interview",
       "summary": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the industry, FFX was another major generational shift. It was the first entry in the series to be",
@@ -815,18 +911,6 @@
       "publishedAt": "2026-12-18T13:01:49Z",
       "category": "Oyun",
       "image": "https://blog.playstation.com/tachyon/2026/12/f6ff0d87efac0c1b9fc54b684f0fe915525a00e7.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "08ad755e90df1e0fc9",
-      "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
-      "summary": "If you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027. The new game feels completely different from last year’s edition in the best way. This year’s game is putting online competition and gameplay customization",
-      "source": "Xbox Wire",
-      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "category": "Oyun",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/EJTackett11-PBAProBowling2027-bf4a7058ef67eb04d894-scaled.jpg",
       "language": "en",
       "editorial": false
     },
@@ -891,18 +975,6 @@
       "editorial": false
     },
     {
-      "id": "e5453592470cc1dfb2",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "c55ac896ce09b9587d",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
@@ -911,6 +983,18 @@
       "publishedAt": "2026-12-17T17:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "e5453592470cc1dfb2",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
       "language": "en",
       "editorial": false
     },
@@ -939,14 +1023,14 @@
       "editorial": false
     },
     {
-      "id": "f95a376b46bf7fc8d8",
-      "title": "Escape the Backrooms invites you to the Afterparty Update, live today",
-      "summary": "The time for celebration is over, Wanderers, now it’s time for the Afterparty. Today, we’re launching the Afterparty Update for Escape the Backrooms, bringing three new terrifying levels to the ever-expanding co-op horror. The team at Blackbird Interactive has been hard at work bringing these new levels to life, and we’re thrilled to invite you",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
-      "publishedAt": "2026-12-17T12:00:55Z",
-      "category": "Oyun",
-      "image": "https://blog.playstation.com/content/themes/playstation-2018/images/placeholder.svg",
+      "id": "3f047fbfba8735ce1f",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -963,18 +1047,6 @@
       "editorial": false
     },
     {
-      "id": "3f047fbfba8735ce1f",
-      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "7d0c9a2a72bb75093d",
       "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
       "summary": "Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.",
@@ -983,18 +1055,6 @@
       "publishedAt": "2026-12-16T18:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EAI_ID_social_share.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "42bffd18f024d576f0",
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1011,26 +1071,14 @@
       "editorial": false
     },
     {
-      "id": "ca276324674d4982b2",
-      "title": "Providing schools and parents controls for AI products",
-      "summary": "We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.",
+      "id": "42bffd18f024d576f0",
+      "title": "Generate more AI videos in Google Vids through January 31",
+      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
       "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "publishedAt": "2026-12-16T16:16:00Z",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "publishedAt": "2026-12-16T17:00:00Z",
       "category": "Teknoloji",
-      "image": "",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "ebba7d7b1d91adf38a",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "publishedAt": "2026-12-16T16:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1151,54 +1199,6 @@
       "publishedAt": "2026-12-10T10:00:00Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "a09bb12f9ff0c34f30",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "publishedAt": "2026-12-09T20:27:24Z",
-      "category": "Güvenlik",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "fa7e40b3a32c5d9abd",
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "publishedAt": "2026-12-09T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "a17d48707c4f266df6",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "publishedAt": "2026-12-09T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "70b5f85577803d02bb",
-      "title": "Making sites using Cloudflare easier to find",
-      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/ai-discovery/",
-      "publishedAt": "2026-12-08T19:06:08Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png",
       "language": "en",
       "editorial": false
     }
