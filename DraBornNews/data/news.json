@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-12-22T01:15:23.110211Z",
+  "generatedAt": "2026-12-22T07:52:28.795433Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "4e76ba626456cc204f",
+      "title": "Samsung, Galaxy S27'nin Pil Ömrünü Artıracak Yeni Modemini Tanıttı",
+      "summary": "Samsung, önceki nesle kıyasla %16’ya kadar daha az yer kaplayan yeni 5G modemi Exynos Modem 2700’ü tanıttı. Galaxy S27’de kullanılması beklenen modem, sinyalleri işlerken yapay zekâdan da yardım alıyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/samsung-galaxy-s27-exynos-modem-2700-h230978.html",
+      "publishedAt": "2026-12-22T07:50:33Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/703927/703927-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "52a2b905ae3e9ef40d",
+      "title": "Bazı Samsung Telefonlar Kendi Kendine Müzik Çalmaya Başladı (Şaka Değil)",
+      "summary": "Galaxy S26 Ultra ve F serisi dahil bazı Samsung telefonlarda kaynağı belirsiz müzik çalması kullanıcıları şaşkına çevirmiş durumda.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/bazi-samsung-telefonlar-kendi-kendine-muzik-calmaya-basladi-h230977.html",
+      "publishedAt": "2026-12-22T07:43:59Z",
+      "category": "Mobil",
+      "image": "https://imgrosetta.webtekno.com/file/703921/703921-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "3f424f9b690dba1e6c",
+      "title": "OpenAI, Voyager ile en gelişmiş yapay zekalarını şirketlere açtı: GPT-Ada tanıtıldı",
+      "summary": "OpenAI, en gelişmiş yapay zeka modellerini şirketlere ve araştırmacılara açacağı Voyager programını duyurdu. Programın ilk modeli GPT-Ada, seçilmiş kuruluşların erişimine sunulacak.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/openai-voyager-ile-en-gelismis-yapay-zekalarini-sirketlere-acti--214496",
+      "publishedAt": "2026-12-22T07:20:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214496/1200x675openai-voyager-ile-en-gelismis-yapay-zekalarini-sirketlere-acti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "625be3a98a08d6de3e",
+      "title": "Claude Opus 5.6 ve Sonnet 5.6 Modelleri Tanıtıldı",
+      "summary": "Anthropic, gelişmiş görsel algılama ve kodlama yeteneklerine sahip Claude Opus 5.6 ve Sonnet 5.6 modellerini yeni güvenlik önlemleriyle tanıttı.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-h230974.html",
+      "publishedAt": "2026-12-22T06:50:19Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/703918/703918-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "e3dfa517fe8f9084f9",
+      "title": "Claude Kullanıcılarına Yılbaşı Hediyesi: Kullanım Limitleri 2 Katına Çıkıyor",
+      "summary": "Anthropic, yılbaşı kampanyası kapsamında ücretli Claude abonelerinin kullanım limitlerini 3 Ocak 2027’ye kadar iki katına çıkarıyor. Kampanyada tek seferlik limit sıfırlama hakkından ücretsiz çıkartma paketine kadar birkaç küçük hediye daha var.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/claude-yilbasi-hediyesi-kullanim-limitleri-2-katina-cikiyor-h230971.html",
+      "publishedAt": "2026-12-22T06:46:55Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/703915/703915-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "1fa27a75592162a86e",
+      "title": "En Çok Masraf Çıkaran Arızalar ve Belirtileri",
+      "summary": "Motor, şanzıman, turbo, DPF ve elektronik arızalarının ilk belirtileri neler? 2026 raporları tavsiyeleriyle en pahalı araba arızalarını inceledik.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/en-cok-masraf-cikaran-arizalar-ve-belirtileri-h230911.html",
+      "publishedAt": "2026-12-22T06:20:55Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/703798/703798-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "f37bf0b078e2d04023",
       "title": "Lenovo’dan yapay zekâ bilgisayarlarına ilginç yaklaşım",
@@ -387,30 +459,6 @@
       "editorial": false
     },
     {
-      "id": "b894c90e150d8df591",
-      "title": "GTA 6 online modundan ilk detaylar sızdı: Çapraz platform ve dahası",
-      "summary": "GTA 6 Online dosyalarında PS5 ve Xbox arasında çapraz oyun desteğine işaret eden veriler bulundu. Sızıntıda yeni oyun modları, Shark Card ve abonelik sistemi de yer alıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/gta-6-online-icin-ilk-detaylar-sizdi-capraz-platform-ve-dahasi--214478",
-      "publishedAt": "2026-12-21T13:39:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214478/1200x675gta-6-online-icin-ilk-detaylar-sizdi-capraz-platform-ve-dahasi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "fc39ce4f9bb19e9caa",
-      "title": "Çip satışları yetmedi: Nvidia, AI GPU'ları kiralamaya hazırlanıyor",
-      "summary": "Nvidia'nın yapay zeka GPU'larını saatlik 5 dolardan kiralamayı planladığı ortaya çıktı. Yeni modelin, Çin'e yönelik çip kaçakçılığını önlemesi bekleniyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/cip-satislari-yetmedi-nvidia-gpu-lari-kiralamaya-hazirlaniyor--214469",
-      "publishedAt": "2026-12-21T13:18:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214469/1200x675cip-satislari-yetmedi-nvidia-gpu-lari-kiralamaya-hazirlaniyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "b137dbb90e67d1c15b",
       "title": "HUAWEI WiFi Mesh X2 Pro İnceleme | Webtekno",
       "summary": "Webtekno'daki bu videomuzda HUAWEI WiFi Mesh X2 Pro incelemesiyle karşınızdayız.",
@@ -419,18 +467,6 @@
       "publishedAt": "2026-12-21T13:13:39Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703909/703909-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "4b5172e557f5ffc8c7",
-      "title": "Sivrisinekler bira içen ve madde kullanan insanlara daha çok ilgi gösteriyor",
-      "summary": "Sivrisineklerin bazı insanları diğerlerinden daha fazla hedef almasının nedenlerini araştıran bilim insanları, bira tüketimi ve uyuşturucu kullanımı gibi şaşırtıcı faktörler keşfetti.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/bira-icen-ve-esrar-kullanan-insanlar-sivrisineklerin-hedefinde--214479",
-      "publishedAt": "2026-12-21T13:01:56Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214479/1200x675bira-icen-ve-esrar-kullanan-insanlar-sivrisineklerin-hedefinde.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -611,18 +647,6 @@
       "publishedAt": "2026-12-21T06:16:34Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/699895/699895-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "2f5f65356a2fc9121a",
-      "title": "Yurt Dışında da Ekspertiz Var mı?",
-      "summary": "Yurt dışında ikinci el araç alım-satımı nasıl işliyor? Yurt dışında da bizdeki gibi ekspertiz var mı? Ülkelerin yasal süreçlerini ve teknik muayene adımlarını inceliyoruz.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/yurt-disinda-ekspertiz-var-mi-h230609.html",
-      "publishedAt": "2026-12-20T10:00:03Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/702934/702934-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1175,30 +1199,6 @@
       "publishedAt": "2026-12-08T12:00:02Z",
       "category": "Teknoloji",
       "image": "",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "ec7310aae10d9a16fd",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/project-quantum-leap/",
-      "publishedAt": "2026-12-03T12:13:29Z",
-      "category": "Güvenlik",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "3b737076aa85219aa2",
-      "title": "Varlock is joining Cloudflare",
-      "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "publishedAt": "2026-12-02T14:00:00Z",
-      "category": "Güvenlik",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png",
       "language": "en",
       "editorial": false
     }
