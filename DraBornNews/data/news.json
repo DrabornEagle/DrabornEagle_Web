@@ -1,17 +1,137 @@
 {
-  "generatedAt": "2026-12-23T01:37:54.797379Z",
+  "generatedAt": "2026-12-23T08:35:16.506807Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "21ca19fcf061de6bde",
+      "title": "Toyota katı hal bataryalarda seri üretime hazırlanıyor: 1.200 km menzil hedefi",
+      "summary": "Toyota, tamamen katı hal batarya teknolojisinde önemli bir aşamayı geride bıraktı. Şirket, 1.200 kilometreye kadar menzil hedefleyen yeni bataryalarını 2027-2028 döneminde piyasaya sunmayı planlıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/toyota-kati-hal-bataryalarda-seri-uretime-hazirlaniyor--214538",
+      "publishedAt": "2026-12-23T08:33:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214538/1200x675toyota-kati-hal-bataryalarda-seri-uretime-hazirlaniyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "4dcee41ef0c98b9c69",
+      "title": "WWW'nin arkasındaki kuruluş W3C hacklendi",
+      "summary": "W3C, HTML doğrulama aracındaki kritik güvenlik açığı üzerinden siber saldırıya uğradı. Saldırganlar kullanıcıların bilgilerini ele geçirdi, kuruluş tüm kullanıcı parolalarını sıfırladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/www-nin-arkasindaki-kurulus-w3c-hacklendi--214545",
+      "publishedAt": "2026-12-23T08:12:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214545/1200x675www-nin-arkasindaki-kurulus-w3c-hacklendi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "8d8945fffa7a449a6a",
+      "title": "Fiberport, Yapay Zekayı İşletmelerin Günlük İşlerine Taşıyor",
+      "summary": "1999’a uzanan teknoloji deneyimini yazılım ürünleri ve kuruma özel projelerle sürdüren Fiberport; teknik servis, işletme yönetimi, e-ticaret, mali müşavirlik ve müşteri iletişiminde kullanılan çözümler geliştiriyor. Şirketin yaklaşımı, işletmelerin kullandığı verilerle çalışan ve yetkileri kapsamında işlem yapabilen yapay zeka uygulamalarına dayanıyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/fiberport-yapay-zekayi-isletmelerin-gunluk-islerine-tasiyor-h230998.html",
+      "publishedAt": "2026-12-23T08:10:56Z",
+      "category": "Yapay Zeka",
+      "image": "https://imgrosetta.webtekno.com/file/703975/703975-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "09e228af01ebc3e470",
+      "title": "vivo V80 Serisi Türkiye'de Satışa Çıktı: İşte Fiyatı ve Özellikleri!",
+      "summary": "ZEISS kameralı vivo V80 ve vivo V80 FE Türkiye’de satışa çıktı.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/vivo-v80-turkiye-fiyati-ozellikleri-h231064.html",
+      "publishedAt": "2026-12-23T08:03:40Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/704218/704218-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "eb2cb601fffea02250",
+      "title": "Bellek fiyatlarına karşı yeni çözüm: LPDDR5 tabanlı LPDIMM tanıtıldı",
+      "summary": "Longsys, LPDDR5 belleğin düşük güç tüketimini ve yüksek bant genişliğini SODIMM'in değiştirilebilir yapısıyla birleştiren yeni LPDIMM teknolojisini duyurdu.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/lpddr5-bellekler-artik-yukseltilebilecek-lpdimm-tanitildi--214539",
+      "publishedAt": "2026-12-23T07:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214539/1200x675lpddr5-bellekler-artik-yukseltilebilecek-lpdimm-tanitildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "1f31a8913491977e7a",
+      "title": "Eski Rockstar Çalışanından RDR 3 Açıklaması: \"Yeni Oyun İçin Çok Beklemeyeceksiniz\"",
+      "summary": "Eski bir Rockstar geliştiricisi, RDR 3'ün yapım aşamasında olduğunu ve yapay zekâ sayesinde çıkışının hızlanacağını öne sürdü.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/eski-rockstar-calisanindan-rdr-3-aciklamasi-h231055.html",
+      "publishedAt": "2026-12-23T07:03:44Z",
+      "category": "Oyun",
+      "image": "https://imgrosetta.webtekno.com/file/704188/704188-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "805754a8f1b266f595",
+      "title": "iPhone’u Kontrol Edebilen Yapay Zekâ Kılıfı Tanıtıldı: Siri’nin Yapamadıklarını Bile Yapabiliyor",
+      "summary": "Jarvis’in arkasındaki tuşa basınca iPhone’u sizin yerinize kılıf kullanmaya başlıyor. 99 dolarlık Jarvis, mesajlara yanıt yazıyor, Hinge’de profil kaydırıyor, GarageBand’deyse neye dokunacağınızı ekranın üstüne çizerek gösteriyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/iphone-kontrol-eden-yapay-zeka-kilifi-jarvis-h231049.html",
+      "publishedAt": "2026-12-23T06:46:38Z",
+      "category": "Yapay Zeka",
+      "image": "https://imgrosetta.webtekno.com/file/704179/704179-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "be40bf6e9e32783f31",
+      "title": "ChatGPT'nin Yapay Zekâ Ajanı Dots'a Toplantı Takip Özelliği Geldi",
+      "summary": "OpenAI'ın Dots ajanları artık toplantıları dinliyor, not çıkarıyor ve alınan kararlar için proaktif taslaklar hazırlıyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/chatgpt-dots-toplanti-takip-ozelligi-geldi-h231046.html",
+      "publishedAt": "2026-12-23T06:40:33Z",
+      "category": "Yapay Zeka",
+      "image": "https://imgrosetta.webtekno.com/file/704173/704173-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "04b0eba89f97ed20f4",
+      "title": "Dikkat: Spoiler İçerir! Avengers: Doomsday’de Gözden Kaçan 9 Detay",
+      "summary": "Marvel, Avengers: Doomsday ile seyircilerin aklında birçok soru işareti bıraktı. Filmde gördüğümüz bazı detaylar, aslında çok daha büyük bir hikayenin parçaları olabilir mi?",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/avengers-doomsday-gozden-kacan-9-detay-h231013.html",
+      "publishedAt": "2026-12-23T06:15:12Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/704086/704086-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "cc053c5fa3126bf8f1",
       "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
       "summary": "Paribu siber saldırıya uğradı. Sıcak cüzdanlardan yaklaşık 12,89 milyon dolar değerinde kripto para çıkışı gerçekleşti. Paribu CEO'su Yasin Oral, kullanıcı varlıkları hakkında açıklama paylaştı.",
       "source": "DonanımHaber",
       "sourceUrl": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541",
-      "publishedAt": "2026-12-23T00:44:17Z",
+      "publishedAt": "2026-12-23T02:42:28Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/214541/1200x675paribu-hacklendi-kullanici-varliklari-guvende-mi.jpg",
       "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "2c6e2407c6177a6a7e",
+      "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
+      "summary": "How we partnered with Japan’s creative community to explore generative AI, while building responsibly and respecting creators.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "publishedAt": "2026-12-23T02:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Creativity_EOY_Blog_Hero_Social.max-600x600.format-webp.webp",
+      "language": "en",
       "editorial": false
     },
     {
@@ -339,18 +459,6 @@
       "editorial": false
     },
     {
-      "id": "7ec5a6eb8f31474a65",
-      "title": "Philips Barista Brew: KAHVE TUTKUNLARININ ARADIĞI MAKİNE!",
-      "summary": "Bu videoda Philips Barista Brew yarı otomatik espresso makinesini tüm detaylarıyla inceliyoruz. Tasarımından kahve öğütücüsüne, espresso performansından merak edilen tüm detaylara değiniyoruz.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/philips-barista-brew-kahve-tutkunlarinin-aradigi-makine--214050",
-      "publishedAt": "2026-12-22T15:11:59Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214050/1200x675philips-barista-brew-kahve-tutkunlarinin-aradigi-makine.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "c7528dada5d29f9c09",
       "title": "Kendi Uygulamalarınızı Kendiniz Kodladığınız Sudan Ucuz Bir Telefon Tanıtıldı: İşte Yeni Violet Phone!",
       "summary": "99 dolarlık Violet Phone, Android yerine açık kaynaklı VioletOS kullanıyor ve uygulamalarınızı yapay zekâyla kodlamanızı sağlıyor.",
@@ -359,42 +467,6 @@
       "publishedAt": "2026-12-22T15:10:07Z",
       "category": "Mobil",
       "image": "https://imgrosetta.webtekno.com/file/704155/704155-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "bfa60f7f9aa4951cd7",
-      "title": "Apple'dan geri adım: iPhone'larda 3.taraf cihaz desteği genişliyor",
-      "summary": "Apple, Japonya'da 2027 itibarıyla üçüncü taraf akıllı saatlere bildirim yanıtlama, otomatik eşleştirme ve Wi-Fi paylaşımı desteği sunmaya hazırlanıyor. İşte detaylar...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/apple-dan-geri-adim-iphone-larda-3-taraf-cihazlara-destek--214531",
-      "publishedAt": "2026-12-22T14:55:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214531/1200x675apple-dan-geri-adim-iphone-larda-3-taraf-cihazlara-destek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ac828a481e17676cec",
-      "title": "En iyi kameralı telefonlar (2026)",
-      "summary": "Kamerası güzel telefon arayanlar için en iyi kameraya sahip telefonları sıraladık. İşte DxOMark'a göre kamerası en iyi fotoğraf çeken telefonlar listesi:",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/kamerasi-en-iyi-ceken-telefonlar--158809",
-      "publishedAt": "2026-12-22T14:50:21Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/158809/1200x675kamerasi-en-iyi-ceken-telefonlar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "baf2094d33dd5fe254",
-      "title": "Galaxy S27 serisinin işlemcisi Exynos 2700 resmen tanıtıldı: 2.nesil 2nm ve dahası",
-      "summary": "Samsung Exynos 2700'ün resmi ürün sayfasını yayınladı. 2nm üretim sürecine sahip işlemci, yüzde 33 daha hızlı GPU, yüzde 19 daha yüksek CPU performansı ve UFS 5.0 desteği sunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/galaxy-s27-serisinin-islemcisi-exynos-2700-resmen-tanitildi--214512",
-      "publishedAt": "2026-12-22T14:37:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214512/1200x675galaxy-s27-serisinin-islemcisi-exynos-2700-resmen-tanitildi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -623,78 +695,6 @@
       "publishedAt": "2026-12-22T08:43:27Z",
       "category": "Oyun",
       "image": "https://imgrosetta.webtekno.com/file/703948/703948-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "5669f3d35b1dd7ccf1",
-      "title": "WhatsApp, Kaçırılan Mesaj ve Aramalar İçin Yeni Bir Bildirim Sistemi Geliştiriyor",
-      "summary": "WhatsApp, telefonunuza ulaşmayan mesaj ve aramaları e-postayla haber veren bir özelliği test ediyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/whatsapp-kacirilan-mesaj-arama-eposta-bildirimi-h230989.html",
-      "publishedAt": "2026-12-22T08:42:49Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/703958/703958-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "18b6ab32655b2cda7e",
-      "title": "Neler Dönmüş Neler: Meta’nın Yapay Zekâ Eğitimi İçin Kullandığı Korsan Kitapların Detayları Ortaya Çıktı",
-      "summary": "Meta’nın korsan kitap davasına giren yeni belgelere göre şirket, 21 ay boyunca torrent üzerinden yüzlerce terabayt veri indirirken bir yandan da başkalarına kitap dağıttı. Meta’nın basılı kitapları toplamak için küçük kitapçı zincirlerini satın almayı bile düşündüğü ortaya çıktı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/meta-yapay-zeka-korsan-kitap-detaylari-h230983.html",
-      "publishedAt": "2026-12-22T08:42:45Z",
-      "category": "Yapay Zeka",
-      "image": "https://imgrosetta.webtekno.com/file/703934/703934-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "0ff26e0c9110d0ecf5",
-      "title": "Apple Kullanıcıları Dikkat: Yeni Güncellemeyi Sakın Atlamayın!",
-      "summary": "Apple, kritik bir açığı kapatan iOS 27.3.1 ve iPadOS 27.3.1 güncellemelerini yayınladı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/apple-kullanicilari-yeni-guncellemeyi-sakin-atlamayin-h230980.html",
-      "publishedAt": "2026-12-22T08:42:42Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/703931/703931-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "4e76ba626456cc204f",
-      "title": "Samsung, Galaxy S27'nin Pil Ömrünü Artıracak Yeni Modemini Tanıttı",
-      "summary": "Samsung, önceki nesle kıyasla %16’ya kadar daha az yer kaplayan yeni 5G modemi Exynos Modem 2700’ü tanıttı. Galaxy S27’de kullanılması beklenen modem, sinyalleri işlerken yapay zekâdan da yardım alıyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/samsung-galaxy-s27-exynos-modem-2700-h230978.html",
-      "publishedAt": "2026-12-22T07:50:33Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/703927/703927-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "52a2b905ae3e9ef40d",
-      "title": "Bazı Samsung Telefonlar Kendi Kendine Müzik Çalmaya Başladı (Şaka Değil)",
-      "summary": "Galaxy S26 Ultra ve F serisi dahil bazı Samsung telefonlarda kaynağı belirsiz müzik çalması kullanıcıları şaşkına çevirmiş durumda.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/bazi-samsung-telefonlar-kendi-kendine-muzik-calmaya-basladi-h230977.html",
-      "publishedAt": "2026-12-22T07:43:59Z",
-      "category": "Mobil",
-      "image": "https://imgrosetta.webtekno.com/file/703921/703921-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "625be3a98a08d6de3e",
-      "title": "Claude Opus 5.6 ve Sonnet 5.6 Modelleri Tanıtıldı",
-      "summary": "Anthropic, gelişmiş görsel algılama ve kodlama yeteneklerine sahip Claude Opus 5.6 ve Sonnet 5.6 modellerini yeni güvenlik önlemleriyle tanıttı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-h230974.html",
-      "publishedAt": "2026-12-22T06:50:19Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/703918/703918-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -987,18 +987,6 @@
       "editorial": false
     },
     {
-      "id": "c55ac896ce09b9587d",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "e5453592470cc1dfb2",
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
@@ -1007,6 +995,18 @@
       "publishedAt": "2026-12-17T17:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "c55ac896ce09b9587d",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1023,18 +1023,6 @@
       "editorial": false
     },
     {
-      "id": "3f047fbfba8735ce1f",
-      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "82c960500bae17b2a7",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
@@ -1043,6 +1031,18 @@
       "publishedAt": "2026-12-16T20:00:00Z",
       "category": "Yapay Zeka",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "3f047fbfba8735ce1f",
+      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "publishedAt": "2026-12-16T20:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1067,18 +1067,6 @@
       "publishedAt": "2026-12-16T17:00:00Z",
       "category": "Yapay Zeka",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_IAO1_2784x1566.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "42bffd18f024d576f0",
-      "title": "Generate more AI videos in Google Vids through January 31",
-      "summary": "Generate up to 25 free AI videos in Google Vids through January 31 using Omni and Lyria models. See what's new and start creating.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Keyword_Blog_Snippet.max-600x600.format-webp.webp",
       "language": "en",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-10T10:00:00Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "a09bb12f9ff0c34f30",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "summary": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "publishedAt": "2026-12-09T20:27:24Z",
+      "category": "Güvenlik",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png",
       "language": "en",
       "editorial": false
     }
