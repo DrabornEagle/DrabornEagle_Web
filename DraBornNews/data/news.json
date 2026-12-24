@@ -1,7 +1,139 @@
 {
-  "generatedAt": "2026-12-24T01:44:33.353861Z",
+  "generatedAt": "2026-12-24T08:34:43.704608Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "bbf3078773a1399c1c",
+      "title": "Linux çekirdeğinde 8 yıldır fark edilmeyen ciddi bir açık keşfedildi",
+      "summary": "Linux çekirdeğinde 8 yıldır fark edilmeyen Dirty Wrap açığı keşfedildi. Güvenlik sorunu, saldırganların root yetkisi kazanmasına ve Docker konteynerlerinin korumasını aşmasına imkan tanıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/linux-cekirdeginde-8-yildir-fark-edilmeyen-acik-kesfedildi--214594",
+      "publishedAt": "2026-12-24T08:22:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214594/1200x675linux-cekirdeginde-8-yildir-fark-edilmeyen-acik-kesfedildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "0a9aeb4d63ed9df290",
+      "title": "Koronavirüs salgını yeniden başladı, COVID-19 tedbirleri gündemde",
+      "summary": "Son günlerde COVID-19 salgınında dünya genelinde yaşanan artış nedeniyle Dünya Sağlık Örgütü uyarı yayınlarken bazı ülkelerde uzaktan eğitime geçildi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/koronavirus-geri-donuyor--214587",
+      "publishedAt": "2026-12-24T08:12:09Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214587/1200x675koronavirus-geri-donuyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "7a4f77b934ac3165ed",
+      "title": "Samsung Galaxy Fit 4 fiyatı ve özellikleri sızdırıldı",
+      "summary": "Samsung Galaxy Fit 4, perakende sitesinde ortaya çıktı. Listeleme, akıllı bilekliğin fiyatını ve 1,7 inç AMOLED ekran dahil teknik özelliklerini doğruluyor. İşte detaylar...",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-galaxy-fit-4-fiyati-ve-ozellikleri-sizdirildi--214595",
+      "publishedAt": "2026-12-24T08:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214595/1200x675samsung-galaxy-fit-4-fiyati-ve-ozellikleri-sizdirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "c8019936cfaa4a772a",
+      "title": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
+      "summary": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor. Deney sırasında yapay zekâ ajanları bir “sanal düğün” düzenlemişti. Ancak şirketin raporuna göre deneyin durdurulma nedeni düğün değil, bir çalışanın açtığı onaysız internet bağlantısıydı.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
+      "publishedAt": "2026-12-24T07:29:40Z",
+      "category": "Yapay Zeka",
+      "image": "https://imgrosetta.webtekno.com/file/704372/704372-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "dd8f49d3c4e22fde60",
+      "title": "Volvo’dan Tartışmalı Savunma: \"Büyük Ekranlar…\"",
+      "summary": "Volvo verilerine göre dokunmatik ekranlar yoldan bakma süresini artırmıyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/volvo-tartismali-savunma-h231139.html",
+      "publishedAt": "2026-12-24T07:29:26Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/704377/704377-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "821fcd6d7a80c8c48f",
+      "title": "Uygun fiyatlı Nothing Phone (4c) ortaya çıktı: Bu kez şeffaf tasarım yok",
+      "summary": "Nothing'in yeni bütçe dostu akıllı telefonu Phone (4c) ortaya çıktı. Sızdırılan görseller, şirketin şeffaf arka kapak ve Glyph aydınlatma sistemini ilk kez terk edeceğini gösteriyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/uygun-fiyatli-nothing-phone-4c-ortaya-cikti--214586",
+      "publishedAt": "2026-12-24T07:17:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214586/1200x675uygun-fiyatli-nothing-phone-4c-ortaya-cikti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "cab716efa9c1a57efb",
+      "title": "95 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [23-24 Aralık]",
+      "summary": "Epic Games'in bu hafta ücretsiz vereceği yeni oyun belli oldu.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/epic-games-ucretsiz-oyun-23-24-aralik-h231137.html",
+      "publishedAt": "2026-12-24T07:08:24Z",
+      "category": "Oyun",
+      "image": "https://imgrosetta.webtekno.com/file/704374/704374-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "2e462e79557162d1d2",
+      "title": "iPhone Duo 2, iPhone 18 Pro'nun kamera tasarımını benimseyebilir",
+      "summary": "Apple'ın ikinci nesil katlanabilir telefonu iPhone Duo 2 için yeni tasarım detayları ortaya çıktı. Şirketin, cihazda iPhone 18 Pro serisini andıran geniş bir kamera adasını test ettiği iddia ediliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/iphone-duo-2-iphone-18-pro-nun-kamera-tasarimini-benimseyebilir--214589",
+      "publishedAt": "2026-12-24T06:55:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214589/1200x675iphone-duo-2-iphone-18-pro-nun-kamera-tasarimini-benimseyebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "644f632d763dbb1fba",
+      "title": "Amazon, yapay zeka için 12 modüler nükleer reaktör kuruyor",
+      "summary": "Amazon, yapay zeka veri merkezlerinin artan elektrik ihtiyacını karşılamak için 12 küçük modüler nükleer reaktör geliştirmek üzere X-Energy ile üçüncü anlaşmasını imzaladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--214580",
+      "publishedAt": "2026-12-24T06:33:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214580/1200x675amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "4afdffc45d7969cf3e",
+      "title": "GPT-6.3 Astra, el yazısını yalnızca kalem sesinden çözmeyi başardı",
+      "summary": "OpenAI'ın GPT-6.3 Astra modeli, kalem sesini analiz ederek el yazısını görüntüye ihtiyaç duymadan çözmeyi başardı. Yapay zeka, ilk denemesinde 20 kelimenin 11'ini doğru tahmin etti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gpt-6-3-astra-el-yazisini-kalem-seslerinden-cozmeyi-basardi--214588",
+      "publishedAt": "2026-12-24T06:11:52Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214588/1200x675gpt-6-3-astra-el-yazisini-kalem-seslerinden-cozmeyi-basardi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "7e10a5938be1b1da4b",
+      "title": "Türk matematikçi, Sam Altman’a meydan okudu: “Gelin, tahtada anlatın”",
+      "summary": "OpenAI ve Anthropic'in matematikte tarihi problemleri çözdüğü iddiaları tartışma yarattı. Türk matematikçi Deniz Genlik, Sam Altman'ı kanıtları açıklamaya ve akademik dünyaya sunmaya davet etti.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin--214563",
+      "publishedAt": "2026-12-24T06:01:10Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214563/1200x675turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "31f1be98f0da95fab1",
       "title": "Bluetooth 7 ile ilk defa HD video aktarımı gerçekleştirildi",
@@ -71,18 +203,6 @@
       "publishedAt": "2026-12-23T19:40:00Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/214575/1200x675redmi-note-18-serisi-kuresel-pazara-farkli-isimlerle-gelebilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "0a9aeb4d63ed9df290",
-      "title": "Koronavirüs salgını yeniden başladı, COVID-19 tedbirleri gündemde",
-      "summary": "Son günlerde COVID-19 salgınında dünya genelinde yaşanan artış nedeniyle Dünya Sağlık Örgütü uyarı yayınlarken bazı ülkelerde uzaktan eğitime geçildi.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/koronavirus-geri-donuyor--214587",
-      "publishedAt": "2026-12-23T19:25:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214587/1200x675koronavirus-geri-donuyor.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -207,18 +327,6 @@
       "editorial": false
     },
     {
-      "id": "7e10a5938be1b1da4b",
-      "title": "Türk matematikçi Sam Altman’a meydan okudu: “Kanıtları gösterin”",
-      "summary": "OpenAI ve Anthropic'in matematikte tarihi problemleri çözdüğü iddiaları tartışma yarattı. Türk matematikçi Deniz Genlik, Sam Altman'ı kanıtları açıklamaya ve akademik dünyaya sunmaya davet etti.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin--214563",
-      "publishedAt": "2026-12-23T15:22:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214563/1200x675turk-matematikci-sam-altman-i-sikistirdi-kanitlari-gosterin.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "4068a0892b1c6c110a",
       "title": "Volkswagen, ID. Tiguan'ı Geliştiriyor: 713 Km Menzile Sahip ve 20 Dakikada Şarj Olacak!",
       "summary": "Volkswagen, ID.4'ün yerini alacak yeni elektrikli SUV'u ID. Tiguan'ı 90 kWh batarya, 713 km menzil ve 20 dakika şarj süresiyle güncelliyor.",
@@ -303,18 +411,6 @@
       "editorial": false
     },
     {
-      "id": "bc8385c7aa8d9496cd",
-      "title": "Çinli Moonshot'tan düşük maliyetli yeni yapay zekâ: Kimi K3.2 Flash",
-      "summary": "Moonshot, yapay zeka modellerini daha ucuza çalıştırmayı hedefleyen yeni modelini kullanıma sundu. Kimi K3.2 Flash, hem dikkat çekici fiyatları hem de donanım desteğiyle öne çıkıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash--214562",
-      "publishedAt": "2026-12-23T14:59:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214562/1200x675moonshot-tan-dusuk-maliyetli-yeni-yapay-zeka-kimi-k3-2-flash.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "ef039eb02684108858",
       "title": "Noel Baba Yola Çıktı: Kızağının Konumunu Canlı Takip Edebilirsiniz",
       "summary": "Uçuş takip platformu Flightradar24, Noel Baba’nın kızağını bu yıl da haritasına ekledi.",
@@ -327,30 +423,6 @@
       "editorial": false
     },
     {
-      "id": "7846a8781dd61412de",
-      "title": "Intel'in yeni amiral gemisi işlemcisi test edildi: İşte ilk sonuçlar",
-      "summary": "Intel Core Ultra 9 4950K, Geekbench 6.7 testinde tek çekirdekte 3.695 puan aldı. İşlemci, önceki nesil Core Ultra 9 285K'yı yüzde 22 geride bıraktı. İşte detaylar...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/intel-in-yeni-amiral-gemisi-islemcisi-test-edildi-iste-ilk-sonuc--214561",
-      "publishedAt": "2026-12-23T14:38:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214561/1200x675intel-in-yeni-amiral-gemisi-islemcisi-test-edildi-iste-ilk-sonuc.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ea61423bca17b267cc",
-      "title": "Çoğu oyun yıllar içinde küçülürken PUBG, 10. yılına daha da güçlenerek giriyor",
-      "summary": "Yaklaşık 10 yıllık geçmişine rağmen günümüzde çift haneli büyümesini sürdüren PUBG, gelir ve oyuncu performansıyla KRAFTON’un en önemli IP'lerinden biri olarak şirketin güçlenmesine katkıda bulunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/pubg-10-yilina-guclenerek-giriyor--214542",
-      "publishedAt": "2026-12-23T14:16:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214542/1200x675pubg-10-yilina-guclenerek-giriyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "c50d907be34aa3d41f",
       "title": "Nothing, 2027’de Ürün Gamını Genişletiyor: Katlanabilir Telefon, Laptop ve Akıllı Saat Yolda Olabilir!",
       "summary": "Nothing’in görüşmeleri yazıya dökebilen yeni kulaklığı Ear (note) için yayımladığı tanıtım videosunda, markanın 2027’de çıkarabileceği ürünlerin adı geçti.",
@@ -359,30 +431,6 @@
       "publishedAt": "2026-12-23T14:08:50Z",
       "category": "Mobil",
       "image": "https://imgrosetta.webtekno.com/file/704302/704302-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "a83926fdcc7829bba1",
-      "title": "Oyun laptopunun menteşesi sık açılıp kapandığında ekran açısını korur mu?",
-      "summary": "Laptoplarda menteşe dayanıklılığı, uzun süreli kullanımda ekran açısını koruması açısından önem taşıyor. Casper Excalibur G870, Intertek testinde 100.000 açma-kapama çevrimini başarıyla tamamladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/oyun-laptopunun-mentesesi-sik-acilip-kapandiginda-ekran-acisini--214473",
-      "publishedAt": "2026-12-23T14:00:38Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214473/1200x675oyun-laptopunun-mentesesi-sik-acilip-kapandiginda-ekran-acisini.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ad7c35c542bd6eab52",
-      "title": "Türkiye'de üretilen dünyanın en büyük elektrikli eskort römorkörü göreve başladı",
-      "summary": "Türkiye'deki UZMAR Tersanesi'nde inşa edilen dünyanın en büyük elektrikli eskort römorkörü Svitzer Balder, 5.913 kWh kapasiteli dev bataryasıyla İsveç'te göreve başladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/turkiye-de-uretildi-dunyanin-en-buyuk-elektrikli-romorkoru--214555",
-      "publishedAt": "2026-12-23T13:55:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214555/1200x675turkiye-de-uretildi-dunyanin-en-buyuk-elektrikli-romorkoru.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -431,30 +479,6 @@
       "publishedAt": "2026-12-23T13:48:40Z",
       "category": "Yapay Zeka",
       "image": "https://imgrosetta.webtekno.com/file/704299/704299-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e6c0b4344478fc7b6e",
-      "title": "Eski Rockstar yöneticisinden Red Dead Redemption 3 için heyecanlandıran açıklama",
-      "summary": "Rockstar Games bünyesinde GTA V ve Max Payne 3 gibi oyunlar üzerinde çalışan Joe Rubino, GTA 6'dan sonra Red Dead Redemption 3'ün gelme ihtimali hakkında heyecanlandıran açıklamalarda bulundu.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/iddia-red-dead-redemption-3-bir-suredir-hazirlik-asamasinda--214557",
-      "publishedAt": "2026-12-23T13:34:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214557/1200x675iddia-red-dead-redemption-3-bir-suredir-hazirlik-asamasinda.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ff3d4b4eed86a417a9",
-      "title": "Apple'ın 2027 takvimi: İşte iPhone 20 Pro ve beklenen modeller",
-      "summary": "Apple'ın 2027 yılında en az 18 yeni ürün tanıtması bekleniyor. Listede iPhone 20 Pro, Apple Glasses, kameralı AirPods Pro ve yeni MacBook modelleri bulunuyor. İşte detaylar...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller--214558",
-      "publishedAt": "2026-12-23T13:12:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214558/1200x675apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -551,42 +575,6 @@
       "publishedAt": "2026-12-23T10:57:41Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/704212/704212-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "77bf69d3d05d7850f9",
-      "title": "OpenAI’den Kontrolden Çıkabilecek Yapay Zekâ Ajanlarına Acil Fren: 30 Dakikada Fişi Çekiliyor!",
-      "summary": "OpenAI, yapay zekâ ajanlarıyla yürüttüğü deneyleri nasıl denetlediğini ve hangi durumlarda durdurduğunu anlattı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/openai-yapay-zeka-ajanlari-guvenlik-onlemi-h231074.html",
-      "publishedAt": "2026-12-23T10:57:20Z",
-      "category": "Yapay Zeka",
-      "image": "https://imgrosetta.webtekno.com/file/704231/704231-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e0f7361441196e0657",
-      "title": "Samsung Galaxy S27 Performans Testinde Ortaya Çıktı: Pro Modeliyle Neredeyse Aynı",
-      "summary": "Exynos 2700’lü Samsung Galaxy S27’nin ilk Geekbench sonuçları ortaya çıktı. Standart model tek çekirdekte Galaxy S27 Pro’nun yaklaşık yüzde 6 gerisinde. Ama iki telefonun arasını açan asıl sonuç, geçen yılın Galaxy S26’sının bile S27’yi geçtiği oyun fiziği testinden geliyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/samsung-galaxy-s27-geekbench-performans-testi-h231052.html",
-      "publishedAt": "2026-12-23T10:56:41Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704185/704185-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f58735a30e6ec15fbf",
-      "title": "NVIDIA App’teki Bir Hata, Tek Bir Ekran Görüntüsünün SSD'nizi Doldurmasına Yol Açıyor",
-      "summary": "NVIDIA App Overlay hatası, bilgisayar açılışında galeriyi yeniden tarayarak yüksek işlemci kullanımına ve aşırı SSD yazımına yol açıyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/nvidia-app-ssd-doldurmasina-yol-acan-hata-h231067.html",
-      "publishedAt": "2026-12-23T09:06:51Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704197/704197-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-10T14:00:00Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9H1XS7D0JPHFYMCA8ECB.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "372ed3155ea723c852",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now to try to raise awareness of the issue and minimize disruption.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-10T10:00:00Z",
+      "category": "Güvenlik",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png",
       "language": "en",
       "editorial": false
     }
