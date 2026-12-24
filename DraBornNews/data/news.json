@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-12-23T21:10:18.342549Z",
+  "generatedAt": "2026-12-24T01:44:33.353861Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "31f1be98f0da95fab1",
+      "title": "Bluetooth 7 ile ilk defa HD video aktarımı gerçekleştirildi",
+      "summary": "Bluetooth'un yeni standardı HDT üzerinden ilk defa HD video aktarımı gerçekleştirildi. Yeni standart, özellikle düşük enerji tüketimi gerektiren taşınabilir cihazlarda Wi-Fi'ye alternatif olabilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/bluetooth-7-ile-ilk-defa-hd-video-aktarimi-gerceklestirildi--214585",
+      "publishedAt": "2026-12-23T21:10:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214585/1200x675bluetooth-7-ile-ilk-defa-hd-video-aktarimi-gerceklestirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "22a570688cd6af4f88",
       "title": "Windows 11'e performans güncellemeleri geliyor: RAM tüketimi tekrar düşecek",
@@ -443,18 +455,6 @@
       "publishedAt": "2026-12-23T13:12:00Z",
       "category": "Mobil",
       "image": "https://www.donanimhaber.com/images/images/haber/214558/1200x675apple-in-2027-takvimi-iste-iphone-20-pro-ve-beklenen-modeller.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f51ddf84662f877410",
-      "title": "Japon otomotiv sektöründe sürpriz gelişme: Toyota, Nissan'a ortak olabilir",
-      "summary": "Japon basınına göre Toyota, Nissan'dan hisse satın almak için görüşmelere başladı. İki otomotiv devi arasında hibrit motor sistemlerinin tedarikini kapsayan bir iş birliği de gündemde.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/honda-ile-anlasamayan-nissan-a-toyota-ortak-olabilir--214568",
-      "publishedAt": "2026-12-23T12:49:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214568/1200x675honda-ile-anlasamayan-nissan-a-toyota-ortak-olabilir.jpg",
       "language": "tr",
       "editorial": false
     },
