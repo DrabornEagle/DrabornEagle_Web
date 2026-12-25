@@ -4,13 +4,13 @@
   "androidCode": 1,
   "shell": 1,
   "game": {
-    "url": "https://github.com/DrabornEagle/DraBornCraft/releases/download/v0.1/game.html",
-    "size": 1214288,
-    "md5": "cfe47118f770fdbdb90cc42e83ed1166"
+    "url": "https://github.com/DrabornEagle/DraBornCraft/raw/HEAD/yayin/game.html",
+    "size": 1214278,
+    "md5": "04e35488db58606d2e402d827cb87cdd"
   },
   "apk": {
-    "url": "https://github.com/DrabornEagle/DraBornCraft/releases/download/v0.1/DraBornCraft.apk",
-    "size": 16228424,
-    "md5": "0e3a54b70b1b42c29a1cc1141742b55e"
+    "url": "https://github.com/DrabornEagle/DraBornCraft/raw/HEAD/yayin/DraBornCraft.apk",
+    "size": 16228532,
+    "md5": "56a39cb4b74bed78d15935f949680a50"
   }
 }
