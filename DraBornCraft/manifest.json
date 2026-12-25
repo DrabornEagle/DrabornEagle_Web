@@ -5,12 +5,12 @@
   "shell": 1,
   "game": {
     "url": "https://github.com/DrabornEagle/DraBornCraft/raw/HEAD/yayin/game.html",
-    "size": 1214278,
-    "md5": "04e35488db58606d2e402d827cb87cdd"
+    "size": 1214309,
+    "md5": "6d5202a1d0730ab10818727c5bf33d15"
   },
   "apk": {
     "url": "https://github.com/DrabornEagle/DraBornCraft/raw/HEAD/yayin/DraBornCraft.apk",
-    "size": 16228532,
-    "md5": "56a39cb4b74bed78d15935f949680a50"
+    "size": 16229320,
+    "md5": "06832abececfcf87619bc99e219e27bb"
   }
 }
