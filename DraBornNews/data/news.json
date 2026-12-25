@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-12-24T21:11:45.747363Z",
+  "generatedAt": "2026-12-25T08:49:22.083422Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "09aefda58dfb1c3af1",
+      "title": "Ekşi Sözlük'te veri sızıntısı: IP adresleri ve özel mesajlar sızdırıldı",
+      "summary": "Ekşi Sözlük, veri ihlali yaşandığını duyurdu. Bazı kullanıcıların e-posta adresleri, IP bilgileri, doğum tarihleri ve özel mesajları ele geçirilirken, parolaların etkilenmediği açıklandı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/eksi-sozluk-te-veri-sizintisi-ip-adresleri-ve-ozel-mesajlar-sizd--214643",
+      "publishedAt": "2026-12-25T08:40:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214643/1200x675eksi-sozluk-te-veri-sizintisi-ip-adresleri-ve-ozel-mesajlar-sizd.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "eda6217bf0e17422ab",
+      "title": "Lenovo Legion Pro 7i neler sunuyor? Intel Core Ultra 9 275HX ve RTX 5090",
+      "summary": "Lenovo'nun amiral gemisi oyuncu dizüstü bilgisayarı Lenovo Legion Pro 7i test konuğumuz oldu. Intel ® Core ™ Ultra 9 275HX işlemci ve RTX 5090 ile gelen Lenovo Legion Pro 7i özellikleri neler?",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/lenovo-legion-pro-7i-inceleme-intel-core-ultra-9-275hx-ve-rtx5090--214430",
+      "publishedAt": "2026-12-25T08:36:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214430/1200x675lenovo-legion-pro-7i-inceleme-intel-core-ultra-9-275hx-ve-rtx5090.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "f8c480d08524f5645d",
+      "title": "WhatsApp'ta kuantum sonrası şifreleme dönemi başladı",
+      "summary": "WhatsApp, kuantum bilgisayarların oluşturabileceği tehditlere karşı geliştirdiği yeni şifreleme teknolojisiyle güvenliği artırıyor. Yeni sistem, herhangi bir ayar değiştirmeden ek koruma sağlıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/whatsapp-ta-kuantum-sonrasi-sifreleme-donemi-basladi--214637",
+      "publishedAt": "2026-12-25T08:14:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214637/1200x675whatsapp-ta-kuantum-sonrasi-sifreleme-donemi-basladi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "d486d12c94265d88bd",
+      "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
+      "summary": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
+      "publishedAt": "2026-12-25T08:07:45Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "9bd1d3b5018101b66b",
+      "title": "Bulaşık Makinesi Mutfak Dolaplarıyla Nasıl Bütünleşiyor? Tam Entegre Bir Mutfak Deneyiminin Tasarım Detayları",
+      "summary": "Tam ankastre makinenin kapısına mutfak dolabıyla aynı panel takılıyor. varioHinge, kapı açılırken bu panelin nasıl hareket ettiğini değiştiriyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/siemens-variohinge-tam-ankastre-bulasik-makinesi-kapak-tasarimi-h229684.html",
+      "publishedAt": "2026-12-25T08:05:30Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/699298/699298-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "14bbbdaf45c3176168",
+      "title": "Davlumbazınızı Telefonunuzdan Uzaktan Kontrol Etmeniz Nasıl Mümkün Oluyor? Siemens Home Connect ile Mutfakta Uzaktan Kontrol",
+      "summary": "Yemek pişti, davlumbaz hâlâ çalışıyor. Mutfağa dönmeden fanın durumunu görmek veya ayarını değiştirmek, uyumlu Siemens modellerinde Siemens Home Connect uygulamasıyla mümkün.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/siemens-home-connect-telefonla-davlumbaz-kontrolu-h229633.html",
+      "publishedAt": "2026-12-25T08:05:16Z",
+      "category": "Mobil",
+      "image": "https://imgrosetta.webtekno.com/file/699163/699163-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "53fe354af94b49a6ae",
+      "title": "Bir Yemeği Hazırlarken Kaç Teknolojiye Dokunuyoruz? Avrupa’nın Ankastre Liderinin Arkasındaki Alman Mühendisliği",
+      "summary": "Bir akşam yemeğinde ocağın alevinden fırının pişirme ayarına kadar birçok karar veriyoruz. Siemens’in ankastre teknolojileri, bu kararların mutfakta nasıl karşılık bulduğunu gösteriyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/siemens-avrupa-ankastre-lideri-alman-muhendisligi-mutfak-teknolojileri-h229696.html",
+      "publishedAt": "2026-12-25T08:04:53Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/699325/699325-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "d91923531b190e79e0",
+      "title": "Çin’in devasa AI veri merkezi yatırımı elektrik şebekesine takıldı",
+      "summary": "Çin'in 34 GW'lık yapay zeka veri merkezi yatırımı, 300 GW'lık elektrik üretim kapasitesine rağmen trafo yetersizliği nedeniyle yavaşlıyor. 2027'de enerji darboğazı derinleşebilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi--214628",
+      "publishedAt": "2026-12-25T07:48:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214628/1200x675cin-in-dev-ai-veri-merkezi-yatirimi-elektrik-sebekesine-takildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "5d83161ca20190e235",
+      "title": "Xiaomi ön cebe sahip valizini duyurdu",
+      "summary": "Mijia Side-Flip Suitcase 2 seyahat valizi geniş iç hacminin yanı sıra dış kısımda yer alan büyük cebi sayesinde sürekli ana bölmeyi açma ihtiyacını ortadan kaldırıyor",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/mijia-side-flip-suitcase-2-tanitildi--214633",
+      "publishedAt": "2026-12-25T07:26:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214633/1200x675mijia-side-flip-suitcase-2-tanitildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "fe33ce0059adbb40f5",
+      "title": "489 TL Değerindeki Oyun Epic Games'te Bugün Ücretsiz Oldu [24-25 Aralık]",
+      "summary": "Epic Games'in bu hafta ücretsiz vereceği yeni oyun belli oldu.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/epic-games-ucretsiz-oyun-24-25-aralik-h231217.html",
+      "publishedAt": "2026-12-25T07:12:49Z",
+      "category": "Oyun",
+      "image": "https://imgrosetta.webtekno.com/file/704563/704563-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "3c35bb75ca4f697039",
+      "title": "iPhone Duo’ya Peş Peşe Güncelleme Geliyor Ancak Sorunlar Devam Ediyor",
+      "summary": "iPhone Duo, iOS 27.3 güncellemesi ve artan uygulama desteğiyle gelişiyor ancak kamera, ağırlık ve Touch ID sorunları devam ediyor.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/iphone-duo-sorunlar-devam-ediyor-h231214.html",
+      "publishedAt": "2026-12-25T07:12:26Z",
+      "category": "Mobil",
+      "image": "https://imgrosetta.webtekno.com/file/704546/704546-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "39b17f1b51f0ad426e",
+      "title": "Cloudflare, yapay zeka destekli siber saldırılarda rekor artış bildirdi",
+      "summary": "İnternet altyapısı ve güvenlik platformu Cloudflare, yapay zeka destekli siber saldırıların artmasıyla 1 Aralık'tan bu yana müdahale taleplerinin yüzde 3.000 yükseldiğini açıkladı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor--214627",
+      "publishedAt": "2026-12-25T07:01:15Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214627/1200x675cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "2d98954674f4ccf27b",
+      "title": "İkinci el araçta 6 ay 6 bin kilometre şartı değişti: 4 aya indirildi",
+      "summary": "İkinci el otomobil piyasasını yakından ilgilendiren 6 ay 6 bin kilometre düzenlemesinde değişikliğe gidildi. Yeni karar Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti--214634",
+      "publishedAt": "2026-12-25T06:16:48Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214634/1200x675ikinci-el-aracta-6-ay-6-bin-kilometre-sarti-degisti.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "41d0d26bbff462d11f",
       "title": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
@@ -159,18 +315,6 @@
       "editorial": false
     },
     {
-      "id": "fde194004b40b4d201",
-      "title": "LG webOS 27'nin yeni ana ekranı tanıtıldı: Arayüz değişiyor!",
-      "summary": "LG, 2027 model akıllı televizyonlarında kullanacağı webOS 27 işletim sisteminin yeni ana ekranını duyurdu. Yenilenen arayüz, uygulamalar yerine içerikleri ve önerileri öne çıkarıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor--214602",
-      "publishedAt": "2026-12-24T15:29:31Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214602/1200x675lg-webos-27-nin-yeni-ana-ekrani-tanitildi-arayuz-degisiyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "0faa2487663614e07e",
       "title": "Milli Muharip Uçak KAAN'da yeni dönem: P1 prototipi ilk kez uçtu",
       "summary": "Türkiye'nin 5. nesil savaş uçağı KAAN'da yeni bir aşamaya geçildi. P0 prototipinin ilk uçuşundan yaklaşık 2 yıl 10 ay sonra havalanan P1, yeni tasarımı ve sistemleriyle dikkat çekiyor.",
@@ -279,18 +423,6 @@
       "editorial": false
     },
     {
-      "id": "5e6df63a0cccff9669",
-      "title": "LEICA İMZALI KAMERA - Insta 360 Luna Ultra!",
-      "summary": "Bu videoda Insta360 Luna Ultra’yı tüm detaylarıyla inceliyoruz. Tasarımı, kamera performansı, görüntü kalitesi, kullanımı ve sunduğu avantajlarla dikkat çeken bu kameraya yakından bakıyoruz.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/leica-imzali-kamera-insta-360-luna-ultra--214624",
-      "publishedAt": "2026-12-24T14:12:23Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214624/1200x675leica-imzali-kamera-insta-360-luna-ultra.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "b2069aed32065982da",
       "title": "Hamilelik Test Çubuğunda GTA 6 Çalıştırıldı",
       "summary": "Oyun içi yazılar okunamayacak kadar küçük olsa da YouTuber Morph, başka bir ekrana bakmadan araba çalmayı başardı. Çok geçmeden polisleri de peşine taktı.",
@@ -327,18 +459,6 @@
       "editorial": false
     },
     {
-      "id": "73d2173b6a5ea9b917",
-      "title": "Güney Kore'den 2 tonluk dev insansı robot: 600 kilogram kaldırabiliyor",
-      "summary": "Güney Kore'den 2 tonluk dev robot hamlesi geldi. 600 kilogram yük kaldırabilen Super Humanoid, ağır sanayide insan gücünün yerini alabilecek yeni bir dönemin kapısını aralıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor--214621",
-      "publishedAt": "2026-12-24T14:03:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214621/1200x675guney-kore-den-2-tonluk-dev-insansi-robot-600-kg-kaldirabiliyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "2f2e1f2fef23fecf3b",
       "title": "Casper Nirvana C100, X100, S100 ve NevoPro P40 Farkları",
       "summary": "Casper Nirvana serisinde C100 21.317 TL, S100 45.748 TL, X100 50.198 TL, NevoPro P40 59.999 TL'den başlıyor. C100 temel kullanım, X100 hafiflik ve NPU, S100 16 inç ekran ve 64 GB RAM desteği, P40 Thunderbolt 4 ve MIL-STD 810H ile öne çıkıyor.",
@@ -347,30 +467,6 @@
       "publishedAt": "2026-12-24T13:46:46Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/703234/703234-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "6a2bc6e822c68ec790",
-      "title": "15 dakikada şarj, 800 bin km garanti: Yeni BYD T5 tanıtıldı",
-      "summary": "BYD, ultra hızlı şarj teknolojisini ticari araçlarına da taşımaya başladı. Yeni elektrikli kamyon BYD T5, bataryasını yüzde 10'dan yüzde 97 doluluğa sadece 15 dakikada ulaştırabiliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/byd-den-15-dakikada-yuzde-97-sarj-olan-elektrikli-kamyon--214610",
-      "publishedAt": "2026-12-24T13:44:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214610/1200x675byd-den-15-dakikada-yuzde-97-sarj-olan-elektrikli-kamyon.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "741388a905279b3aba",
-      "title": "Claude artık bazı matematik sorularını yanıtlamayı reddediyor",
-      "summary": "Claude'un yeni modelleri, matematik alanındaki yetenekleriyle dikkat çekmişti. Ancak Anthropic'in aldığı yeni güvenlik önlemleri, bu modellerin en önemli kullanım alanlarından birini sekteye uğrattı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/anthropic-claude-un-matematik-yetenegini-kisitladi--214603",
-      "publishedAt": "2026-12-24T13:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214603/1200x675anthropic-claude-un-matematik-yetenegini-kisitladi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -423,18 +519,6 @@
       "editorial": false
     },
     {
-      "id": "fd6040c30ae9251d2d",
-      "title": "Yapay zeka çağının yeni popüler meslekleri: Cadılar ve medyumlar",
-      "summary": "Teknoloji devleri, yapay zeka rekabetinde avantaj sağlamak için alışılmadık yöntemlere başvuruyor. OpenAI ve Meta gibi şirketler, cadılardan, astrologlardan ve medyumlardan danışmanlık alıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yapay-zeka-caginin-yeni-populer-meslekleri-cadilar-ve-medyumlar--214605",
-      "publishedAt": "2026-12-24T12:39:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214605/1200x675yapay-zeka-caginin-yeni-populer-meslekleri-cadilar-ve-medyumlar.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "b5457e144b334ce6d9",
       "title": "Benzin, Dizel, Elektrik: Geçtiğimiz Ay En Çok Satan ve Gerileyenler Belli Oldu",
       "summary": "Avrupa'da elektrikli araçlar zirveye çıkarken dizel geriledi.",
@@ -467,78 +551,6 @@
       "publishedAt": "2026-12-24T09:47:02Z",
       "category": "Yapay Zeka",
       "image": "https://imgrosetta.webtekno.com/file/704405/704405-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "1300212d88d847421d",
-      "title": "Apple, iPhone Duo’nun Bakım Rehberini Yayımladı: Nelere Dikkat Etmeli?",
-      "summary": "iPhone Duo’nun menteşesine kaçan kum, telefonun açılıp kapanmasını zorlaştırabiliyor. İç ekrana sonradan takılan bir koruyucu ise cihaz katlanırken panele zarar verebiliyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/iphone-duo-bakim-kilavuzu-uyarilari-h231172.html",
-      "publishedAt": "2026-12-24T09:46:30Z",
-      "category": "Mobil",
-      "image": "https://imgrosetta.webtekno.com/file/704446/704446-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "1f31a53f3c8968f1ba",
-      "title": "Ford’a Araçlarındaki Ölümcül Bir Hata Yüzünden Dava Açıldı: Tam 700 Bin Araç Geri Çağrılmıştı!",
-      "summary": "Ford, yüz binlerce SUV'de karbonmonoksit sızıntısına yol açan kusurlu katalitik konvertörler ve iki ölüm iddiası nedeniyle dava edildi.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/ford-araclarindaki-olumcul-bir-hata-yuzunden-dava-acildi-h231151.html",
-      "publishedAt": "2026-12-24T08:30:47Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704390/704390-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f2fd25804539609a07",
-      "title": "Casio’da Veri İhlali: 1,35 Milyon Müşteri Etkilendi",
-      "summary": "Casio’nun internet mağazalarında ürün yorumları için kullandığı Yotpo’nun sistemlerine izinsiz erişildi.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/casio-veri-ihlali-musteri-kayitlari-sizdi-h231142.html",
-      "publishedAt": "2026-12-24T08:30:31Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704395/704395-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "778027706b9f6f63d5",
-      "title": "Camları Çevirmeli, Ekransız Bir Pikap Üretildi: Jeff Bezos da Yatırımcılarından...",
-      "summary": "Slate Auto, sade ve uygun fiyatlı elektrikli pikabını ABD ordusuna satmak istiyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/camlari-cevirmeli-ekransiz-bir-pikap-uretildi-h231145.html",
-      "publishedAt": "2026-12-24T08:30:25Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704383/704383-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "c8019936cfaa4a772a",
-      "title": "OpenAI, ‘Sanal Düğün’ Yapıp Kontrolden Çıkan Deneysel Yapay Zekâsını Yeniden Devreye Alıyor",
-      "summary": "OpenAI, deneysel yapay zekâ modeli EIM-1’i daha sıkı kısıtlamalarla yeniden şirket içi kullanıma açıyor. Deney sırasında yapay zekâ ajanları bir “sanal düğün” düzenlemişti. Ancak şirketin raporuna göre deneyin durdurulma nedeni düğün değil, bir çalışanın açtığı onaysız internet bağlantısıydı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/openai-eim-1-sanal-dugun-yeniden-devrede-h231134.html",
-      "publishedAt": "2026-12-24T07:29:40Z",
-      "category": "Yapay Zeka",
-      "image": "https://imgrosetta.webtekno.com/file/704372/704372-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "dd8f49d3c4e22fde60",
-      "title": "Volvo’dan Tartışmalı Savunma: \"Büyük Ekranlar…\"",
-      "summary": "Volvo verilerine göre dokunmatik ekranlar yoldan bakma süresini artırmıyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/volvo-tartismali-savunma-h231139.html",
-      "publishedAt": "2026-12-24T07:29:26Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704377/704377-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1187,18 +1199,6 @@
       "publishedAt": "2026-12-09T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "a17d48707c4f266df6",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "publishedAt": "2026-12-09T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
       "language": "en",
       "editorial": false
     }
