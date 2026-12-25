@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "build": 1,
+  "androidCode": 1,
+  "shell": 1,
+  "game": {
+    "url": "https://github.com/DrabornEagle/DraBornCraft/releases/download/v0.1/game.html",
+    "size": 1214288,
+    "md5": "cfe47118f770fdbdb90cc42e83ed1166"
+  },
+  "apk": {
+    "url": "https://github.com/DrabornEagle/DraBornCraft/releases/download/v0.1/DraBornCraft.apk",
+    "size": 16228424,
+    "md5": "0e3a54b70b1b42c29a1cc1141742b55e"
+  }
+}
