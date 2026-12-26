@@ -1,7 +1,7 @@
 {
  "version": "0.5.0",
  "code": 5,
- "build": "cfb6663e",
+ "build": "9712831a",
  "notes": [
   "Volkarth, Dağ Ezen uyandı: otuz blok boyunda, mor ışınıyla ufku biçer",
   "Müzik gerçek orkestra kayıtlarıyla yeniden bestelendi: köy, savaş ve dev temaları",
@@ -60,28 +60,28 @@
  ],
  "files": {
   "app.css": {
-   "h": "c2dcb88ee321ad7c444453ce5bbfb2b3c865f467edba2cf465e9038137ec320f",
-   "s": 61571
+   "h": "b3ee51aa3c65be81125422162d2352bcef8560e06b28fdbe23c40fb13241e2f3",
+   "s": 69364
   },
   "app.js": {
-   "h": "48f5fe4f40ddf112bf2b48a1d1f5caca36ff81e13a89e0993ad866fdd82c90bc",
-   "s": 1088669
+   "h": "2709dd5253742876dc90930e7534ad6b623e5c154caad88327cf47ae0223b13b",
+   "s": 1135540
   },
   "audio/boss_dev.mp3": {
-   "h": "83443bd321706f842b47d1204982b2a67be600a1ed7af9ad33cc5ec98fee9dd4",
-   "s": 1494248
+   "h": "532402664b06312d93ab85ea2df1c2f4f62007457c289500452c1e412cc1fe5a",
+   "s": 1434479
   },
   "audio/boss_kaiju.mp3": {
-   "h": "5fe847bdce12801a0376cc960aeb6fae37a5efedbd55c248f3784329e2e0be34",
-   "s": 1746695
+   "h": "660991f34373f42fa67f00c5ee6ea94785c39323db91b0497a634c5aba3bbd1f",
+   "s": 1646803
   },
   "audio/boss_moon.mp3": {
-   "h": "c078b098ef36bb1da29f3fd9cbd07d810f21947fe6947593bde2b7557822348b",
-   "s": 1707825
+   "h": "2a4e8361d672300134616fb814cb07070febb288f4e94071ea5b5c5b75c3ac5e",
+   "s": 1646803
   },
   "audio/boss_storm.mp3": {
-   "h": "63a98a48c616ceff880472cb5d432f06628608d93ee9e778b4db4ddfd993d073",
-   "s": 1310346
+   "h": "29a3dfe3f66a10a237f27cdd7ccf68f4acb9329c9ac9e9b81578c848d7338f8c",
+   "s": 1397281
   },
   "audio/cave.mp3": {
    "h": "ae431adcf8abe391320d7073a9e56da7705d6b4d848f437a21132d3677a11b70",
@@ -96,8 +96,8 @@
    "s": 1441167
   },
   "audio/menu.mp3": {
-   "h": "77aead11fbf3e5d97c0b1cd3d119f0e9ffd4b057c2eb66fbcfb6f04a1ae39fc6",
-   "s": 1798522
+   "h": "e3c54ba3c12cb2f1feebd399c39e812758f2a38d0f06ee37316f5f00633d2995",
+   "s": 1920984
   },
   "audio/night.mp3": {
    "h": "6cc269bdfca31292b3bbf4e86baa7908293f3daa1f6391013c5bae72f24407ed",
@@ -112,8 +112,8 @@
    "s": 416781
   },
   "audio/sfx.mp3": {
-   "h": "a1956a7d7aa60509ceb848606f925cc7099aed467c194f13cba3cabcc836686f",
-   "s": 1619793
+   "h": "9aba9591794d8202ed999688e0ebbddd7b6c5791afb85f99b17a267bd4120a41",
+   "s": 1624181
   },
   "audio/win.mp3": {
    "h": "98f7cb0722aa7c0a30ab9616f29dddfc0199634c0595dc2e177511427bdad939",
@@ -172,8 +172,8 @@
    "s": 310192
   },
   "img/icons.webp": {
-   "h": "cf89aa30016b3016d1314f11d4929cb7f5fd407e218de19a7adf73aae304b04e",
-   "s": 549440
+   "h": "3eb1c09eb937e20397358cf17f9ca1191f6914b0fd818dfb912930d438efe103",
+   "s": 548866
   },
   "img/ikon192.png": {
    "h": "f1a57030322d1d9ec25a648f71e08e29021a99ae8d9d46040f2907394ae16cd0",
@@ -196,12 +196,16 @@
    "s": 80890
   },
   "img/portre.webp": {
-   "h": "ada9f6f307ec264624d88e0bb2f3dff1d4476c69ad4f1cc589b10aefed5feb7a",
-   "s": 269206
+   "h": "7b8771ef17b8fc1eb4df34f105866e9da9da9b61379595161ea07c4ebd8db227",
+   "s": 601808
   },
   "img/surface.webp": {
    "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
    "s": 2824554
+  },
+  "img/yetenek.webp": {
+   "h": "f8c30c1ce51a5f94bd468ea6ffc09571f7d377a82428949def614a756c11d1ea",
+   "s": 105334
   },
   "index.html": {
    "h": "4be2b5a581d9723ad4eab18b62161d67b8292463f8d78b47504c6a0031273ba0",
@@ -216,12 +220,12 @@
    "s": 559
   },
   "model.bin": {
-   "h": "b053d1a5fb0925630f0eee8e7ee27228d2eb9ecfe5acd28ca6df29c1a0c25b69",
-   "s": 4857270
+   "h": "22f1f5762c3b4216a6b4a9483145740407a70d5d3c7103b3708056bac446f019",
+   "s": 5478758
   },
   "worker.js": {
-   "h": "e7e4e6fd6244605ef390a58aa231a6f4bb4d23afc80ea9ded7938d880e182728",
-   "s": 49595
+   "h": "e8f3b0eae46054cc70f4acecba6305616bf0b11ed3d79aebae153aa4d44d304d",
+   "s": 50445
   }
  }
 }
