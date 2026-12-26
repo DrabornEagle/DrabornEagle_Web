@@ -1,0 +1,40 @@
+# DraBornLands oyununun hazır web dosyalarını (dist/) kendi klasörüne kopyalar.
+name: DraBornLands web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 */6 * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: drabornlands-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/checkout@v5
+        with:
+          repository: DrabornEagle/DraBornLands
+          path: oyun
+          persist-credentials: false
+      - name: Kopyala ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s oyun/dist/index.html && test -s oyun/dist/version.json
+          rsync -a --delete oyun/dist/ DraBornLands/
+          rm -rf oyun
+          git add -A DraBornLands
+          if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "build(drabornlands): $(node -p "require('./DraBornLands/version.json').build")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main
