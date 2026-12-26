@@ -1,0 +1,62 @@
+# DraBornWorlds deposundaki son yayını siteye taşır. Yayın değişmediyse hiçbir şey yapmaz.
+name: DraBornWorlds web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: drabornworlds-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Yayını indir ve doğrula
+        id: get
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://github.com/DrabornEagle/DraBornWorlds/releases/latest/download
+          curl -fsSL --retry 3 "$base/manifest.json" -o "$RUNNER_TEMP/m.json"
+          build="$(jq -er .build "$RUNNER_TEMP/m.json")"
+          [[ "$build" =~ ^[0-9a-f]{10}$ ]]
+          if [[ "$build" == "$(jq -r .build DraBornWorlds/version.json 2>/dev/null || true)" ]]; then echo 'Güncel'; exit 0; fi
+          curl -fsSL --retry 3 "$base/web.zip" -o "$RUNNER_TEMP/web.zip"
+          echo "$(jq -er .web.sha256 "$RUNNER_TEMP/m.json")  $RUNNER_TEMP/web.zip" | sha256sum -c -
+          mkdir "$RUNNER_TEMP/web" && unzip -q "$RUNNER_TEMP/web.zip" -d "$RUNNER_TEMP/web"
+          test -s "$RUNNER_TEMP/web/index.html"
+          test "$(jq -r .build "$RUNNER_TEMP/web/version.json")" = "$build"
+          mkdir -p DraBornWorlds && rsync -a --delete "$RUNNER_TEMP/web/" DraBornWorlds/
+          echo "build=$build" >> "$GITHUB_OUTPUT"
+      - name: Yalnızca DraBornWorlds klasörünü gönder
+        if: steps.get.outputs.build != ''
+        id: publish
+        shell: bash
+        env:
+          BUILD: ${{ steps.get.outputs.build }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A DraBornWorlds
+          git diff --cached --quiet && exit 0
+          git commit -m "build(drabornworlds): yapı $BUILD"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then echo 'changed=true' >> "$GITHUB_OUTPUT"; exit 0; fi
+            git fetch origin main && git rebase origin/main
+          done
+          exit 1
+      - name: Siteyi yayınla
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main
