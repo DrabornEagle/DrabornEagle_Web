@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:19:46.932574Z",
+  "generatedAt": "2026-12-26T22:57:21.018564Z",
   "sourceCount": 7,
   "items": [
     {
@@ -287,18 +287,6 @@
       "publishedAt": "2026-12-26T07:44:47Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/699169/699169-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "17275d2fe494486173",
-      "title": "Monitörlerde ölü piksel nedir? Satın alırken nasıl kontrol edilir?",
-      "summary": "Ölü piksel nedir, monitörde nasıl anlaşılır? Yeni monitör satın alırken ölü piksel testi nasıl yapılır, hangi renklerde kontrol edilir? İşte bilmeniz gerekenler.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/olu-piksel-nedir-monitorlerde-nasil-kontrol-edilir--214649",
-      "publishedAt": "2026-12-26T07:30:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214649/1200x675olu-piksel-nedir-monitorlerde-nasil-kontrol-edilir.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-09T20:27:24Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "fa7e40b3a32c5d9abd",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
       "language": "en",
       "editorial": false
     }
