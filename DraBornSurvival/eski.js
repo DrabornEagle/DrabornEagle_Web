@@ -1,0 +1,2 @@
+/* eski motorlar oyunu ayrıştıramazsa boş ekran yerine açıklama göster */
+window.addEventListener('error',function(e){if(window.dbsAcik||!(e.message&&/SyntaxError|not defined|not a function/.test(e.message)))return;var l=document.getElementById('ld');if(l)l.innerHTML='<h2 style="color:#ffd166">Tarayıcın bu oyun için eski</h2><p style="max-width:32em;line-height:1.5;padding:0 1em">Android’de Google Play’den <b>Android System WebView</b> ve <b>Chrome</b> uygulamalarını güncelle, sonra oyunu yeniden aç.</p>';});

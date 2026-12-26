@@ -1,0 +1,147 @@
+{
+ "version": "0.1.0",
+ "code": 1,
+ "build": "b026251e",
+ "notes": [
+  "İlk sürüm: 4 kilometrekarelik diyar, 11 iklim, mağaralar",
+  "Altı sınıf, her birine dört yetenek ve kendi dövüş tarzı",
+  "Beş kadim dev: Oburgök gökyüzünden seni ve dünyayı içine çeker",
+  "Dişli Ay her gece yaklaşır, kızıl gözlü Vorlun ava çıkar",
+  "Dostunun dünyasına tek dokunuşla katıl",
+  "Eğlence modunda her eşya açık, istediğin devi çağır"
+ ],
+ "files": {
+  "app.css": {
+   "h": "b6246565062c3c12549ea37ed137e6ba46b2a91f7d2fa787ba5bf8ea3aaa823b",
+   "s": 30676
+  },
+  "app.js": {
+   "h": "e462e7495d4555064b80ed793fea041c95c1df0559619ce060f62e5d97da8dad",
+   "s": 1024292
+  },
+  "audio/boss_moon.mp3": {
+   "h": "f70c5c2551aef661fa55728ef849144bc3f79acb19e3a272c64330baaa8b6142",
+   "s": 1092067
+  },
+  "audio/boss_storm.mp3": {
+   "h": "5b284685d53d3303cb312b337cfb778c8f72e8bd3f20a0ab0e82a37b1346c461",
+   "s": 1126078
+  },
+  "audio/cave.mp3": {
+   "h": "885d5ab0fddf4005d09dd2ffc2779b7ca8a1cc9f331779f2069db2c69f800496",
+   "s": 1413530
+  },
+  "audio/day.mp3": {
+   "h": "66a30b53ced9e983958b5761027d0d3f27f2ee92906a226bd946ccc60322dada",
+   "s": 1308935
+  },
+  "audio/desert.mp3": {
+   "h": "e18ff63b8888540ecb42dbe76b150cf42835f06b1d55041cb8e98d9f30cda41e",
+   "s": 1251153
+  },
+  "audio/menu.mp3": {
+   "h": "0b900eb514c5cde4f864ebd8adf5f43bed68479b152424e1cf6454eed65e84cc",
+   "s": 1272730
+  },
+  "audio/night.mp3": {
+   "h": "e69714de7b0109c26e5664d838d5db1e5420a7125dc4f982d25f9d0902638a1c",
+   "s": 1404387
+  },
+  "audio/sfx.mp3": {
+   "h": "e6d5ae10bb9a777c2f8ff62964f1f1350b43c5b291fded0cfa1611ca5f95d86d",
+   "s": 873057
+  },
+  "audio/win.mp3": {
+   "h": "c883c6b806fcb68b744202339da6c1adfac805baa3e7d3f30da4f154b6dc7f03",
+   "s": 83427
+  },
+  "eski.js": {
+   "h": "b0810cbf051a967f9cc5a9133b383138688a42ad2aa4782471a0c00d0f1e9625",
+   "s": 533
+  },
+  "font/barlow-semi-condensed-latin-500.woff2": {
+   "h": "d267ddb72fa7de81ccd1e42b3994e527b5ad50c99e5e04a00361229fd9ab6a5d",
+   "s": 21508
+  },
+  "font/barlow-semi-condensed-latin-600.woff2": {
+   "h": "596a03e99d8ba9baa9991e1091965dcf4a4346b5b5a2f8922f10f768d8dac17f",
+   "s": 22044
+  },
+  "font/barlow-semi-condensed-latin-700.woff2": {
+   "h": "052459ef7b740ef3e8eb70eccaf2b10cf377b20f99423308e50ffd6e9b856221",
+   "s": 22280
+  },
+  "font/barlow-semi-condensed-latin-ext-500.woff2": {
+   "h": "ce940444da6ef6a260939c7dfd4e7591e4aead2c26974d030c6b2e99eed8648e",
+   "s": 13508
+  },
+  "font/barlow-semi-condensed-latin-ext-600.woff2": {
+   "h": "5208e05d4dc5a2ea386c832406bf9ebd984967d93fa4db08abf9ba0f9d2f33dd",
+   "s": 13796
+  },
+  "font/barlow-semi-condensed-latin-ext-700.woff2": {
+   "h": "6af731fd20fed6c904bb21bf6d0a86e4a75448ef4392cc52137b75069cd647c2",
+   "s": 14024
+  },
+  "font/drabornbaslik-400.woff2": {
+   "h": "4fc9077f47f1fe5ca9218466b110d261866f4d3badf56f9fb3b174ef44726944",
+   "s": 67528
+  },
+  "font/drabornbaslik-700.woff2": {
+   "h": "5c963d28eab96c40a7f8a8343ec62eb199b732c267005965e778fd5381405ade",
+   "s": 67472
+  },
+  "img/albedo.webp": {
+   "h": "66c719f4343b30b1945f07dbdd1bbd266f091eb14fc2d61e50bf53914b520ff9",
+   "s": 1723324
+  },
+  "img/icons.webp": {
+   "h": "957d5263820f096e027a4595e7b8d048486e06297e76c7b5cfa95f8dddbdf300",
+   "s": 718206
+  },
+  "img/ikon192.png": {
+   "h": "f1a57030322d1d9ec25a648f71e08e29021a99ae8d9d46040f2907394ae16cd0",
+   "s": 57437
+  },
+  "img/ikon512.png": {
+   "h": "32041d2fc240fba2f9ac68567eca4c656390bd8aa0b408c4b2e1859e2c09a490",
+   "s": 192486
+  },
+  "img/ikonmask.png": {
+   "h": "31e3325f3a247deb21d986676a60ceac6386d1bd60f9fc86ddef9291b407d385",
+   "s": 211214
+  },
+  "img/kapak.webp": {
+   "h": "56e5ffa386f5612927f84ba11fd9a2954f738f6aa497d66f83bb8a96cf1ee2ab",
+   "s": 198662
+  },
+  "img/logo.webp": {
+   "h": "c37ae263511694a6286237bfc04e469a3f755a5b622eaeaef9292542968080a9",
+   "s": 80890
+  },
+  "img/portre.webp": {
+   "h": "e8283720250632bd1b8b93e44f839aa4235f8e0c0b341f01c0857ed61e44ccbb",
+   "s": 207406
+  },
+  "img/surface.webp": {
+   "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
+   "s": 2824554
+  },
+  "index.html": {
+   "h": "4be2b5a581d9723ad4eab18b62161d67b8292463f8d78b47504c6a0031273ba0",
+   "s": 2191
+  },
+  "lisanslar.txt": {
+   "h": "70bd4f069ccd1b8da2ad74bc6b7669519b80b3fc5ee5fa1f55ed6e0e48a2f224",
+   "s": 12579
+  },
+  "manifest.webmanifest": {
+   "h": "1548295be40b04e020b8f35f97e2332fab83266d3a89f37283da3223099be780",
+   "s": 559
+  },
+  "worker.js": {
+   "h": "a228d61545b0a2a94a9040f11670de38f7e15e4e54f7f854a2fe0938be7f7a31",
+   "s": 47461
+  }
+ }
+}
