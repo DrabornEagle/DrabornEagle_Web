@@ -1,5 +1,5 @@
 // DraBornWorlds hizmet çalışanı: her yapı kendi önbelleğine iner; değişmeyen dosyalar yeniden indirilmez.
-const BUILD = 'd56bd268b1', NAME = 'dbw-' + BUILD, PRE = 'dbw-';
+const BUILD = '063e6c1cf4', NAME = 'dbw-' + BUILD, PRE = 'dbw-';
 const say = async m => { for (const c of await self.clients.matchAll({ includeUncontrolled: true })) c.postMessage(m); };
 self.addEventListener('install', e => e.waitUntil((async () => {
   const v = await (await fetch('version.json', { cache: 'no-store' })).json(), c = await caches.open(NAME), old = (await caches.keys()).filter(k => k.startsWith(PRE) && k !== NAME); let prev = null; for (const k of old) { const q = await caches.open(k), r = await q.match('version.json'); if (r) prev = { q, v: await r.clone().json() }; }
