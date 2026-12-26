@@ -12,7 +12,8 @@ const check = async () => {
   const release = await response.json(),
     active = await localVersion()
   const rev = release.build
-  if (!/^[a-f0-9]{40}$/.test(rev) || active === rev || !release.files?.['index.html']) return
+  if (!/^[a-f0-9]{40}$/.test(rev) || !release.files?.['index.html']) return
+  if (active === rev) return true
   const local = await caches.open(prefix + rev)
   const old = active ? await caches.open(prefix + active) : null
   const types = {
@@ -56,14 +57,15 @@ const check = async () => {
     if (k.startsWith(prefix) && ![prefix + rev, prefix + active, prefix + 'meta'].includes(k))
       await caches.delete(k)
   for (let c of await self.clients.matchAll()) c.postMessage({ ready: rev })
+  return true
 }
 let checking
 self.onmessage = (event) => {
-  if (event.data !== 'update') return
+  if (!['manual', 'update'].includes(event.data)) return
   checking ??= check()
     .catch(() => {})
     .finally(() => (checking = null))
-  event.waitUntil(checking)
+  event.waitUntil(checking.then((ok) => event.ports[0]?.postMessage(ok ? 'ready' : 'failed')))
 }
 self.oninstall = () => self.skipWaiting()
 self.onactivate = (event) => event.waitUntil(self.clients.claim())

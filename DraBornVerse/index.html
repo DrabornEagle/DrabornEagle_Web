@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
     />
-    <meta name="theme-color" content="#0a192b" />
+    <meta name="theme-color" content="#211614" />
     <title>DraBornVerse • Şafak Çağı</title>
     <meta
       name="description"
@@ -15,8 +15,8 @@
     <link rel="icon" href="./crest.svg" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="preload" href="./valley.webp" as="image" />
-    <script type="module" crossorigin src="/DraBornVerse/assets/index-BJCPw-fX.js"></script>
-    <link rel="stylesheet" crossorigin href="/DraBornVerse/assets/index-CoL_oEKl.css">
+    <script type="module" crossorigin src="/DraBornVerse/assets/index-HCqCcIKE.js"></script>
+    <link rel="stylesheet" crossorigin href="/DraBornVerse/assets/index-DFcvj2JT.css">
   </head>
   <body>
     <main id="home">
@@ -74,8 +74,10 @@
         <span id="server"><em></em>Bağlanıyor…</span
         ><span class="links"
           ><button data-act="download"><i data-lucide="download"></i> Android</button
+          ><button data-act="update" aria-label="Güncellemeleri denetle">
+            <i data-lucide="refresh-cw"></i><span class="checkText">Güncellemeleri denetle</span></button
           ><button data-act="news"><i data-lucide="scroll-text"></i> Sürüm notları</button
-          ><span>v0.1</span></span
+          ><span>v0.1.1</span></span
         >
       </footer>
     </main>
@@ -99,6 +101,9 @@
           ><button data-act="craft" title="Üret (C)"><i data-lucide="hammer"></i></button
           ><button data-act="menu" title="Menü (Esc)"><i data-lucide="menu"></i></button>
         </div>
+        <button id="flight" hidden data-act="flight" aria-pressed="false">
+          <i data-lucide="feather"></i><span>Uç</span>
+        </button>
         <div id="labels"></div>
         <div id="hurt"></div>
         <div id="cross"></div>
@@ -109,6 +114,9 @@
         </div>
         <div id="mobile">
           <div id="stick"><b></b></div>
+          <button class="descend" hidden data-hold="descend" aria-label="Alçal">
+            <i data-lucide="arrow-down"></i>
+          </button>
           <button class="hit" data-hold="attack" aria-label="Vur"><i data-lucide="swords"></i></button
           ><button class="hop" data-hold="jump" aria-label="Zıpla"><i data-lucide="arrow-up"></i></button
           ><button class="place" data-hold="place" aria-label="Yerleştir"><i data-lucide="box"></i></button>
