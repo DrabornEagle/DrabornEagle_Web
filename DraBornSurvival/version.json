@@ -1,17 +1,29 @@
 {
- "version": "0.4.0",
- "code": 4,
- "build": "861d5bbb",
+ "version": "0.5.0",
+ "code": 5,
+ "build": "cfb6663e",
  "notes": [
-  "Launcher yeni destansı ana temayla açılır, dev savaşlarının müziği yenilendi",
-  "Her kahramanın kendi yüzü var: farklı yüz hatları ve yeni saç kesimleri",
-  "Uçarken kılıç, çekiç, mızrak ve asayla saldır: yukarı da aşağı da vurursun",
-  "1. şahıs görünümü baştan yapıldı, eldeki eşya ve bloklar düzgün durur",
-  "Bloklar gerçekten çatlayıp parça parça kırılır",
-  "Yetenek düğmeleri açılıp kapanır, görüş açısı 57 ile başlar",
-  "Eğlence: yeni eşya ve sınıf ekranı, Çevreyi temizle devi de gönderir"
+  "Volkarth, Dağ Ezen uyandı: otuz blok boyunda, mor ışınıyla ufku biçer",
+  "Müzik gerçek orkestra kayıtlarıyla yeniden bestelendi: köy, savaş ve dev temaları",
+  "Silah, vuruş, büyü ve canavar sesleri baştan yapıldı, cızırtı giderildi",
+  "Rüzgâr ve yağmur artık tekrar ettiği belli olmadan akar",
+  "Dostlarınla aynı dünyada saat herkeste aynı",
+  "Devler akıcı yürür ve döner, bloklar daha ağır kırılır",
+  "Uç düğmesi yalnız Eğlence modunda, Gizlilik Politikası Ayarlar'da"
  ],
  "gecmis": [
+  {
+   "version": "0.4.0",
+   "notes": [
+    "Launcher yeni destansı ana temayla açılır, dev savaşlarının müziği yenilendi",
+    "Her kahramanın kendi yüzü var: farklı yüz hatları ve yeni saç kesimleri",
+    "Uçarken kılıç, çekiç, mızrak ve asayla saldır: yukarı da aşağı da vurursun",
+    "1. şahıs görünümü baştan yapıldı, eldeki eşya ve bloklar düzgün durur",
+    "Bloklar gerçekten çatlayıp parça parça kırılır",
+    "Yetenek düğmeleri açılıp kapanır, görüş açısı 57 ile başlar",
+    "Eğlence: yeni eşya ve sınıf ekranı, Çevreyi temizle devi de gönderir"
+   ]
+  },
   {
    "version": "0.3.0",
    "notes": [
@@ -48,52 +60,68 @@
  ],
  "files": {
   "app.css": {
-   "h": "a86ab6f8f625dd675360d0eb186ce1a308913557f15ae8925dccb5e2e06044a2",
-   "s": 60176
+   "h": "c2dcb88ee321ad7c444453ce5bbfb2b3c865f467edba2cf465e9038137ec320f",
+   "s": 61571
   },
   "app.js": {
-   "h": "5662ef3eeb032c20f2a6e697e8e0e5e948c64796f897322a5aeb36c21d16b469",
-   "s": 1063194
+   "h": "48f5fe4f40ddf112bf2b48a1d1f5caca36ff81e13a89e0993ad866fdd82c90bc",
+   "s": 1088669
   },
   "audio/boss_dev.mp3": {
-   "h": "ce77bdb8e29119113a850c8ca7db5292c6c78b3018ea59d12b01eff3762fe2e8",
-   "s": 1495084
+   "h": "83443bd321706f842b47d1204982b2a67be600a1ed7af9ad33cc5ec98fee9dd4",
+   "s": 1494248
+  },
+  "audio/boss_kaiju.mp3": {
+   "h": "5fe847bdce12801a0376cc960aeb6fae37a5efedbd55c248f3784329e2e0be34",
+   "s": 1746695
   },
   "audio/boss_moon.mp3": {
-   "h": "0db9eae48ee89dc5fe28de4548a16940286b4dd7b1164cc54b2cc3245fa6e9b0",
-   "s": 1497173
+   "h": "c078b098ef36bb1da29f3fd9cbd07d810f21947fe6947593bde2b7557822348b",
+   "s": 1707825
   },
   "audio/boss_storm.mp3": {
-   "h": "bc1fe1e12c4b921acdfe4fa23852f57aee8c3cf54eb55b9e399dd0a75c55d8ef",
-   "s": 1480455
+   "h": "63a98a48c616ceff880472cb5d432f06628608d93ee9e778b4db4ddfd993d073",
+   "s": 1310346
   },
   "audio/cave.mp3": {
-   "h": "0e973b8a8aa231df50fb72f03472b7e01525b7aca1d8d48eca56d1740d48163b",
-   "s": 1615456
+   "h": "ae431adcf8abe391320d7073a9e56da7705d6b4d848f437a21132d3677a11b70",
+   "s": 1408984
   },
   "audio/day.mp3": {
-   "h": "c2dcf97c28f86e6ddc47fdbee88d1228ea7e6d145b22dedbbb7bfe797776b355",
-   "s": 1495919
+   "h": "a9f922cb6cad978c958a841659c4dc4175c1b2ca44ee181206b30ab41060b788",
+   "s": 1625905
   },
   "audio/desert.mp3": {
-   "h": "4cb248750d9d32cf50e889f681ae8d0653347dce9ab3d43a3b2aca2ec8f9771d",
-   "s": 1429882
+   "h": "4247413f06e24fc3a0cd34ff8678da97c7bd3aec161e07db6a1ff8453169a693",
+   "s": 1441167
   },
   "audio/menu.mp3": {
-   "h": "8cfa5ff5012c1bc7d23255439966b39b094f1063365fd39721ea1fd971a1c0fa",
-   "s": 1968213
+   "h": "77aead11fbf3e5d97c0b1cd3d119f0e9ffd4b057c2eb66fbcfb6f04a1ae39fc6",
+   "s": 1798522
   },
   "audio/night.mp3": {
-   "h": "32eff5bfc0553b943b73be0ffa3bcdca6bf9c3bd0151b551e2d26e5cf300d089",
-   "s": 1605007
+   "h": "6cc269bdfca31292b3bbf4e86baa7908293f3daa1f6391013c5bae72f24407ed",
+   "s": 1397281
+  },
+  "audio/ocak.mp3": {
+   "h": "9a2c3ddb4f6e4057c0f05e041c01fd9c2136bc1ff4069a968ea45e7488d6f092",
+   "s": 1670626
+  },
+  "audio/ruzgar.mp3": {
+   "h": "e1e2852db0ec934144864032daac164d4a6bec4ceb4431c1daa6ce303a99e132",
+   "s": 416781
   },
   "audio/sfx.mp3": {
-   "h": "e6d5ae10bb9a777c2f8ff62964f1f1350b43c5b291fded0cfa1611ca5f95d86d",
-   "s": 873057
+   "h": "a1956a7d7aa60509ceb848606f925cc7099aed467c194f13cba3cabcc836686f",
+   "s": 1619793
   },
   "audio/win.mp3": {
-   "h": "d82ea38fc57edf9542cf4a3ebb9186f301594c61c072685611666c07b5ec9478",
-   "s": 95338
+   "h": "98f7cb0722aa7c0a30ab9616f29dddfc0199634c0595dc2e177511427bdad939",
+   "s": 172661
+  },
+  "audio/yagmur.mp3": {
+   "h": "f1b8d0bc2f3cceff39170b8c5e97fad72109529b1a5163fa0378875d7ffc2020",
+   "s": 529245
   },
   "eski.js": {
    "h": "b0810cbf051a967f9cc5a9133b383138688a42ad2aa4782471a0c00d0f1e9625",
@@ -131,6 +159,10 @@
    "h": "5c963d28eab96c40a7f8a8343ec62eb199b732c267005965e778fd5381405ade",
    "s": 67472
   },
+  "gizlilik.html": {
+   "h": "f6acc6609579d8103dd90b3858208012c03026c408fe3f0c4877065e1675fcc4",
+   "s": 11303
+  },
   "img/albedo.webp": {
    "h": "66c719f4343b30b1945f07dbdd1bbd266f091eb14fc2d61e50bf53914b520ff9",
    "s": 1723324
@@ -140,8 +172,8 @@
    "s": 310192
   },
   "img/icons.webp": {
-   "h": "627854dcdb16a07318818a3c6a83b73b60f01418205c3f245cdb5a84d5bf5786",
-   "s": 546246
+   "h": "cf89aa30016b3016d1314f11d4929cb7f5fd407e218de19a7adf73aae304b04e",
+   "s": 549440
   },
   "img/ikon192.png": {
    "h": "f1a57030322d1d9ec25a648f71e08e29021a99ae8d9d46040f2907394ae16cd0",
@@ -164,8 +196,8 @@
    "s": 80890
   },
   "img/portre.webp": {
-   "h": "94db3fc59884d407b677e541135ade6cc185e6e23dab9df5dfd2beb31ff1e326",
-   "s": 255604
+   "h": "ada9f6f307ec264624d88e0bb2f3dff1d4476c69ad4f1cc589b10aefed5feb7a",
+   "s": 269206
   },
   "img/surface.webp": {
    "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
@@ -176,16 +208,16 @@
    "s": 2191
   },
   "lisanslar.txt": {
-   "h": "fed7407bc23a4ce216b3a2758d4f298c5ee62b10f39870acc3b6ceaeea948b51",
-   "s": 16323
+   "h": "6cee3ef1c064badd12db25b47509836ef0da4b3e2373b5e2047e45e71a3c52ce",
+   "s": 18067
   },
   "manifest.webmanifest": {
    "h": "1548295be40b04e020b8f35f97e2332fab83266d3a89f37283da3223099be780",
    "s": 559
   },
   "model.bin": {
-   "h": "f025bb4ba0c3b7669f0e3800962a185e9ee42ba0da6c2df031f8778c14a4ad3a",
-   "s": 4593945
+   "h": "b053d1a5fb0925630f0eee8e7ee27228d2eb9ecfe5acd28ca6df29c1a0c25b69",
+   "s": 4857270
   },
   "worker.js": {
    "h": "e7e4e6fd6244605ef390a58aa231a6f4bb4d23afc80ea9ded7938d880e182728",
