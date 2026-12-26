@@ -5,7 +5,9 @@ const prefix = 'drabornverse-'
 const meta = () => caches.open(prefix + 'meta')
 const localVersion = async () => (await (await meta()).match(root + 'active'))?.text()
 const check = async () => {
-  const response = await fetch(source + 'client.json', { cache: 'no-store' })
+  const response = await fetch(source + 'client.json?m=' + Math.floor(Date.now() / 60000), {
+    cache: 'no-store',
+  })
   if (!response.ok) return
   const release = await response.json(),
     active = await localVersion()
