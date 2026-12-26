@@ -1,17 +1,29 @@
 {
- "version": "0.5.0",
- "code": 5,
- "build": "9712831a",
+ "version": "0.6.0",
+ "code": 6,
+ "build": "e837df86",
  "notes": [
-  "Volkarth, Dağ Ezen uyandı: otuz blok boyunda, mor ışınıyla ufku biçer",
-  "Müzik gerçek orkestra kayıtlarıyla yeniden bestelendi: köy, savaş ve dev temaları",
-  "Silah, vuruş, büyü ve canavar sesleri baştan yapıldı, cızırtı giderildi",
-  "Rüzgâr ve yağmur artık tekrar ettiği belli olmadan akar",
-  "Dostlarınla aynı dünyada saat herkeste aynı",
-  "Devler akıcı yürür ve döner, bloklar daha ağır kırılır",
-  "Uç düğmesi yalnız Eğlence modunda, Gizlilik Politikası Ayarlar'da"
+  "Yedi ayrı ay: buz, kor, kum, lav, fırtına ve küf dişli aylar her gece karışık sırayla doğar",
+  "Yeni hava olayları: fırtına, yıldırım, hortum, kum hortumu, dolu, kar fırtınası, sis ve gökkuşağı",
+  "Ayarlar'da Düğmeleri taşı: düğmeleri sürükle, boyutunu ve görünürlüğünü seç",
+  "Ana ekran, launcher ve dev müzikleri yeniden bestelendi: çan sesi yok, daha epik ve modern",
+  "Karakter resmi, can göstergesi ve yetenek simgeleri baştan çizildi",
+  "Aynı netlikte daha akıcı: ormanda çizim yükü beşte bire indi",
+  "Web'de telefonu yan çevirince oyun tam ekran olur"
  ],
  "gecmis": [
+  {
+   "version": "0.5.0",
+   "notes": [
+    "Volkarth, Dağ Ezen uyandı: otuz blok boyunda, mor ışınıyla ufku biçer",
+    "Müzik gerçek orkestra kayıtlarıyla yeniden bestelendi: köy, savaş ve dev temaları",
+    "Silah, vuruş, büyü ve canavar sesleri baştan yapıldı, cızırtı giderildi",
+    "Rüzgâr ve yağmur artık tekrar ettiği belli olmadan akar",
+    "Dostlarınla aynı dünyada saat herkeste aynı",
+    "Devler akıcı yürür ve döner, bloklar daha ağır kırılır",
+    "Uç düğmesi yalnız Eğlence modunda, Gizlilik Politikası Ayarlar'da"
+   ]
+  },
   {
    "version": "0.4.0",
    "notes": [
@@ -60,12 +72,12 @@
  ],
  "files": {
   "app.css": {
-   "h": "b3ee51aa3c65be81125422162d2352bcef8560e06b28fdbe23c40fb13241e2f3",
-   "s": 69364
+   "h": "16fed4c6369cf3ff852a7489554d5f18af70504e03c5aab6c516b19889759f75",
+   "s": 69362
   },
   "app.js": {
-   "h": "2709dd5253742876dc90930e7534ad6b623e5c154caad88327cf47ae0223b13b",
-   "s": 1135540
+   "h": "3b1bfd261ceac25dbe412e72e7dbe90d87ea3f024d0704ba1a33ef58dcffcd6a",
+   "s": 1136893
   },
   "audio/boss_dev.mp3": {
    "h": "532402664b06312d93ab85ea2df1c2f4f62007457c289500452c1e412cc1fe5a",
@@ -84,7 +96,7 @@
    "s": 1397281
   },
   "audio/cave.mp3": {
-   "h": "ae431adcf8abe391320d7073a9e56da7705d6b4d848f437a21132d3677a11b70",
+   "h": "53c4bb6f2c15f67330c6e5009813b9bd4c68be6c67ba02753c5092db22a543c2",
    "s": 1408984
   },
   "audio/day.mp3": {
