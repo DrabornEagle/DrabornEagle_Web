@@ -1,7 +1,31 @@
 {
-  "generatedAt": "2026-12-25T21:28:40.445148Z",
+  "generatedAt": "2026-12-26T07:43:00.901699Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "17275d2fe494486173",
+      "title": "Monitörlerde ölü piksel nedir? Satın alırken nasıl kontrol edilir?",
+      "summary": "Ölü piksel nedir, monitörde nasıl anlaşılır? Yeni monitör satın alırken ölü piksel testi nasıl yapılır, hangi renklerde kontrol edilir? İşte bilmeniz gerekenler.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/olu-piksel-nedir-monitorlerde-nasil-kontrol-edilir--214649",
+      "publishedAt": "2026-12-26T07:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214649/1200x675olu-piksel-nedir-monitorlerde-nasil-kontrol-edilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "4342aea70e9419bf73",
+      "title": "Sonunda büyük oyun: DEATHLOOP, Epic Games'te ücretsiz oldu!",
+      "summary": "Epic Games Store, yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına başladı. Etkinliğin 10. gizemli oyunu Arkane Studios tarafından geliştirilen DEATHLOOP oldu.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/steam-de-1-800-tl-ye-satilan-oyun-epic-games-te-ucretsiz--214678",
+      "publishedAt": "2026-12-26T06:30:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214678/1200x675steam-de-1-800-tl-ye-satilan-oyun-epic-games-te-ucretsiz.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "7b0d82ea839fff10e8",
       "title": "iPhone 20 Pro'nun dört kenarı kavisli ekranı görüntülendi",
@@ -311,18 +335,6 @@
       "publishedAt": "2026-12-25T13:27:05Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/188834/1200x675amd-freesync-nedir-nasil-acilir.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "87b7a577594ffe752d",
-      "title": "iPhone 18, 18e ve Air 2'nin tasarımları maketlerle ortaya çıktı",
-      "summary": "Apple'ın 2027'nin ilk çeyreğinde tanıtması beklenen iPhone 18, iPhone 18e ve iPhone Air 2 modellerine ait maketler ortaya çıktı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/iphone-18-18e-ve-air-2-nin-tasarimlari-maketlerle-ortaya-cikti--214654",
-      "publishedAt": "2026-12-25T13:00:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214654/1200x675iphone-18-18e-ve-air-2-nin-tasarimlari-maketlerle-ortaya-cikti.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1187,18 +1199,6 @@
       "publishedAt": "2026-12-09T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "a17d48707c4f266df6",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "publishedAt": "2026-12-09T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
       "language": "en",
       "editorial": false
     }
