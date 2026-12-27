@@ -1,15 +1,42 @@
 {
- "version": "0.7.2",
- "code": 9,
- "build": "f3031709",
+ "version": "0.7.3",
+ "code": 10,
+ "build": "e746173c",
+ "kabuk": {
+  "apk": {
+   "kod": 10,
+   "surum": "0.7.3"
+  },
+  "play": {
+   "kod": 1,
+   "surum": "0.7.3"
+  }
+ },
  "notes": [
-  "Oyunun görüntüsü birebir 0.4.0 sürümüne döndü: çözünürlük, ışık, gölge, gökyüzü, blok dokuları ve çimen rengi",
-  "Bütün sayfalarda mor zemin geri geldi",
-  "0.5.0'dan bu yana yapılan bütün grafik ve optimizasyon değişiklikleri geri alındı",
-  "Ayarlar 0.4.0 düzeninde: Görüntü kalitesi, Kare hızı ve Görüş mesafesi; Gölgeler ve Gelişmiş ışıklandırma düğmeleri kalktı",
-  "Yeni devler, yedi ay türü, doğal afetler, müzikler, kahraman modelleri ve düğme yerleşimi yerinde duruyor"
+  "Yeni dev Zeval: Son Durak'ta trenden inen yolcu onu uyandırır; blokları ve seni içine çeker, yedi evrede büyür",
+  "Ejder Ekspresi: altı istasyonlu tren hattı. Kapılar açılınca bin, otur, yolculuk et",
+  "Şafak Roketi: her gün şafakta kalkan devasa roket",
+  "Beş güvenli köy, on yeni köylü ve 23 yeni görev",
+  "Dört yeni ay canavarı: Kirpiksiz, Yumurtakıran, Çarkgöz ve Goncay",
+  "Full HD Texture paketi: Ayarlar'dan indir, HD ile Full HD arasında geçiş yap; ikisinin ayarları ayrı saklanır",
+  "Bütün müzikler yeniden bestelendi; araya karışan çan ve metal sesinin nedeni bulundu ve giderildi",
+  "Eğlence modu: Ölümsüzlük düğmesi geldi, yeteneklerde bekleme süresi kalktı",
+  "Dev yenildikten sonra karakter artık kilitlenmiyor, küçük canavarlar iç içe girmiyor",
+  "Yeni açılış ekranı ve mor zeminin yerine ejder pulu dokulu sayfalar",
+  "Yeni içerik başlatıcıdan iner: APK kurmak ya da bilinmeyen kaynak izni gerekmez",
+  "Oyuncu şikâyet etme ve engelleme, sohbet kuralları, web'den hesap silme"
  ],
  "gecmis": [
+  {
+   "version": "0.7.2",
+   "notes": [
+    "Oyunun görüntüsü birebir 0.4.0 sürümüne döndü: çözünürlük, ışık, gölge, gökyüzü, blok dokuları ve çimen rengi",
+    "Bütün sayfalarda mor zemin geri geldi",
+    "0.5.0'dan bu yana yapılan bütün grafik ve optimizasyon değişiklikleri geri alındı",
+    "Ayarlar 0.4.0 düzeninde: Görüntü kalitesi, Kare hızı ve Görüş mesafesi; Gölgeler ve Gelişmiş ışıklandırma düğmeleri kalktı",
+    "Yeni devler, yedi ay türü, doğal afetler, müzikler, kahraman modelleri ve düğme yerleşimi yerinde duruyor"
+   ]
+  },
   {
    "version": "0.7.1",
    "notes": [
@@ -105,93 +132,125 @@
   }
  ],
  "files": {
+  "acilis.js": {
+   "h": "8d485629020ca95aa9b943fe3669b85def8d49b459a0ffc15fe249db27a78e14",
+   "s": 2943
+  },
   "app.css": {
-   "h": "c6bdc03d7d99d87146755433b834c4f75eb5657dff94bee9bdc96b329df3f31c",
-   "s": 69460
+   "h": "1e832c94bf8d66c3e90b784f1eb8a109c84e078fd686276a453bc483a29e7737",
+   "s": 78976
   },
   "app.js": {
-   "h": "0b479ff0f5d5d6619cbb9776f3af48a635373e7e1c392c382fa8312cb83e596e",
-   "s": 1208336
+   "h": "33764bd924a7f859a785fabf1e50a72859aba9c12441e5d8d58739fab68caa45",
+   "s": 1342750
+  },
+  "audio/acilis.mp3": {
+   "h": "1fba54c56170cf2ea9aea618acc81da7c00370b450a217ed99471c656fd048e5",
+   "s": 137449
   },
   "audio/afet.mp3": {
-   "h": "2f2053abacde58e8031c9a5b908f00a0bb606557e1a2e721361e85cd0cb720ca",
-   "s": 1232187
+   "h": "f2321c1f6ec6150d2732e34fae5076d3641c1c0247a5e470ce94c7f0361772e4",
+   "s": 1164060
   },
   "audio/boss_agac.mp3": {
-   "h": "fe23078dc4cb3302915778caac8fc26351ba2510c55179ccc5c6513ed43acf62",
-   "s": 1382653
+   "h": "9f682fab2965f833df0ce00ff1e6448e44d34f9013d086b6fef700d0d0ba2e8f",
+   "s": 1411492
   },
   "audio/boss_anka.mp3": {
-   "h": "2afd2a2a1b0b32ad9f7c8984ce335b94fbd880a2cc05e9f1dfd8cc9a0315d90a",
-   "s": 1422359
+   "h": "c46bacb27f29f8f4dcd4d7abc3264e443789740bf9e4c97703f734583c2368e9",
+   "s": 1422777
   },
   "audio/boss_dev.mp3": {
-   "h": "6d94d2b90c56b4f99b27cd3051a6a45d0fce38674d50df2cd5351146fa4d190f",
-   "s": 1387250
+   "h": "9039649b624beacc1423a230c1dc5588503d8656a573aa06c68a7e76f28eadd9",
+   "s": 1265624
   },
   "audio/boss_kaiju.mp3": {
-   "h": "5c2953e835fbdd1e6ba202f6e6ec5f9c60b56173ae1be6937199f6cd650ec56f",
-   "s": 1429464
+   "h": "47ac091c11d84a597d2ced2d82a98e5885590a27ed789a261b98dd87383f00a4",
+   "s": 1357993
   },
   "audio/boss_kral.mp3": {
-   "h": "31462952c8f53f5aeb36638a274448e7e4da44a9c5637b8981d4f234e811ff96",
-   "s": 1433226
+   "h": "a5e3915dbe6456e6c0e69fbb1cc24f6ce8b0e28315e3e94c79e950bb10b8fb39",
+   "s": 1399789
   },
   "audio/boss_moon.mp3": {
-   "h": "7a89c448e7d50b1951c0317dfa94a8fe1babd740578b00dfeebc3bbdbd2b8a78",
-   "s": 1383488
+   "h": "4a05552f545b95ed4e058c7dbd7f05dea1e8d68f7842332a447c7eb1188e1233",
+   "s": 1402715
   },
   "audio/boss_storm.mp3": {
-   "h": "a4b55a96d17bd01d69f383b27f9338ce36fc0ed95384c89bde73168bf1f58529",
-   "s": 1375965
+   "h": "2a929d5aaeb3966f6de76fba8de6981646876941ab4d8494569dffb5a6a9a9f1",
+   "s": 1310764
+  },
+  "audio/boss_zeval.mp3": {
+   "h": "a5d09508bb3d19acfb51659c9e7e1666c4ad63ee99ea397b6d7e375546a0f9fb",
+   "s": 1635936
   },
   "audio/cave.mp3": {
-   "h": "53c4bb6f2c15f67330c6e5009813b9bd4c68be6c67ba02753c5092db22a543c2",
-   "s": 1408984
+   "h": "a9d3c923e54c4c776e872e620bbe31a4872b9e482fc5495915fb0c48adfccdb5",
+   "s": 1369278
   },
   "audio/day.mp3": {
-   "h": "a9f922cb6cad978c958a841659c4dc4175c1b2ca44ee181206b30ab41060b788",
-   "s": 1625905
+   "h": "41a31beb5e794aadb424d6e005c892c0e900ec308a6bd5227b31009ebb7c0a8e",
+   "s": 1447436
   },
   "audio/desert.mp3": {
-   "h": "4247413f06e24fc3a0cd34ff8678da97c7bd3aec161e07db6a1ff8453169a693",
-   "s": 1441167
+   "h": "97786cb006038eb06ae7036f50ea2aee32a3d301e5bc4977f618dd9cfd46bb42",
+   "s": 1425284
   },
   "audio/kasirga.mp3": {
    "h": "00684df22d26851eeffbf64b748ac30c788ebe9e4f8a24f8f9e95f640f9504ea",
    "s": 529245
   },
   "audio/menu.mp3": {
-   "h": "2dd4623b6656d54b7d864a30e957d961bdd548487a7fbeea17fffe8346e68669",
-   "s": 1408566
+   "h": "0de3de51d9b5ae198a803abf8bf1b0e51244b4588ff0f95f46ff645a5a13e4e7",
+   "s": 1570734
   },
   "audio/night.mp3": {
-   "h": "6cc269bdfca31292b3bbf4e86baa7908293f3daa1f6391013c5bae72f24407ed",
-   "s": 1397281
+   "h": "3d66ef6bcf4d00403eb6444d7258e54042d832870b26d9f38cfe6796825f034b",
+   "s": 1421941
   },
   "audio/ocak.mp3": {
-   "h": "b3c04abd0454a9ccba013532c2b5765ce0ff8804ae253a18d102a7e800842b32",
-   "s": 1532282
+   "h": "a6b70b1be8f1243077fdb3c5473aefeaea8f8b60993dcf9d46638b09639a4308",
+   "s": 1299479
+  },
+  "audio/roket.mp3": {
+   "h": "779588ceabf344fde9316eea0ce6257bbe90403f8749a7b6900e82843bc4f0ee",
+   "s": 240885
   },
   "audio/ruzgar.mp3": {
    "h": "e1e2852db0ec934144864032daac164d4a6bec4ceb4431c1daa6ce303a99e132",
    "s": 416781
   },
+  "audio/safak.mp3": {
+   "h": "19f4eed6404ec7d2e989cbc78de5b0e7e0f1cf68efde523d353ef53d55174edb",
+   "s": 1201258
+  },
   "audio/sfx.mp3": {
-   "h": "8bb0b5099a6b6dc7d50cec11c8264e7506d7cbd3bfcc3f8d4140837ce57ef275",
-   "s": 2184455
+   "h": "654f0915304de20baeedf0f79c73a9a08c5cad46d7a2133c5d3d9e2e8a2418e2",
+   "s": 2525301
   },
   "audio/tipi.mp3": {
    "h": "9d9c7da6123f51ff6ad007e09c4001633ec7e9038102cbb5b841e3c556fb2328",
    "s": 420885
   },
+  "audio/tren.mp3": {
+   "h": "56ed11c87b3fa31bcef3af820adb2b47eec1d5dde0c82da3f7ab62b73c4182bb",
+   "s": 192717
+  },
   "audio/win.mp3": {
-   "h": "98f7cb0722aa7c0a30ab9616f29dddfc0199634c0595dc2e177511427bdad939",
-   "s": 172661
+   "h": "d64745565372ed811ce646d6279d42f5e33f7ee03c023adf375e783a94b8291c",
+   "s": 230757
   },
   "audio/yagmur.mp3": {
    "h": "f1b8d0bc2f3cceff39170b8c5e97fad72109529b1a5163fa0378875d7ffc2020",
    "s": 529245
+  },
+  "audio/yolculuk.mp3": {
+   "h": "83aa00f442ed6f3b6e58ce64ea8e90e4c0fe702357318ddbe981a1ccc7aa9d7c",
+   "s": 1322884
+  },
+  "bas.js": {
+   "h": "06b8322eff2db0a636245093f3a131fe3af47bcddeb183f6d4611e306f308d14",
+   "s": 849
   },
   "eski.js": {
    "h": "b0810cbf051a967f9cc5a9133b383138688a42ad2aa4782471a0c00d0f1e9625",
@@ -230,8 +289,36 @@
    "s": 67472
   },
   "gizlilik.html": {
-   "h": "f6acc6609579d8103dd90b3858208012c03026c408fe3f0c4877065e1675fcc4",
-   "s": 11303
+   "h": "bf81fe9bdfe326b36065e6c6b79091c884597fa4ac2c65ee910b443c98c9944b",
+   "s": 13639
+  },
+  "hesap-silme.html": {
+   "h": "bf0283e410362111365b00091d38e284b34b8577d9922a292702c1eb4809205e",
+   "s": 5732
+  },
+  "hesap-silme.js": {
+   "h": "ac1e0ce64306b1a696502c3a7618b03b1985fb8be1c5b9db0c56f0f7b1eae6b6",
+   "s": 1320
+  },
+  "img/acilis-ay.webp": {
+   "h": "e08c54e5811a6854c4c5569b18cae8c353f2f677e6b0cefc5b9e70bce551bfa9",
+   "s": 90574
+  },
+  "img/acilis-blok.webp": {
+   "h": "174fb197e79dcf91f3e2cb1022d6c39e0c209cee0b8b9eb8c0e1e8e45222330d",
+   "s": 26146
+  },
+  "img/acilis-ejder.webp": {
+   "h": "a1df0261229663c5f3181bf2e9e7f5e65ef5c8c4485cafca70a47f6ff5bc6748",
+   "s": 125654
+  },
+  "img/acilis-gok.webp": {
+   "h": "09b90b24db0d80db34849e60e68314a953431619e4217827f0b977bddf02505c",
+   "s": 82050
+  },
+  "img/acilis-vadi.webp": {
+   "h": "19579ee763d9d72a6249a8e345107413162e881255645f9bd831f7b4a712b4af",
+   "s": 86194
   },
   "img/albedo.webp": {
    "h": "66c719f4343b30b1945f07dbdd1bbd266f091eb14fc2d61e50bf53914b520ff9",
@@ -242,8 +329,8 @@
    "s": 310192
   },
   "img/icons.webp": {
-   "h": "93b988d4dc5eefab154fe650501147963548aecfc5c94f0307437cf9d4616859",
-   "s": 679578
+   "h": "30e6122475e662fc8659f5f962aac00de13bb95776e2776c9288eba18edbb580",
+   "s": 664994
   },
   "img/ikon192.png": {
    "h": "f1a57030322d1d9ec25a648f71e08e29021a99ae8d9d46040f2907394ae16cd0",
@@ -266,8 +353,8 @@
    "s": 80890
   },
   "img/portre.webp": {
-   "h": "1957f66487966e88097231ed0d1814e707202ccd1aafeffe881ce56eebe1d011",
-   "s": 837232
+   "h": "1f816bf4c2c4d753f1590d99c0c657c37326e8c2a748fc77dacc8c9f0fa68ca7",
+   "s": 1204362
   },
   "img/surface.webp": {
    "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
@@ -277,25 +364,61 @@
    "h": "f8c30c1ce51a5f94bd468ea6ffc09571f7d377a82428949def614a756c11d1ea",
    "s": 105334
   },
+  "img/zemin.webp": {
+   "h": "294fbb5699d04773399594579f90559642df9b2c27454ab29920e886e8a7341e",
+   "s": 18844
+  },
   "index.html": {
-   "h": "4be2b5a581d9723ad4eab18b62161d67b8292463f8d78b47504c6a0031273ba0",
-   "s": 2191
+   "h": "60ca90eb9e3eaca2903ffc88a28111b49259a51fd50731c40869c8502d4c3627",
+   "s": 2903
+  },
+  "kosullar.html": {
+   "h": "4adfc8adefef1882220cd97d6626a17e403efa2b197aaaa906365c42f1bfc4dd",
+   "s": 8957
   },
   "lisanslar.txt": {
    "h": "6cee3ef1c064badd12db25b47509836ef0da4b3e2373b5e2047e45e71a3c52ce",
    "s": 18067
   },
   "manifest.webmanifest": {
-   "h": "1548295be40b04e020b8f35f97e2332fab83266d3a89f37283da3223099be780",
+   "h": "502e69ec5168f14962c76b64cde93821ee5df299a1b95d2729ff2739a226b027",
    "s": 559
   },
   "model.bin": {
-   "h": "0223e69a89e4dc25692142e3d99d4b94ea13a7e0c597c8664ca174c35f83d2ae",
-   "s": 6788022
+   "h": "1365fb8dce61eb17f85f34e35270c26e336ff0127d64d61b81c2ac2a10947d9e",
+   "s": 8774622
   },
   "worker.js": {
-   "h": "e7e4e6fd6244605ef390a58aa231a6f4bb4d23afc80ea9ded7938d880e182728",
-   "s": 49595
+   "h": "21d07c451264765b6f3bd4b61449034c041e37fb485b10f9cf7b2fd099cf5fe5",
+   "s": 73303
+  }
+ },
+ "paketler": {
+  "fhd": {
+   "ad": "Full HD Texture",
+   "boy": 8246125,
+   "files": {
+    "app-fhd.js": {
+     "h": "c62fa1afdf1c8a7916f63a998abe0a526ad9764bc7b7910b4c7fdcbf2ebd1870",
+     "s": 1356472
+    },
+    "img/fhd/albedo.webp": {
+     "h": "c00e866bde5c277a4065a4f8be347f689707e1392765eb65c4b3644224b999cd",
+     "s": 1857730
+    },
+    "img/fhd/detay.webp": {
+     "h": "aad908baf32ab7abfb01499294b7ec3f703a56de90fbc7d36daed84fb3cf575d",
+     "s": 1974402
+    },
+    "img/fhd/surface.webp": {
+     "h": "b2d41b43b9bf54cb76bdfc6b4796d5b5472c458f66d62d972fd7a5ea4426b357",
+     "s": 2982868
+    },
+    "worker-fhd.js": {
+     "h": "8dea0537ce18f6eb1ac9c40b077f84570aea6bc5cb2d91bdb91b8f6fa4e2fbe0",
+     "s": 74653
+    }
+   }
   }
  }
 }
