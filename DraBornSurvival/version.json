@@ -1,17 +1,29 @@
 {
- "version": "0.7.0",
- "code": 7,
- "build": "6afed3c6",
+ "version": "0.7.1",
+ "code": 8,
+ "build": "7980985a",
  "notes": [
-  "Üç yeni dev: Mordahan, Ulukoru ve küllerinden doğan Alazka, her biri kendi müziğiyle",
-  "Yedi ay canavarı baştan yontuldu: gerçekçi alev, lav, buz, kum, şimşek ve küf",
-  "Kahramanlar ve devler epik zırhları, pelerinleri ve yeni malzemeleriyle yenilendi",
-  "Doğal afetler: hortum kendi müziği ve uğultusuyla gelir, deprem yeri yarar, göktaşları yağar",
-  "Işık, gölge, gökyüzü ve blok dokuları baştan işlendi; sis kaldırıldı, ufuk çok daha uzakta",
-  "Launcher, ana üs ve dev müziklerinin hepsi sıfırdan bestelendi",
-  "Ayarlar'da gölge ve gelişmiş ışık aç/kapat; bütün sayfalarda hareketli kor zemini"
+  "Telefonda çizim baştan elden geçti: aynı görüntü, çok daha az yük",
+  "Gölgeler ve Gelişmiş ışıklandırma artık kapalı gelir; Ayarlar'dan istediğin an açabilirsin",
+  "Pencere açıkken arkadaki dünya dinlenir, sayfa zemini telefonu yormaz",
+  "Karakterler ve devler uzaklığa göre üç ayrıntı düzeyinde çizilir; görüş dışındaki eşyalar hiç çizilmez",
+  "Yetenek düğmeleri ve göstergeler artık her karede yeniden boyanmıyor",
+  "Kare hızı düşerse oyun önce görünmeyen yükü azaltır, netliğe en son dokunur",
+  "Oyun arka plandayken telefon grafik belleğini geri alırsa dünya artık kararmadan geri geliyor"
  ],
  "gecmis": [
+  {
+   "version": "0.7.0",
+   "notes": [
+    "Üç yeni dev: Mordahan, Ulukoru ve küllerinden doğan Alazka, her biri kendi müziğiyle",
+    "Yedi ay canavarı baştan yontuldu: gerçekçi alev, lav, buz, kum, şimşek ve küf",
+    "Kahramanlar ve devler epik zırhları, pelerinleri ve yeni malzemeleriyle yenilendi",
+    "Doğal afetler: hortum kendi müziği ve uğultusuyla gelir, deprem yeri yarar, göktaşları yağar",
+    "Işık, gölge, gökyüzü ve blok dokuları baştan işlendi; sis kaldırıldı, ufuk çok daha uzakta",
+    "Launcher, ana üs ve dev müziklerinin hepsi sıfırdan bestelendi",
+    "Ayarlar'da gölge ve gelişmiş ışık aç/kapat; bütün sayfalarda hareketli kor zemini"
+   ]
+  },
   {
    "version": "0.6.0",
    "notes": [
@@ -84,12 +96,12 @@
  ],
  "files": {
   "app.css": {
-   "h": "f6a4455f735048536c7a014608bb7fc0d807219aca5f82ac0e171a0903860984",
-   "s": 72171
+   "h": "117eb02e31588516ab9d9e7fa085f6b4dd7fefcf95ab7d211c71ff49a0f7cbe4",
+   "s": 72503
   },
   "app.js": {
-   "h": "1edb5aedbf4664074f6950c49abe2bd03c6cdcd92e2b1052a9c78cbce8248ee2",
-   "s": 1223457
+   "h": "138a789e73e810d400def858879385aa629b33a871c91ed914f5abf47c4fa011",
+   "s": 1234468
   },
   "audio/afet.mp3": {
    "h": "2f2053abacde58e8031c9a5b908f00a0bb606557e1a2e721361e85cd0cb720ca",
@@ -284,8 +296,8 @@
    "s": 559
   },
   "model.bin": {
-   "h": "0223e69a89e4dc25692142e3d99d4b94ea13a7e0c597c8664ca174c35f83d2ae",
-   "s": 6788022
+   "h": "5e86abc61fd21e7e3fe223e669d9c1dbbcfe55461b5e8301bfceccff521245d4",
+   "s": 7363869
   },
   "worker.js": {
    "h": "d61a6d0ea8af8cac401973c143914333a63f0bce5b5df4b6451fee32e37e1a80",
