@@ -1,7 +1,7 @@
 {
  "version": "0.7.0",
  "code": 7,
- "build": "e19d0a38",
+ "build": "6afed3c6",
  "notes": [
   "Üç yeni dev: Mordahan, Ulukoru ve küllerinden doğan Alazka, her biri kendi müziğiyle",
   "Yedi ay canavarı baştan yontuldu: gerçekçi alev, lav, buz, kum, şimşek ve küf",
@@ -88,8 +88,8 @@
    "s": 72171
   },
   "app.js": {
-   "h": "f8e8629ed8701bc7cd7eee8b1541b8dc3ba8495888c85c07cddc02bfd3609994",
-   "s": 1223593
+   "h": "1edb5aedbf4664074f6950c49abe2bd03c6cdcd92e2b1052a9c78cbce8248ee2",
+   "s": 1223457
   },
   "audio/afet.mp3": {
    "h": "2f2053abacde58e8031c9a5b908f00a0bb606557e1a2e721361e85cd0cb720ca",
