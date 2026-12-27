@@ -1,17 +1,29 @@
 {
- "version": "0.6.0",
- "code": 6,
- "build": "e837df86",
+ "version": "0.7.0",
+ "code": 7,
+ "build": "e19d0a38",
  "notes": [
-  "Yedi ayrı ay: buz, kor, kum, lav, fırtına ve küf dişli aylar her gece karışık sırayla doğar",
-  "Yeni hava olayları: fırtına, yıldırım, hortum, kum hortumu, dolu, kar fırtınası, sis ve gökkuşağı",
-  "Ayarlar'da Düğmeleri taşı: düğmeleri sürükle, boyutunu ve görünürlüğünü seç",
-  "Ana ekran, launcher ve dev müzikleri yeniden bestelendi: çan sesi yok, daha epik ve modern",
-  "Karakter resmi, can göstergesi ve yetenek simgeleri baştan çizildi",
-  "Aynı netlikte daha akıcı: ormanda çizim yükü beşte bire indi",
-  "Web'de telefonu yan çevirince oyun tam ekran olur"
+  "Üç yeni dev: Mordahan, Ulukoru ve küllerinden doğan Alazka, her biri kendi müziğiyle",
+  "Yedi ay canavarı baştan yontuldu: gerçekçi alev, lav, buz, kum, şimşek ve küf",
+  "Kahramanlar ve devler epik zırhları, pelerinleri ve yeni malzemeleriyle yenilendi",
+  "Doğal afetler: hortum kendi müziği ve uğultusuyla gelir, deprem yeri yarar, göktaşları yağar",
+  "Işık, gölge, gökyüzü ve blok dokuları baştan işlendi; sis kaldırıldı, ufuk çok daha uzakta",
+  "Launcher, ana üs ve dev müziklerinin hepsi sıfırdan bestelendi",
+  "Ayarlar'da gölge ve gelişmiş ışık aç/kapat; bütün sayfalarda hareketli kor zemini"
  ],
  "gecmis": [
+  {
+   "version": "0.6.0",
+   "notes": [
+    "Yedi ayrı ay: buz, kor, kum, lav, fırtına ve küf dişli aylar her gece karışık sırayla doğar",
+    "Yeni hava olayları: fırtına, yıldırım, hortum, kum hortumu, dolu, kar fırtınası, sis ve gökkuşağı",
+    "Ayarlar'da Düğmeleri taşı: düğmeleri sürükle, boyutunu ve görünürlüğünü seç",
+    "Ana ekran, launcher ve dev müzikleri yeniden bestelendi: çan sesi yok, daha epik ve modern",
+    "Karakter resmi, can göstergesi ve yetenek simgeleri baştan çizildi",
+    "Aynı netlikte daha akıcı: ormanda çizim yükü beşte bire indi",
+    "Web'de telefonu yan çevirince oyun tam ekran olur"
+   ]
+  },
   {
    "version": "0.5.0",
    "notes": [
@@ -72,28 +84,44 @@
  ],
  "files": {
   "app.css": {
-   "h": "16fed4c6369cf3ff852a7489554d5f18af70504e03c5aab6c516b19889759f75",
-   "s": 69362
+   "h": "f6a4455f735048536c7a014608bb7fc0d807219aca5f82ac0e171a0903860984",
+   "s": 72171
   },
   "app.js": {
-   "h": "3b1bfd261ceac25dbe412e72e7dbe90d87ea3f024d0704ba1a33ef58dcffcd6a",
-   "s": 1136893
+   "h": "f8e8629ed8701bc7cd7eee8b1541b8dc3ba8495888c85c07cddc02bfd3609994",
+   "s": 1223593
+  },
+  "audio/afet.mp3": {
+   "h": "2f2053abacde58e8031c9a5b908f00a0bb606557e1a2e721361e85cd0cb720ca",
+   "s": 1232187
+  },
+  "audio/boss_agac.mp3": {
+   "h": "fe23078dc4cb3302915778caac8fc26351ba2510c55179ccc5c6513ed43acf62",
+   "s": 1382653
+  },
+  "audio/boss_anka.mp3": {
+   "h": "2afd2a2a1b0b32ad9f7c8984ce335b94fbd880a2cc05e9f1dfd8cc9a0315d90a",
+   "s": 1422359
   },
   "audio/boss_dev.mp3": {
-   "h": "532402664b06312d93ab85ea2df1c2f4f62007457c289500452c1e412cc1fe5a",
-   "s": 1434479
+   "h": "6d94d2b90c56b4f99b27cd3051a6a45d0fce38674d50df2cd5351146fa4d190f",
+   "s": 1387250
   },
   "audio/boss_kaiju.mp3": {
-   "h": "660991f34373f42fa67f00c5ee6ea94785c39323db91b0497a634c5aba3bbd1f",
-   "s": 1646803
+   "h": "5c2953e835fbdd1e6ba202f6e6ec5f9c60b56173ae1be6937199f6cd650ec56f",
+   "s": 1429464
+  },
+  "audio/boss_kral.mp3": {
+   "h": "31462952c8f53f5aeb36638a274448e7e4da44a9c5637b8981d4f234e811ff96",
+   "s": 1433226
   },
   "audio/boss_moon.mp3": {
-   "h": "2a4e8361d672300134616fb814cb07070febb288f4e94071ea5b5c5b75c3ac5e",
-   "s": 1646803
+   "h": "7a89c448e7d50b1951c0317dfa94a8fe1babd740578b00dfeebc3bbdbd2b8a78",
+   "s": 1383488
   },
   "audio/boss_storm.mp3": {
-   "h": "29a3dfe3f66a10a237f27cdd7ccf68f4acb9329c9ac9e9b81578c848d7338f8c",
-   "s": 1397281
+   "h": "a4b55a96d17bd01d69f383b27f9338ce36fc0ed95384c89bde73168bf1f58529",
+   "s": 1375965
   },
   "audio/cave.mp3": {
    "h": "53c4bb6f2c15f67330c6e5009813b9bd4c68be6c67ba02753c5092db22a543c2",
@@ -107,25 +135,33 @@
    "h": "4247413f06e24fc3a0cd34ff8678da97c7bd3aec161e07db6a1ff8453169a693",
    "s": 1441167
   },
+  "audio/kasirga.mp3": {
+   "h": "00684df22d26851eeffbf64b748ac30c788ebe9e4f8a24f8f9e95f640f9504ea",
+   "s": 529245
+  },
   "audio/menu.mp3": {
-   "h": "e3c54ba3c12cb2f1feebd399c39e812758f2a38d0f06ee37316f5f00633d2995",
-   "s": 1920984
+   "h": "2dd4623b6656d54b7d864a30e957d961bdd548487a7fbeea17fffe8346e68669",
+   "s": 1408566
   },
   "audio/night.mp3": {
    "h": "6cc269bdfca31292b3bbf4e86baa7908293f3daa1f6391013c5bae72f24407ed",
    "s": 1397281
   },
   "audio/ocak.mp3": {
-   "h": "9a2c3ddb4f6e4057c0f05e041c01fd9c2136bc1ff4069a968ea45e7488d6f092",
-   "s": 1670626
+   "h": "b3c04abd0454a9ccba013532c2b5765ce0ff8804ae253a18d102a7e800842b32",
+   "s": 1532282
   },
   "audio/ruzgar.mp3": {
    "h": "e1e2852db0ec934144864032daac164d4a6bec4ceb4431c1daa6ce303a99e132",
    "s": 416781
   },
   "audio/sfx.mp3": {
-   "h": "9aba9591794d8202ed999688e0ebbddd7b6c5791afb85f99b17a267bd4120a41",
-   "s": 1624181
+   "h": "8bb0b5099a6b6dc7d50cec11c8264e7506d7cbd3bfcc3f8d4140837ce57ef275",
+   "s": 2184455
+  },
+  "audio/tipi.mp3": {
+   "h": "9d9c7da6123f51ff6ad007e09c4001633ec7e9038102cbb5b841e3c556fb2328",
+   "s": 420885
   },
   "audio/win.mp3": {
    "h": "98f7cb0722aa7c0a30ab9616f29dddfc0199634c0595dc2e177511427bdad939",
@@ -176,16 +212,20 @@
    "s": 11303
   },
   "img/albedo.webp": {
-   "h": "66c719f4343b30b1945f07dbdd1bbd266f091eb14fc2d61e50bf53914b520ff9",
-   "s": 1723324
+   "h": "c00e866bde5c277a4065a4f8be347f689707e1392765eb65c4b3644224b999cd",
+   "s": 1857730
+  },
+  "img/detay.webp": {
+   "h": "aad908baf32ab7abfb01499294b7ec3f703a56de90fbc7d36daed84fb3cf575d",
+   "s": 1974402
   },
   "img/dugme.webp": {
    "h": "2ecc55496a703271ed83dfe3e23c0f829b71a04b9ecbac6afdf12a84a4b0047c",
    "s": 310192
   },
   "img/icons.webp": {
-   "h": "3eb1c09eb937e20397358cf17f9ca1191f6914b0fd818dfb912930d438efe103",
-   "s": 548866
+   "h": "93b988d4dc5eefab154fe650501147963548aecfc5c94f0307437cf9d4616859",
+   "s": 679578
   },
   "img/ikon192.png": {
    "h": "f1a57030322d1d9ec25a648f71e08e29021a99ae8d9d46040f2907394ae16cd0",
@@ -203,21 +243,33 @@
    "h": "48e17dbfaef07f5414fb132fca5e0665e10c2617f24be2061779de0aa34adf5a",
    "s": 165212
   },
+  "img/kivilcim.webp": {
+   "h": "c133d00d910165e994ccf771f4fd54db219ce5388a1b3a4574a8ba77f31bb648",
+   "s": 24054
+  },
+  "img/kor.webp": {
+   "h": "b95e88192cdcad402e437909e3c77edd28e11029584ed9307903f59249d7eb4a",
+   "s": 53846
+  },
   "img/logo.webp": {
    "h": "c37ae263511694a6286237bfc04e469a3f755a5b622eaeaef9292542968080a9",
    "s": 80890
   },
   "img/portre.webp": {
-   "h": "7b8771ef17b8fc1eb4df34f105866e9da9da9b61379595161ea07c4ebd8db227",
-   "s": 601808
+   "h": "1957f66487966e88097231ed0d1814e707202ccd1aafeffe881ce56eebe1d011",
+   "s": 837232
   },
   "img/surface.webp": {
-   "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
-   "s": 2824554
+   "h": "b2d41b43b9bf54cb76bdfc6b4796d5b5472c458f66d62d972fd7a5ea4426b357",
+   "s": 2982868
   },
   "img/yetenek.webp": {
    "h": "f8c30c1ce51a5f94bd468ea6ffc09571f7d377a82428949def614a756c11d1ea",
    "s": 105334
+  },
+  "img/zemin.webp": {
+   "h": "de6cc6044896a382df7401a70137627c12d96e77ed42b147f75ddc8376ff9893",
+   "s": 11254
   },
   "index.html": {
    "h": "4be2b5a581d9723ad4eab18b62161d67b8292463f8d78b47504c6a0031273ba0",
@@ -232,12 +284,12 @@
    "s": 559
   },
   "model.bin": {
-   "h": "22f1f5762c3b4216a6b4a9483145740407a70d5d3c7103b3708056bac446f019",
-   "s": 5478758
+   "h": "0223e69a89e4dc25692142e3d99d4b94ea13a7e0c597c8664ca174c35f83d2ae",
+   "s": 6788022
   },
   "worker.js": {
-   "h": "e8f3b0eae46054cc70f4acecba6305616bf0b11ed3d79aebae153aa4d44d304d",
-   "s": 50445
+   "h": "d61a6d0ea8af8cac401973c143914333a63f0bce5b5df4b6451fee32e37e1a80",
+   "s": 50944
   }
  }
 }
