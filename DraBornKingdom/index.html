@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no" />
+    <meta name="theme-color" content="#061326" />
+    <title>DraBorn Kingdom • Şafak Krallığı</title>
+    <meta
+      name="description"
+      content="Arkadaşlarınla Şafak Kalesi’nde buluş. Dört biyomu keşfet, kaleni inşa et ve Kül Yutan’a meydan oku. Web ve Android için çevrimiçi voxel RPG."
+    />
+    <link rel="icon" href="./icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preload" as="image" href="./valley.webp" />
+    <script type="module" crossorigin src="./assets/index-5uLM6J06.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DWAEbtZQ.css">
+  </head>
+  <body>
+    <main id="home">
+      <div class="landscape"></div>
+      <div class="shade"></div>
+      <div class="motes"></div>
+      <header>
+        <button id="profile" data-do="account">
+          <span class="portrait"><img src="./portrait-0.webp" alt="" /></span
+          ><span><b>Misafir</b><small>Giriş yap</small></span
+          ><i data-i="chevron-right"></i>
+        </button>
+        <div class="tools">
+          <button class="round" id="volume" data-do="mute" aria-label="Ses"><i data-i="volume-2"></i></button
+          ><button class="round" data-do="fullscreen" aria-label="Tam ekran">
+            <i data-i="maximize"></i>
+          </button>
+        </div>
+      </header>
+      <div class="launcher">
+        <h1><img id="logo" src="./title.webp" alt="DraBorn Kingdom" /></h1>
+        <nav aria-label="Ana menü">
+          <button class="play" data-do="lobby"><i data-i="swords"></i>OYNA</button>
+          <button class="option" data-do="chars">
+            <i data-i="shield"></i>Karakterler<i data-i="chevron-right"></i>
+          </button>
+          <button class="option" data-do="friends">
+            <i data-i="users"></i>Arkadaşlar<i data-i="chevron-right"></i>
+          </button>
+          <button class="option" data-do="settings">
+            <i data-i="settings"></i>Ayarlar<i data-i="chevron-right"></i>
+          </button>
+        </nav>
+      </div>
+      <footer>
+        <div class="status">
+          <button data-do="update"><i data-i="download"></i><span id="version">v0.1</span></button
+          ><span class="divider"></span><span id="net"><em></em>Bağlanıyor</span>
+        </div>
+        <button id="news" data-do="news">
+          <img src="./portrait-3.webp" alt="" /><span
+            ><small>GÜNCELLEME NOTLARI</small><b>Kül Yutan Uyanıyor</b></span
+          ><i data-i="chevron-right"></i>
+        </button>
+      </footer>
+    </main>
+    <section id="world" hidden>
+      <canvas id="screen" aria-label="DraBorn dünyası"></canvas>
+      <div id="hud"></div>
+    </section>
+    <div id="veil" hidden>
+      <section id="sheet" role="dialog" aria-modal="true" aria-labelledby="heading"></section>
+    </div>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
