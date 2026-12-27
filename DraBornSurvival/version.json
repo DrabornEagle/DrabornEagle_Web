@@ -1,17 +1,27 @@
 {
- "version": "0.7.1",
- "code": 8,
- "build": "7980985a",
+ "version": "0.7.2",
+ "code": 9,
+ "build": "f3031709",
  "notes": [
-  "Telefonda çizim baştan elden geçti: aynı görüntü, çok daha az yük",
-  "Gölgeler ve Gelişmiş ışıklandırma artık kapalı gelir; Ayarlar'dan istediğin an açabilirsin",
-  "Pencere açıkken arkadaki dünya dinlenir, sayfa zemini telefonu yormaz",
-  "Karakterler ve devler uzaklığa göre üç ayrıntı düzeyinde çizilir; görüş dışındaki eşyalar hiç çizilmez",
-  "Yetenek düğmeleri ve göstergeler artık her karede yeniden boyanmıyor",
-  "Kare hızı düşerse oyun önce görünmeyen yükü azaltır, netliğe en son dokunur",
-  "Oyun arka plandayken telefon grafik belleğini geri alırsa dünya artık kararmadan geri geliyor"
+  "Oyunun görüntüsü birebir 0.4.0 sürümüne döndü: çözünürlük, ışık, gölge, gökyüzü, blok dokuları ve çimen rengi",
+  "Bütün sayfalarda mor zemin geri geldi",
+  "0.5.0'dan bu yana yapılan bütün grafik ve optimizasyon değişiklikleri geri alındı",
+  "Ayarlar 0.4.0 düzeninde: Görüntü kalitesi, Kare hızı ve Görüş mesafesi; Gölgeler ve Gelişmiş ışıklandırma düğmeleri kalktı",
+  "Yeni devler, yedi ay türü, doğal afetler, müzikler, kahraman modelleri ve düğme yerleşimi yerinde duruyor"
  ],
  "gecmis": [
+  {
+   "version": "0.7.1",
+   "notes": [
+    "Telefonda çizim baştan elden geçti: aynı görüntü, çok daha az yük",
+    "Gölgeler ve Gelişmiş ışıklandırma artık kapalı gelir; Ayarlar'dan istediğin an açabilirsin",
+    "Pencere açıkken arkadaki dünya dinlenir, sayfa zemini telefonu yormaz",
+    "Karakterler ve devler uzaklığa göre üç ayrıntı düzeyinde çizilir; görüş dışındaki eşyalar hiç çizilmez",
+    "Yetenek düğmeleri ve göstergeler artık her karede yeniden boyanmıyor",
+    "Kare hızı düşerse oyun önce görünmeyen yükü azaltır, netliğe en son dokunur",
+    "Oyun arka plandayken telefon grafik belleğini geri alırsa dünya artık kararmadan geri geliyor"
+   ]
+  },
   {
    "version": "0.7.0",
    "notes": [
@@ -96,12 +106,12 @@
  ],
  "files": {
   "app.css": {
-   "h": "117eb02e31588516ab9d9e7fa085f6b4dd7fefcf95ab7d211c71ff49a0f7cbe4",
-   "s": 72503
+   "h": "c6bdc03d7d99d87146755433b834c4f75eb5657dff94bee9bdc96b329df3f31c",
+   "s": 69460
   },
   "app.js": {
-   "h": "138a789e73e810d400def858879385aa629b33a871c91ed914f5abf47c4fa011",
-   "s": 1234468
+   "h": "0b479ff0f5d5d6619cbb9776f3af48a635373e7e1c392c382fa8312cb83e596e",
+   "s": 1208336
   },
   "audio/afet.mp3": {
    "h": "2f2053abacde58e8031c9a5b908f00a0bb606557e1a2e721361e85cd0cb720ca",
@@ -224,12 +234,8 @@
    "s": 11303
   },
   "img/albedo.webp": {
-   "h": "c00e866bde5c277a4065a4f8be347f689707e1392765eb65c4b3644224b999cd",
-   "s": 1857730
-  },
-  "img/detay.webp": {
-   "h": "aad908baf32ab7abfb01499294b7ec3f703a56de90fbc7d36daed84fb3cf575d",
-   "s": 1974402
+   "h": "66c719f4343b30b1945f07dbdd1bbd266f091eb14fc2d61e50bf53914b520ff9",
+   "s": 1723324
   },
   "img/dugme.webp": {
    "h": "2ecc55496a703271ed83dfe3e23c0f829b71a04b9ecbac6afdf12a84a4b0047c",
@@ -255,14 +261,6 @@
    "h": "48e17dbfaef07f5414fb132fca5e0665e10c2617f24be2061779de0aa34adf5a",
    "s": 165212
   },
-  "img/kivilcim.webp": {
-   "h": "c133d00d910165e994ccf771f4fd54db219ce5388a1b3a4574a8ba77f31bb648",
-   "s": 24054
-  },
-  "img/kor.webp": {
-   "h": "b95e88192cdcad402e437909e3c77edd28e11029584ed9307903f59249d7eb4a",
-   "s": 53846
-  },
   "img/logo.webp": {
    "h": "c37ae263511694a6286237bfc04e469a3f755a5b622eaeaef9292542968080a9",
    "s": 80890
@@ -272,16 +270,12 @@
    "s": 837232
   },
   "img/surface.webp": {
-   "h": "b2d41b43b9bf54cb76bdfc6b4796d5b5472c458f66d62d972fd7a5ea4426b357",
-   "s": 2982868
+   "h": "ac4d000f8e5ee5be3a0f5e8bdf308e30a07b781c1a2604a819278be23e3bec95",
+   "s": 2824554
   },
   "img/yetenek.webp": {
    "h": "f8c30c1ce51a5f94bd468ea6ffc09571f7d377a82428949def614a756c11d1ea",
    "s": 105334
-  },
-  "img/zemin.webp": {
-   "h": "de6cc6044896a382df7401a70137627c12d96e77ed42b147f75ddc8376ff9893",
-   "s": 11254
   },
   "index.html": {
    "h": "4be2b5a581d9723ad4eab18b62161d67b8292463f8d78b47504c6a0031273ba0",
@@ -296,12 +290,12 @@
    "s": 559
   },
   "model.bin": {
-   "h": "5e86abc61fd21e7e3fe223e669d9c1dbbcfe55461b5e8301bfceccff521245d4",
-   "s": 7363869
+   "h": "0223e69a89e4dc25692142e3d99d4b94ea13a7e0c597c8664ca174c35f83d2ae",
+   "s": 6788022
   },
   "worker.js": {
-   "h": "d61a6d0ea8af8cac401973c143914333a63f0bce5b5df4b6451fee32e37e1a80",
-   "s": 50944
+   "h": "e7e4e6fd6244605ef390a58aa231a6f4bb4d23afc80ea9ded7938d880e182728",
+   "s": 49595
   }
  }
 }
