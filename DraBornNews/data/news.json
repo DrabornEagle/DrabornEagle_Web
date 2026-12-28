@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-27T20:54:38.783864Z",
+  "generatedAt": "2026-12-28T07:54:22.409093Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "4c247d156420d65c96",
+      "title": "Gmail iki özelliğini kaldırıyor: Google'dan Ocak 2027 kararı",
+      "summary": "Google, Ocak 2027'de Gmailify ve POP ile e-posta aktarma özelliklerini kaldıracak. Gmail kullanıcılarını bekleyen değişiklikleri ve alternatif yöntemleri öğrenin.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/google-gmail-iki-ozellik-fisini-cekiyor-h231259.html",
+      "publishedAt": "2026-12-28T07:41:34Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/621778/621778-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "5078266ee76137c0a5",
+      "title": "iPhone 18, 18e ve Air 2 ne zaman çıkacak? Lansman tarihi sızdırıldı",
+      "summary": "iPhone 18, iPhone 18e ve iPhone Air 2 için beklenen lansman tarihi ortaya çıktı. Apple'ın yeni iPhone modellerini ne zaman tanıtacağına dair son iddialar...",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/iphone-18-18e-air-2-tanitilacagi-tarih-belli-oldu-h231256.html",
+      "publishedAt": "2026-12-28T07:23:36Z",
+      "category": "Mobil",
+      "image": "https://imgrosetta.webtekno.com/file/702356/702356-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "d772ab40f147fe91f7",
+      "title": "Samsung'a siber saldırı: Çalışan bilgileri çalındı",
+      "summary": "Samsung, bir tedarikçisinin hacklenmesi üzerinden siber saldırıya uğradı. Çalınan güvenlik sertifikasıyla şirketin sistemlerine erişen saldırganlar, çalışanlara ait kişisel bilgileri ele geçirdi.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/samsung-a-siber-saldiri-calisan-bilgileri-calindi--214723",
+      "publishedAt": "2026-12-28T07:10:00Z",
+      "category": "Güvenlik",
+      "image": "https://www.donanimhaber.com/images/images/haber/214723/1200x675samsung-a-siber-saldiri-calisan-bilgileri-calindi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "55f549c0142d416b09",
+      "title": "Otomatik Vites Şanzımanını Bitiren 7 Hata",
+      "summary": "Otomatik vitesli araçta şanzımana zarar veren 7 hata neler? P’ye alma sırası, yokuşta bekleme, şanzıman yağı ve arıza belirtilerini açıklıyoruz.",
+      "source": "Webtekno",
+      "sourceUrl": "https://www.webtekno.com/sanzimani-bitiren-aliskanliklar-h231253.html",
+      "publishedAt": "2026-12-28T07:08:33Z",
+      "category": "Teknoloji",
+      "image": "https://imgrosetta.webtekno.com/file/704698/704698-640xauto.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "eaed77b859b864963c",
+      "title": "Google Gemini Süper Lig devlerine sponsor oldu",
+      "summary": "Galatasaray, Beşiktaş ve Fenerbahçe ile Google Gemini arasında yapılan iş birliği kapsamında taraftarlar her sabah takımlarıyla ilgili taze bilgiler alabilecek.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/google-gemini-super-lige-geliyor--214722",
+      "publishedAt": "2026-12-28T06:44:57Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214722/1200x675google-gemini-super-lige-geliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "593d04df4f4a00039b",
       "title": "Jumanji: Open World gişede beklentileri aştı",
@@ -303,42 +363,6 @@
       "editorial": false
     },
     {
-      "id": "fb07c07c96a7520f1d",
-      "title": "Elektrikte serbest tüketici limiti 2027'de 300 kWh seviyesine düşürüldü",
-      "summary": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılı serbest tüketici limitini 500 kWh'den 300 kWh'ye düşürdü. Yeni düzenlemeyle elektrik tedarikçisini seçme hakkının kapsamı genişliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/elektrikte-serbest-tuketici-limiti-300-kwh-oldu-ne-olacak--214707",
-      "publishedAt": "2026-12-27T08:54:09Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214707/1200x675elektrikte-serbest-tuketici-limiti-300-kwh-oldu-ne-olacak.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "49efea48155318772a",
-      "title": "Moore Threads yeni ekran kartını tanıtıyor: 50 kat daha hızlı RT",
-      "summary": "Moore Threads, yeni nesil Lushan GPU'sunu 29 Aralık'ta tanıtacak. Şirket, ekran kartında 50 kat ışın izleme ve 64 kat yapay zekâ performansı artışı vadediyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt--214702",
-      "publishedAt": "2026-12-27T08:30:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214702/1200x675moore-threads-yeni-ekran-kartini-tanitiyor-50-kat-daha-hizli-rt.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "70f28a946f8c4abee2",
-      "title": "Epic Games Store'un 11. ücretsiz oyunu erişime açıldı",
-      "summary": "Epic Games Store, yılbaşına özel düzenlediği ücretsiz oyun fırsatlarına başladı. Son olarak etkinliğin 11. gizemli oyunu erişime açıldı. İşte bugünün ücretsizi...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/epic-games-store-un-11-ucretsiz-oyunu-erisime-acildi--214701",
-      "publishedAt": "2026-12-27T07:30:00Z",
-      "category": "Oyun",
-      "image": "https://www.donanimhaber.com/images/images/haber/214701/1200x675epic-games-store-un-11-ucretsiz-oyunu-erisime-acildi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "18e9408c49b413bc87",
       "title": "Dolabın İçinde Görünmeyen Davlumbaz: Entegre Modeller Mutfak Tasarımına Nasıl Uyum Sağlıyor?",
       "summary": "Üst dolaplar kapalıyken davlumbazın gövdesi gözden kayboluyor. Tam entegre modellerde bu görünümün arkasında dolap ölçüleri, hava yolu ve kolay erişim düşünülerek yapılmış bir tasarım var.",
@@ -491,42 +515,6 @@
       "publishedAt": "2026-12-25T10:29:42Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/704581/704581-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ce35c38afb906e77ca",
-      "title": "İkinci El Araç Satışında 6 Ay 6 Bin Kilometre Kuralı Değişti",
-      "summary": "İkinci el araçta bekleme süresi 4 aya indi, 6 bin km şartı kalktı, ilan fiyat sınırı 1 Temmuz 2027'ye uzatıldı.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/ikinci-el-arac-satisinda-6-ay-6-bin-kilometre-kurali-degisti-h231226.html",
-      "publishedAt": "2026-12-25T10:29:21Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704590/704590-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "d486d12c94265d88bd",
-      "title": "Ekşi Sözlük'te Yeni Veri Sızıntısı Yaşandı: Hangi Veriler Etkilendi?",
-      "summary": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez yapay zekâ destekli bir veri ihlali yaşadığını duyurdu.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html",
-      "publishedAt": "2026-12-25T08:07:45Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/704566/704566-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "9bd1d3b5018101b66b",
-      "title": "Bulaşık Makinesi Mutfak Dolaplarıyla Nasıl Bütünleşiyor? Tam Entegre Bir Mutfak Deneyiminin Tasarım Detayları",
-      "summary": "Tam ankastre makinenin kapısına mutfak dolabıyla aynı panel takılıyor. varioHinge, kapı açılırken bu panelin nasıl hareket ettiğini değiştiriyor.",
-      "source": "Webtekno",
-      "sourceUrl": "https://www.webtekno.com/siemens-variohinge-tam-ankastre-bulasik-makinesi-kapak-tasarimi-h229684.html",
-      "publishedAt": "2026-12-25T08:05:30Z",
-      "category": "Teknoloji",
-      "image": "https://imgrosetta.webtekno.com/file/699298/699298-640xauto.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-09T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "70b5f85577803d02bb",
+      "title": "Making sites using Cloudflare easier to find",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/ai-discovery/",
+      "publishedAt": "2026-12-08T19:06:08Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png",
       "language": "en",
       "editorial": false
     }
