@@ -1,0 +1,63 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync, existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {runInNewContext} from 'node:vm';
+
+const root = new URL('../', import.meta.url);
+const read = path => readFileSync(new URL(path, root));
+const context = {DKD:{}};
+for (const name of ['catalog','dkd-games','projects']) {
+  runInNewContext(read('DraBornPS/js/' + name + '.js').toString(), context);
+}
+const {DKD} = context;
+const names = array => Array.from(array, entry=>entry.title);
+
+test('The home carousel and games portal start with Survival and Platform', () => {
+  const games = DKD.catalog.slice(0,2);
+  assert.deepEqual(names(games), ['DraBornSurvival','DraBornPlatform']);
+  assert.deepEqual(Array.from(games, game=>game.id),Array.from(DKD.featuredGames.slice(0,2)));
+  assert.equal(new Set(DKD.catalog.map(game=>game.id)).size, DKD.catalog.length);
+  for (const game of games) {
+    assert.ok(game.external && game.installed);
+    assert.equal(game.externalUrl, '/' + game.title + '/');
+    assert.ok(read('.' + game.externalUrl + 'index.html').length);
+    const art = DKD.artMap[game.art];
+    assert.ok(read(art.startsWith('/') ? '.' + art : 'DraBornPS/' + art).length);
+  }
+  const portal = read('DraBornGames/index.html').toString();
+  const links = Array.from(portal.matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
+  assert.deepEqual(links.slice(0,2),Array.from(games,game=>game.externalUrl));
+  for (const name of ['World','Verse','Land','Lands','Craft','Land/Office']) {
+    assert.ok(links.includes('./DraBorn'+name+'/'));
+  }
+  for (const link of links) {
+    assert.ok(existsSync(new URL(link.startsWith('/') ? '.'+link+'index.html' : 'DraBornGames/'+link+'index.html', root)),link);
+  }
+});
+
+test('Projects opens on Sea and uses the requested order, covers and destinations', () => {
+  assert.deepEqual(names(DKD.projects), ['Sea','Translate','Series','Office','Odds','Games','Go','Gate','Park'].map(name=>'DraBorn'+name));
+  assert.equal(DKD.projectSelection,DKD.projects[0].id);
+  for (const project of DKD.projects) {
+    assert.ok(read('DraBornPS/'+project.image).length,project.title);
+    assert.ok(project.web || project.play || project.android,project.title);
+  }
+  assert.equal(new URL(DKD.projects[3].web).pathname, '/DraBornGames/DraBornLand/Office/');
+});
+
+for (const [path, manifest] of [
+  ['DraBornSurvival','version'], ['DraBornPlatform','version'],
+  ['DraBornGames/DraBornVerse','client'], ['DraBornGames/DraBornLands','version']
+]) {
+  test(path + ' matches the offline updater manifest', () => {
+    const {files} = JSON.parse(read(path+'/'+manifest+'.json'));
+    assert.ok(files['index.html']);
+    for (const [file,expected] of Object.entries(files)) {
+      const data=read(path+'/'+file);
+      const hash = createHash('sha256').update(data).digest('hex');
+      assert.equal(hash, expected.h ?? expected, file);
+      if (expected.s !== undefined) assert.equal(data.length,expected.s,file);
+    }
+  });
+}

@@ -21,12 +21,13 @@
   DKD.state.transactions=(DKD.state.transactions||[]).map(item=>({...item,id:replacements[item.id]||item.id})).filter(item=>DKD.game(item.id));
   DKD.state.version=4;
  }
- ['last-mile','shift-error'].forEach(id=>{if(!DKD.state.owned.includes(id))DKD.state.owned.push(id);if(!DKD.state.installed.includes(id))DKD.state.installed.push(id);});
- const dkdPriority=['last-mile','shift-error'];
+ const dkdNewGames = DKD.featuredGames.some(id=>!DKD.state.owned.includes(id)||!DKD.state.installed.includes(id));
+ DKD.featuredGames.forEach(id=>{if(!DKD.state.owned.includes(id))DKD.state.owned.push(id);if(!DKD.state.installed.includes(id))DKD.state.installed.push(id);});
+ const dkdPriority=DKD.featuredGames;
  DKD.state.installed=[...dkdPriority.filter(id=>DKD.state.installed.includes(id)),...DKD.state.installed.filter(id=>!dkdPriority.includes(id))];
  DKD.state.owned=[...dkdPriority.filter(id=>DKD.state.owned.includes(id)),...DKD.state.owned.filter(id=>!dkdPriority.includes(id))];
  DKD.persist = () => {try {localStorage.setItem('dkd_ps5_state',JSON.stringify(DKD.state));}catch {DKD.toast?.('Storage is full. This session is still available.');}document.dispatchEvent(new CustomEvent('dkd-state'));};
- if(dkdV04Upgrade||dkdAccessoriesPatch||dkdDefaultProfilePhotoPatch)DKD.persist();
+ if(dkdNewGames||dkdV04Upgrade||dkdAccessoriesPatch||dkdDefaultProfilePhotoPatch)DKD.persist();
  DKD.notify = (title,body='') => {DKD.state.notifications.unshift({id:Date.now(),title,body,date:new Date().toISOString()});DKD.state.notifications=DKD.state.notifications.slice(0,30);DKD.persist();DKD.toast?.(title,body);};
  DKD.download = id => {if(DKD.state.installed.includes(id)||DKD.state.downloads[id]) return;DKD.state.downloads[id]={progress:0,paused:false};DKD.persist();DKD.notify('Added to Downloads',DKD.game(id).title);};
  DKD.buy = id => {if(DKD.state.owned.includes(id))return false;DKD.state.owned.push(id);DKD.state.transactions.push({id,date:new Date().toISOString(),amount:DKD.game(id).price,type:'local'});DKD.persist();DKD.download(id);return true;};

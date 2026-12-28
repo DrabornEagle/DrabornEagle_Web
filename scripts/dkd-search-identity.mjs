@@ -69,6 +69,12 @@ const dkdAlternateFiles = new Map([
   [`${dkdHome}DraBornQuiz/`, 'DraBornQuiz/play.html']
 ]);
 
+// These packages check index.html byte-for-byte in the offline updater.
+// Validate their canonical and structured data, and keep the exact published HTML.
+const dkdVerifiedGamePages = new Set([
+  'DraBornSurvival/', 'DraBornGames/DraBornVerse/', 'DraBornGames/DraBornLands/'
+].map(dkdPath => dkdHome + dkdPath));
+
 export function dkdApplyIdentity(dkdHtml, dkdUrl) {
   const dkdHeadMatch = dkdHtml.match(/<head\b[^>]*>[\s\S]*?<\/head>/i);
   if (!dkdHeadMatch) throw new Error(`Missing head: ${dkdUrl}`);
@@ -77,6 +83,7 @@ export function dkdApplyIdentity(dkdHtml, dkdUrl) {
   if (dkdCanonicals.length !== 1 || dkdCanonicals[0][1] !== dkdUrl) throw new Error(`Canonical mismatch: ${dkdUrl}`);
   if (/<meta\b(?=[^>]*\bname=["'](?:robots|googlebot)["'])(?=[^>]*\bcontent=["'][^"']*\bnoindex\b)/i.test(dkdHead)) throw new Error(`Intentionally excluded page: ${dkdUrl}`);
   dkdAssertStructuredData(dkdHtml, dkdUrl);
+  if (dkdVerifiedGamePages.has(dkdUrl)) return dkdHtml;
   function dkdSetTag(dkdMatcher, dkdTag) {
     if (dkdMatcher.test(dkdHead)) dkdHead = dkdHead.replace(dkdMatcher, dkdTag);
     else dkdHead = dkdHead.replace(/<\/head>/i, `${dkdTag}\n</head>`);

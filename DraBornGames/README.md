@@ -2,15 +2,21 @@
 
 Oyun platformu: https://www.draborneagle.com/DraBornGames/
 
-- Last Mile: `Last-Mile/` — Android ile aynı HTML5 oyun kaynağından üretilir.
+- Last Mile: `LastMile/` — Android ile aynı HTML5 oyun kaynağından üretilir.
 - Shift Error: `shifterror/` — mevcut oyunun eksiksiz açılmış HTML dosyası.
 - Eski `Games/` adreslerinde yalnızca geriye uyumluluk yönlendirmeleri bulunur.
 
-## Ortak geliştirme kuralı
+DraBornSurvival ve DraBornPlatform site kökündeki adreslerini kullanır.
+DraBornWorld, DraBornVerse, DraBornLand, DraBornLands ve DraBornCraft bu
+klasörde kendi adlarıyla yayımlanır. Office, DraBornLand/Office altında
+çalışır. Kaynaklar [DraBornGames](https://github.com/DrabornEagle/DraBornGames)
+deposundadır. DraBornLands için arşivden kurtarılan web sürümü kullanılır.
+
+## Last Mile geliştirme kuralı
 
 Last Mile oyun değişikliklerini `DrabornEagle/DraBornGames` deposundaki
-`DraBornGo-LastMile/game/` ve `App.tsx` kaynaklarında yap. Android ve web için
-ayrı oyun kopyaları düzenleme. `Last-Mile/index.html` üretilmiş dosyadır.
+`LastMile/game/` ve `App.tsx` kaynaklarında yap. Android ve web için
+ayrı oyun kopyaları düzenleme. `LastMile/index.html` üretilmiş dosyadır.
 Tarayıcıya özel aygıt işlemleri `web/dkd-browser-adapter.js` içindedir; hesap,
 görev ve kayıt işleyicisi doğrudan Android `App.tsx` dosyasından derlenir.
 
@@ -19,7 +25,7 @@ GitHub Actions zamanlamasıyla 5 dakikada bir kaynağı kontrol eder; GitHub
 yoğunluğunda zamanlama gecikebilir. `version.json` kaynak commit ve iki
 paketin SHA-256 bilgisini taşır. APK, build doğrulamaları geçtikten sonra
 GitHub Release'den indirilir, hash ve sertifika kaydı doğrulanır ve
-`Last-Mile/downloads/` altına kopyalanır. Sonra Pages yayını istenir.
+`LastMile/downloads/` altına kopyalanır. Sonra Pages yayını istenir.
 
 APK cihazda kendiliğinden kurulmaz. Kullanıcı güncel APK'yı indirip mevcut
 uygulamanın üzerine kurar. Keystore değişmez. Yeni sürüm hazırlanırken web

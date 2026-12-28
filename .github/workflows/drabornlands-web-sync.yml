@@ -19,7 +19,9 @@ jobs:
         with: { ref: main }
       - uses: actions/checkout@v5
         with:
-          repository: DrabornEagle/DraBornLands
+          repository: DrabornEagle/DraBornGames
+          ref: main
+          sparse-checkout: DraBornLands
           path: oyun
           persist-credentials: false
       - name: Kopyala ve yayınla
@@ -27,14 +29,14 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          test -s oyun/dist/index.html && test -s oyun/dist/version.json
-          rsync -a --delete oyun/dist/ DraBornLands/
+          test -s oyun/DraBornLands/dist/index.html && test -s oyun/DraBornLands/dist/version.json
+          rsync -a --delete oyun/DraBornLands/dist/ DraBornGames/DraBornLands/
           rm -rf oyun
-          git add -A DraBornLands
+          git add -A DraBornGames/DraBornLands
           if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "build(drabornlands): $(node -p "require('./DraBornLands/version.json').build")"
+          git commit -m "build(drabornlands): $(node -p "require('./DraBornGames/DraBornLands/version.json').build")"
           git pull --rebase origin main
           git push origin HEAD:main
           gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main

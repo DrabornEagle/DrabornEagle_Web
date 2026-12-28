@@ -1,6 +1,42 @@
 {
   "rewrites": [
     {
+      "source": "/DraBornWorld/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornVerse/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornLands/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornLand/Office/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornWorld/:path*",
+      "destination": "/DraBornGames/DraBornWorld/:path*"
+    },
+    {
+      "source": "/DraBornVerse/:path*",
+      "destination": "/DraBornGames/DraBornVerse/:path*"
+    },
+    {
+      "source": "/DraBornLand/:path*",
+      "destination": "/DraBornGames/DraBornLand/:path*"
+    },
+    {
+      "source": "/DraBornLands/:path*",
+      "destination": "/DraBornGames/DraBornLands/:path*"
+    },
+    {
+      "source": "/DraBornCraft/:path*",
+      "destination": "/DraBornGames/DraBornCraft/:path*"
+    },
+    {
       "source": "/DraBornQuiz",
       "destination": "/DraBornQuiz/play.html"
     },
@@ -477,6 +513,66 @@
     {
       "source": "/api/banana-studio/:path*",
       "destination": "/api/banana-edits/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornWorld",
+      "destination": "/DraBornGames/DraBornWorld/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornWorld/index.html",
+      "destination": "/DraBornGames/DraBornWorld/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornVerse",
+      "destination": "/DraBornGames/DraBornVerse/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornVerse/index.html",
+      "destination": "/DraBornGames/DraBornVerse/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLand",
+      "destination": "/DraBornGames/DraBornLand/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLand/index.html",
+      "destination": "/DraBornGames/DraBornLand/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLands",
+      "destination": "/DraBornGames/DraBornLands/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLands/index.html",
+      "destination": "/DraBornGames/DraBornLands/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornCraft",
+      "destination": "/DraBornGames/DraBornCraft/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornCraft/index.html",
+      "destination": "/DraBornGames/DraBornCraft/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLand/Office",
+      "destination": "/DraBornGames/DraBornLand/Office/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornLand/Office/index.html",
+      "destination": "/DraBornGames/DraBornLand/Office/",
       "permanent": true
     }
   ],

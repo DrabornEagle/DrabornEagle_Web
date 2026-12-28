@@ -1,6 +1,44 @@
-/* DraBornPS v0.7.2 — project catalog. Only confirmed public destinations. */
-DKD.projectSelection="drabornseries";
+/* DraBornPS v0.7.3 */
+DKD.projectSelection = 'drabornsea';
 DKD.projects=[
+  {
+    "id": "drabornsea",
+    "title": "DraBornSea",
+    "theme": "sea",
+    "mark": "SEA",
+    "eyebrow": "ROTANI DENİZE ÇEVİR",
+    "subtitle": "Antalya tekne turlarını, rotaları ve boş koltukları tek ekranda keşfet.",
+    "description": "Kalkış limanı, saat, koylar, yemek/içecek bilgisi, canlı boş koltuk ve rezervasyon akışıyla deniz turlarını karşılaştıran platform.",
+    "web": "https://www.draborneagle.com/DraBornSea/",
+    "play": "",
+    "status": "Android + Web",
+    "rows": [
+      "Antalya koyları",
+      "Tur karşılaştırma",
+      "Rezervasyon"
+    ],
+    "image": "assets/projects/dkd-sea-v06.webp"
+  },
+  {
+    "id": "draborntranslate",
+    "title": "DraBornTranslate",
+    "theme": "translate",
+    "mark": "Translate",
+    "eyebrow": "OYUNU TÜRKÇE TAKİP ET",
+    "subtitle": "Kameranı oyun ekranına tut veya mikrofonu aç. İngilizce konuşmaları ve ekran yazılarını Türkçe altyazıyla takip et.",
+    "description": "Görev metinlerine göz at, ekran görüntülerini çevir ve altyazı konumunu oyun ekranına göre ayarla.",
+    "web": "",
+    "play": "",
+    "android": "https://github.com/DrabornEagle/DraBornTranslate/releases/latest",
+    "status": "Android",
+    "rows": [
+      "Canlı kamera",
+      "Canlı ses",
+      "EN → TR"
+    ],
+    "image": "assets/projects/dkd-translate-v073.webp",
+    "imageAlt": "DraBornTranslate telefonda bir yarış oyununun İngilizce yönlendirmesini Türkçe gösteriyor."
+  },
   {
     "id": "drabornseries",
     "title": "DraBornSeries",
@@ -28,7 +66,7 @@ DKD.projects=[
     "eyebrow": "STÜDYONU KUR, HAYALLERİNİ GELİŞTİR",
     "subtitle": "Miami sahilinde kendi oyun stüdyonu yönet; ekibini kur, projelerini geliştir ve şirketini büyüt.",
     "description": "Ekibinin enerjisini, moralini ve görevlerini takip et. Ofisini geliştir, araştırmaları aç, bütçeni yönet ve oyunlarını yayınla. Telefon ve bilgisayar tarayıcısında kendi stüdyonun başına geç.",
-    "web": "https://www.draborneagle.com/DraBornLand/Office/",
+    "web": "https://www.draborneagle.com/DraBornGames/DraBornLand/Office/",
     "play": "",
     "status": "Web Oyunu",
     "rows": [
@@ -63,37 +101,18 @@ DKD.projects=[
     "theme": "games",
     "mark": "Games",
     "eyebrow": "OYUNU SEÇ, MACERAYA BAŞLA",
-    "subtitle": "Last Mile’da kurye kariyerine başla; SHIFT//ERROR’da reflekslerini zorla.",
-    "description": "DraBornEagle oyunlarını tek yerden keşfet. Desteklenen oyunları telefon, tablet veya bilgisayar tarayıcısında aç; Last Mile’ın Android APK’sına DraBornGames üzerinden ulaş.",
+    "subtitle": "DraBornSurvival’da kaleni savun, DraBornPlatform’da gökyüzü adalarına atla.",
+    "description": "Last Mile’da Ankara sokaklarına çık ya da SHIFT//ERROR ile reflekslerini sına. Oyunları tarayıcıda açabilir, Last Mile’ın Android paketini indirebilirsin.",
     "web": "https://www.draborneagle.com/DraBornGames/",
     "play": "",
     "status": "Web Oyunları",
     "rows": [
-      "Last Mile",
-      "SHIFT//ERROR",
-      "Tarayıcı oyunları"
+      "DraBornSurvival",
+      "DraBornPlatform",
+      "Last Mile"
     ],
     "image": "assets/projects/dkd-games-v072.webp",
     "imageAlt": "DraBornGames oyun platformunun Last Mile ve SHIFT ERROR kartlarını gösteren monitör ve telefon mockup görseli"
-  },
-  {
-    "id": "drabornstyle",
-    "title": "DraBornStyle",
-    "theme": "style",
-    "mark": "STYLE",
-    "eyebrow": "TARZINA UYGUN RANDEVU",
-    "subtitle": "Yakınındaki berberleri keşfet; çalışanını ve uygun saati seçerek randevunu oluştur.",
-    "description": "İşletme ve çalışanların müsaitliğini, hizmetlerini ve fiyatlarını incele. Randevularını, favorilerini ve mesajlarını Android ve web üzerinden aynı hesabınla yönet.",
-    "web": "https://www.draborneagle.com/DraBornStyle/",
-    "play": "",
-    "status": "Android + Web",
-    "rows": [
-      "Berber & usta seçimi",
-      "Uygun saatler",
-      "Randevu & mesajlar"
-    ],
-    "image": "assets/projects/dkd-style-v072.webp",
-    "imageAlt": "DraBornStyle berber randevu platformunun Miami temalı berber ortamında telefon ve bilgisayar mockup görseli"
   },
   {
     "id": "draborngo",
@@ -132,24 +151,6 @@ DKD.projects=[
     "image": "assets/projects/dkd-gate-v06.webp"
   },
   {
-    "id": "drabornsea",
-    "title": "DraBornSea",
-    "theme": "sea",
-    "mark": "SEA",
-    "eyebrow": "ROTANI DENİZE ÇEVİR",
-    "subtitle": "Antalya tekne turlarını, rotaları ve boş koltukları tek ekranda keşfet.",
-    "description": "Kalkış limanı, saat, koylar, yemek/içecek bilgisi, canlı boş koltuk ve rezervasyon akışıyla deniz turlarını karşılaştıran platform.",
-    "web": "",
-    "play": "",
-    "status": "Geliştiriliyor",
-    "rows": [
-      "Antalya koyları",
-      "Tur karşılaştırma",
-      "Rezervasyon"
-    ],
-    "image": "assets/projects/dkd-sea-v06.webp"
-  },
-  {
     "id": "drabornpark",
     "title": "DraBornPark",
     "theme": "park",
@@ -166,25 +167,6 @@ DKD.projects=[
       "Hızlı bildirim"
     ],
     "image": "assets/projects/dkd-park-v06.webp"
-  },
-  {
-    "id": "drabornportal",
-    "title": "DraBornPortal",
-    "theme": "portal",
-    "mark": "Portal",
-    "eyebrow": "OYUNUN DİLİNİ DEĞİŞTİR",
-    "subtitle": "Oyundaki metni yakala, bağlamı koruyarak Türkçeye çevir ve tam ekranda incele.",
-    "description": "Oyun ekranlarını bağlama uygun Türkçe çeviriyle incele. Görsel üstündeki metni tam ekranda yakınlaştır; düz metin çevirilere de kolayca ulaş.",
-    "web": "https://www.draborneagle.com/DraBornPortal/",
-    "play": "",
-    "status": "Web",
-    "rows": [
-      "Ekran çevirisi",
-      "Türkçe metin",
-      "Tam ekran & zoom"
-    ],
-    "android": "https://www.draborneagle.com/DraBornPortal/App/",
-    "image": "assets/projects/dkd-portal-v06.webp"
   }
 ];
 DKD.project = dkdId => DKD.projects.find(dkdProject => dkdProject.id === dkdId);
@@ -206,7 +188,7 @@ DKD.projectsView = function dkdProjectsView() {
      ${dkdProject.web ? `<a class="pill primary" href="${dkdProject.web}" target="_blank" rel="noopener noreferrer" aria-label="${dkdProject.title} web sitesini aç">Web Sitesini Aç ${DKD.icon('arrow')}</a>` : ''}
      ${dkdProject.play ? `<a class="pill project-play" href="${dkdProject.play}" target="_blank" rel="noopener noreferrer" aria-label="${dkdProject.title} Google Play sayfasını aç">${DKD.icon('store')} Google Play</a>` : ''}
      ${dkdProject.android ? `<a class="pill project-play" href="${dkdProject.android}" target="_blank" rel="noopener noreferrer" aria-label="${dkdProject.title} Android indirme sayfasını aç">${DKD.icon('download')} Android APK</a>` : ''}
-     ${!dkdProject.web && !dkdProject.play ? '<span class="project-coming">Web deneyimi yakında</span>' : ''}
+     ${!dkdProject.web && !dkdProject.play && !dkdProject.android ? '<span class="project-coming">Web deneyimi yakında</span>' : ''}
     </div>
    </div>
    ${DKD.projectMockup(dkdProject)}

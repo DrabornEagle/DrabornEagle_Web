@@ -1,0 +1,336 @@
+/* DraBornPS 0.7.3 | The game view follows the viewport. The existing apps retain their own canvas. */
+@font-face{font-family:DKDJakarta;src:url(../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:DKDJakarta;src:url(../assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-024F,U+1E00-1EFF}
+@font-face{font-family:DKDCinzel;src:url(../assets/fonts/cinzel-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--dkd-face:DKDJakarta,"Segoe UI",sans-serif;--dkd-ice:#94deff;--dkd-space:#030814;--dkd-side:5.4vw;--dkd-foot:clamp(60px,8.5dvh,94px)}
+html body,body #viewport,body #console{background:var(--dkd-space);color:#fff}
+#console:has(#screen:not([hidden]) .dkd-front),#console:has(#game-host:not([hidden]) .external-game-frame){
+  width:100%!important;height:100dvh!important;top:0!important;left:0!important;transform:none!important
+}
+body.dkd-desktop-ui #console:has(.dkd-front) :is(#control-center,#modal-root,#toast-root){zoom:var(--dkd-console-scale,1)}
+#console:has(#screen:not([hidden]) .dkd-front) #wallpaper{visibility:hidden}
+body #screen .dkd-front{
+  isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+  position:absolute;inset:0;padding-bottom:var(--dkd-foot);overflow:hidden;
+  color:white;background:var(--dkd-space);font-family:var(--dkd-face);font-weight:500;
+  --dkd-header:clamp(76px,11.8dvh,130px);--dkd-gap:clamp(12px,1.18vw,26px);
+  --dkd-art-pos:70% 28%;--dkd-inset:var(--dkd-side)
+}
+.dkd-scene,.dkd-scene:after,.dkd-scene img{position:absolute;inset:0;pointer-events:none}
+.dkd-scene{z-index:-1;bottom:8%;overflow:hidden}
+.dkd-scene img{width:100%;height:100%;object-fit:cover;object-position:var(--dkd-art-pos);animation:dkd-picture .62s cubic-bezier(.2,.75,.2,1) both}
+.dkd-scene:after{content:"";background:
+ linear-gradient(0deg,var(--dkd-space) 0%,rgba(3,8,20,.95) 11%,rgba(3,8,20,.55) 27%,transparent 46%),
+ linear-gradient(90deg,rgba(1,6,19,.87),rgba(1,6,19,.59) 29%,transparent 63%),
+ linear-gradient(180deg,rgba(2,6,18,.86),transparent 26%)}
+.dkd-front[data-game="drabornsurvival"] .dkd-scene:after{background:
+ linear-gradient(0deg,var(--dkd-space) 0%,rgba(3,8,20,.98) 9%,rgba(3,8,20,.74) 21%,transparent 36%),
+ linear-gradient(90deg,#020719a1,transparent 58%),
+ linear-gradient(180deg,#020715de,transparent 23%)}
+@keyframes dkd-picture{from{opacity:.35;transform:scale(1.022)}to{opacity:1;transform:none}}
+@keyframes dkd-reveal{from{opacity:.45;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Shared top navigation */
+.dkd-mast,.dkd-signature,.dkd-tabs,.dkd-tools,.dkd-tools button,.dkd-tabs>*{display:flex;align-items:center}
+.dkd-mast{height:var(--dkd-header,120px);position:relative;z-index:3;justify-content:space-between;
+  padding:0 var(--dkd-inset,100px);font-family:var(--dkd-face);font-size:var(--dkd-nav-size,23px);
+  color:white;font-weight:550}
+.dkd-front .dkd-mast{--dkd-nav-size:clamp(15px,1.24vw,26px)}
+#screen .dkd-mast button{padding:0;color:inherit}
+#screen .dkd-mast button:hover{background:transparent;color:white}
+.dkd-signature{gap:.35em;font-weight:800;font-size:1.32em;letter-spacing:-.055em;white-space:nowrap;line-height:1.3}
+.dkd-signature .dkd-mark{width:1.75em;filter:drop-shadow(0 0 12px #80cfff48)}
+.dkd-signature b{color:var(--dkd-ice);font-weight:800}
+.dkd-signature small{display:none}
+.dkd-tabs{gap:clamp(1.7em,3.15vw,2.9em);position:absolute;left:50%;transform:translateX(-50%);height:100%;white-space:nowrap}
+.dkd-tabs>*{position:relative;height:54%;min-height:40px;justify-content:center;color:inherit;text-decoration:none;opacity:.72;transition:opacity .22s}
+.dkd-tabs>:is(.active,:hover,:focus-visible){opacity:1}
+.dkd-tabs .active{font-weight:750}
+.dkd-tabs .active:after{content:"";position:absolute;left:10%;right:10%;bottom:4%;height:2.5px;background:#b7ebff;box-shadow:0 0 11px 1px #4db5ffb3;border-radius:3px}
+.dkd-tools{gap:.84em}
+.dkd-tools button{border-radius:50%;width:2.1em;height:2.3em;justify-content:center}
+.dkd-tools button:hover .icon{color:#9fe6ff;filter:drop-shadow(0 0 9px #8ad5ff88)}
+.dkd-tools .icon{width:1.32em;height:1.32em}
+.dkd-tools .avatar{font-size:.94em;width:2.25em;height:2.25em;border:1.6px solid #e7f6ffe6;box-shadow:0 0 0 3px #03101c4d}
+.dkd-tools .avatar:after{background:#50ffa2;width:.52em;height:.52em;border-color:#071326;bottom:-1px;right:-1px}
+.dkd-tools .clock{font-variant-numeric:tabular-nums;letter-spacing:.01em;font-size:.98em;margin-left:.52em;font-weight:550}
+.dkd-tools .dkd-hub-link{display:none}
+
+/* Selected title */
+.dkd-spotlight{display:flex;align-items:center;padding:1.7dvh var(--dkd-inset) 0;min-height:0}
+.dkd-copy{width:min(43vw,780px);animation:dkd-reveal .32s ease-out;--dkd-button:clamp(46px,6.7dvh,78px)}
+.dkd-wordmark{margin:0;display:flex;flex-direction:column;width:fit-content;
+  font-size:clamp(48px,min(6.7vw,11.2dvh),148px);line-height:1.12;letter-spacing:-.055em;
+  font-weight:800;text-transform:uppercase;text-shadow:0 3px 25px #00153430}
+.dkd-series-name{font-family:var(--dkd-face);display:flex;align-items:center;gap:.95em;
+  font-size:.245em;font-weight:650;letter-spacing:.51em;padding-left:.49em;color:#d9f3ff;margin-bottom:.3em}
+.dkd-series-name:before,.dkd-series-name:after{content:"";height:1px;background:linear-gradient(90deg,transparent,#b7e2ff);flex:1}
+.dkd-series-name:after{transform:rotate(180deg);margin-left:-.5em}
+.dkd-wordmark strong{font-weight:800}
+[data-game="drabornsurvival"] .dkd-wordmark strong{
+  font:800 1em/1.13 DKDCinzel,Georgia,serif;letter-spacing:-.046em;
+  background:linear-gradient(180deg,#fff 13%,#eaf8ff 50%,#accded 80%,#7396c6);
+  color:transparent;background-clip:text;filter:drop-shadow(0 2px 1px #294b795e) drop-shadow(0 0 22px #458fff30)}
+[data-game="drabornplatform"] .dkd-wordmark strong{letter-spacing:-.055em;font-style:italic;color:#ffe16a;text-shadow:0 .048em #aa4916,0 4px 20px #26120580}
+[data-game="last-mile"] .dkd-wordmark,[data-game="apex"] .dkd-wordmark{font-style:italic}
+[data-game="shift-error"] .dkd-wordmark{font-size:clamp(46px,5.2vw,120px);display:block}
+.dkd-front em{color:#ff6959;font-style:normal}
+.dkd-meta,.dkd-meta span,.dkd-launch-row,.dkd-launch,.dkd-round,.dkd-steps,.dkd-steps button,.dkd-shelf-header{display:flex;align-items:center}
+.dkd-meta{gap:1em;color:#d6e6fa;font-size:clamp(13px,1.04vw,21px);font-weight:600;margin-top:clamp(10px,2.1dvh,28px)}
+.dkd-meta span{gap:.5em}.dkd-meta .icon{width:1.27em;height:1.27em;color:#b6e4ff}
+.dkd-meta i{width:4px;height:4px;border-radius:50%;background:#a3bbd4}
+.dkd-copy p{line-height:1.58;font-size:clamp(15px,min(1.32vw,2.35dvh),27px);margin:clamp(11px,1.85dvh,25px) 0 0;
+  color:#dfebfc;max-width:29em;font-weight:450;text-wrap:pretty;text-shadow:0 1px 12px #020919}
+.dkd-launch-row{gap:clamp(12px,1.13vw,24px);margin-top:clamp(19px,3.7dvh,45px)}
+.dkd-launch,.dkd-round{height:var(--dkd-button);border-radius:999px;justify-content:center;padding:0;
+  font-size:clamp(15px,1.24vw,25px);font-weight:750}
+.dkd-launch{min-width:calc(var(--dkd-button)*3.65);gap:.7em;background:#f7fbff;color:#061022;
+  box-shadow:0 4px 28px #5ba9ff33,0 0 0 1px white inset}
+.dkd-launch .icon{height:1.08em;width:1.08em}
+#screen .dkd-launch:hover{background:#caf0ff;box-shadow:0 0 0 2px #031431,0 0 0 4px #9adcff,0 0 36px #5ba9ff59}
+.dkd-round{width:var(--dkd-button);background:#c7ddff19;backdrop-filter:blur(16px);border:1px solid #def5ff47}
+.dkd-round .icon{width:1.32em;height:1.32em}
+#screen .dkd-round:hover{background:#ddf2ff36}
+.dkd-like[aria-pressed=true] .icon{color:#ff93b4;fill:currentColor}
+
+/* Horizontal game shelf */
+.dkd-shelf{min-width:0;position:relative;padding-bottom:clamp(10px,2.45dvh,32px)}
+.dkd-shelf-header{justify-content:space-between;margin:0 var(--dkd-inset) clamp(3px,.95dvh,18px)}
+.dkd-shelf h2{font-size:clamp(18px,1.5vw,32px);line-height:1.25;letter-spacing:-.035em;font-weight:700;margin:0;text-shadow:0 2px 6px #040a19}
+.dkd-steps{gap:.75em;font-size:clamp(13px,1vw,20px)}
+.dkd-index{font-variant-numeric:tabular-nums;color:#9daac1;word-spacing:.22em;font-weight:550;margin-right:.6em}
+.dkd-index b{color:#fff;font-weight:750}
+.dkd-steps button{justify-content:center;width:2.32em;height:2.32em;border-radius:50%;background:#b5dfff14;border:1px solid #d2efff33}
+.dkd-steps .icon{width:1.14em;height:1.14em}
+#screen .dkd-shelf .dkd-covers{display:flex;position:relative;inset:auto;align-items:center;
+  gap:var(--dkd-gap);margin:0;max-width:100%;width:100%;height:auto;overflow:auto hidden;
+  scroll-snap-type:x proximity;scroll-padding-inline:var(--dkd-inset);overscroll-behavior-x:contain;
+  scrollbar-width:none;padding:10px var(--dkd-inset) 13px;touch-action:pan-x pan-y}
+#screen .dkd-covers .game-tile{
+  display:block;position:relative;isolation:isolate;container-type:inline-size;
+  flex:0 0 max(135px,calc((100% - var(--dkd-gap)*6)/7));aspect-ratio:1.48;
+  width:auto;height:auto;min-width:0;padding:0;overflow:hidden;scroll-snap-align:start;
+  border:0;border-radius:clamp(10px,1vw,20px);background:#111e39;outline:0;
+  box-shadow:0 5px 18px #0003;transition:box-shadow .21s,transform .21s!important}
+#screen .dkd-covers .game-tile img{width:100%;height:100%;display:block;object-fit:cover;object-position:69% center;border-radius:inherit;transition:transform .35s ease}
+#screen .dkd-covers .game-tile:after{content:"";inset:0;position:absolute;z-index:0;border-radius:inherit;
+  background:linear-gradient(0deg,#010517ed,transparent 55%);border:1px solid #d2e9ff29}
+#screen .dkd-covers .game-tile:hover img{transform:scale(1.065)}
+#screen .dkd-covers .game-tile.selected{box-shadow:0 0 0 3px #061020,0 0 0 5px #c8f2ff,0 0 21px 2px #0d91ff7d}
+#screen .dkd-covers .game-tile:focus-visible{outline:2px solid #fff;outline-offset:5px}
+.dkd-cover-name{position:absolute;inset:auto 0 9%;display:block;z-index:2;color:white;
+  text-transform:uppercase;line-height:1.05;font-weight:800;font-size:10.5cqw;letter-spacing:-.045em;text-shadow:0 2px 8px #0009}
+.dkd-cover-name .dkd-series-name{font-size:5cqw;letter-spacing:.24em;justify-content:center;margin-bottom:.14em}
+.dkd-cover-name .dkd-series-name:before,.dkd-cover-name .dkd-series-name:after{display:none}
+.dkd-cover-name strong{font-weight:800}
+[data-id="drabornsurvival"] .dkd-cover-name strong{font-family:DKDCinzel,Georgia,serif;font-size:1.12em}
+[data-id="drabornplatform"] .dkd-cover-name strong{color:#ffdf57;text-shadow:0 2px #842f06,0 2px 15px #241001;font-style:italic}
+[data-id="last-mile"] .dkd-cover-name,[data-id="apex"] .dkd-cover-name{font-style:italic;letter-spacing:-.02em}
+[data-id="shift-error"] .dkd-cover-name{font-size:9.7cqw}
+[data-id="orbital"] .dkd-cover-name,[data-id="lumen"] .dkd-cover-name{letter-spacing:.18em;font-size:9.8cqw}
+[data-id="lumen"] .dkd-cover-name{font-family:DKDCinzel,serif;color:#fffbd3}
+/* System controls */
+body.dkd-desktop-ui #system-footer.dkd-front-footer{
+  inset:auto var(--dkd-side) 0;height:var(--dkd-foot);padding:0;border-top:1px solid #bfddff24;
+  background:transparent;font-family:var(--dkd-face);font-weight:550;color:#c9d4e6;font-size:clamp(13px,1vw,21px)}
+#system-footer.dkd-front-footer:before{content:none}
+.dkd-shortcuts{display:flex;align-items:center;gap:2.1em;width:100%}
+.dkd-shortcuts button{padding:7px 0;display:inline-flex;align-items:center;gap:.65em;border-radius:8px}
+.dkd-shortcuts .icon{width:1.33em;height:1.33em}
+.dkd-shortcuts button[data-action="control-center"]{margin-left:auto}
+.dkd-shortcuts .dkd-version{font-size:.92em;line-height:1.1;font-weight:500;letter-spacing:.025em;color:#aabbd7;border:0;background:none}
+.dkd-shortcuts kbd{font:inherit;font-size:.78em;border:1px solid #b8c7de75;border-radius:4px;padding:.16em .38em}
+#system-footer .dkd-shortcuts button:hover{color:#b5e9ff;background:transparent}
+body.dkd-mobile-ui #system-footer{background:#060d1bf5;border-top:1px solid #aac6ef26}
+body.dkd-mobile-ui .mobile-nav-item{color:#a4b7d4}
+body.dkd-mobile-ui .mobile-nav-item.active{color:#bceaff;background:transparent}
+body.dkd-mobile-ui .mobile-nav-item.mobile-ps{background:linear-gradient(145deg,#fcfeff,#90d5ff);color:#091832;box-shadow:0 0 22px #5db8ff2e}
+#game-host .external-game-bar{left:50%;top:max(6px,env(safe-area-inset-top));transform:translateX(-50%);opacity:.74}
+#game-host .external-game-bar button{min-height:32px;font:600 12px var(--dkd-face);gap:7px;padding:6px 13px}
+#game-host .external-game-bar .icon{width:16px;height:16px}
+#game-host .external-game-brand{display:none}
+#game-host .external-game-bar:hover,#game-host .external-game-bar:focus-within{opacity:1}
+body.dkd-mobile-ui #game-host .external-game-bar button{font-size:0;gap:0;min-height:34px;padding:7px 11px}
+
+/* Companion views */
+#console:has(.project-rail,.dkd-media-home) #wallpaper{background:radial-gradient(ellipse at 75% 42%,#18365a,#060b1b 72%)}
+#console:has(.project-rail,.dkd-media-home) #wallpaper>*{display:none}
+#screen .project-rail{position:relative}
+#screen .project-tile.selected{outline-color:#bbebff;box-shadow:0 0 23px #399dff66}
+#screen .project-feature{background:linear-gradient(120deg,#101f38,#0b1225);border-color:#a4d3ff38}
+#screen .project-feature-translate{--dkd-project-tone:#71eff4}
+#screen .project-strip strong{color:#acdeff}
+#screen .project-actions .primary{background:#e7f6ff;color:#071730;box-shadow:0 8px 30px #4eabff24}
+#screen .project-actions .primary:hover{box-shadow:0 0 0 3px #0d2442,0 0 0 5px #aadfff}
+#screen .project-tile.translate .project-tile-mark{text-transform:uppercase;letter-spacing:.04em;font-size:13px}
+.dkd-welcome .welcome-heading{margin-top:30px}
+@media(max-width:900px){
+  :root{--dkd-side:5.2vw;--dkd-foot:calc(72px + env(safe-area-inset-bottom));--dkd-mobile-header:calc(106px + env(safe-area-inset-top))}
+  body.dkd-mobile-ui #system-footer{height:var(--dkd-foot)}
+  body #screen .dkd-front{--dkd-header:var(--dkd-mobile-header);--dkd-gap:15px}
+  .dkd-mast{--dkd-inset:var(--dkd-side);height:var(--dkd-mobile-header);display:grid;
+    grid-template-columns:1fr auto;grid-template-rows:1fr 44px;padding-top:env(safe-area-inset-top)}
+  #screen .dkd-mast{font-size:clamp(14px,3.75vw,18px)}
+  .dkd-signature{justify-self:start;font-size:1.27em;min-height:40px}
+  .dkd-signature small{display:block;font-size:.56em;letter-spacing:0;color:#b5c6e3;font-weight:500;margin:.18em 0 0 .22em}
+  .dkd-tabs{grid-column:1/-1;grid-row:2;position:static;transform:none;gap:1em;justify-content:space-between;font-size:1.05em}
+  .dkd-tabs>*{height:100%;opacity:.84}
+  .dkd-tabs .active:after{bottom:0}
+  .dkd-tools{gap:.42em}
+  .dkd-tools button{height:40px;width:2.45em}
+  .dkd-tools .icon{width:1.43em;height:1.43em}
+  .dkd-tools button[data-action=settings],.dkd-tools .clock{display:none}
+  .dkd-tools .dkd-hub-link{display:flex}
+  .dkd-tools .avatar{height:2.25em;width:2.25em}
+  .dkd-spotlight{align-items:flex-end;justify-content:center;padding:0 var(--dkd-inset) clamp(14px,2.45dvh,28px)}
+  .dkd-copy{--dkd-button:clamp(46px,6.1dvh,61px);text-align:center;width:100%;max-width:520px}
+  .dkd-copy .dkd-wordmark{font-size:clamp(40px,min(12.7vw,7.45dvh),80px);margin:auto}
+  .dkd-copy .dkd-meta{justify-content:center;gap:.88em;margin-top:1.05dvh;font-size:clamp(12px,3.1vw,16px)}
+  .dkd-copy p{font-size:clamp(13px,3.35vw,17px);line-height:1.5;margin:1.35dvh auto 0;max-width:28em;text-wrap:balance}
+  .dkd-launch-row{justify-content:center;margin-top:2.05dvh;gap:14px}
+  .dkd-launch{min-width:calc(3.6 * var(--dkd-button))}
+  .dkd-scene{top:3%;bottom:auto;height:57%;mask-image:linear-gradient(180deg,transparent,#000 26%,#000 65%,transparent)}
+  .dkd-scene img{object-position:76% center}
+  [data-game="drabornsurvival"] .dkd-scene img{object-position:86% center}
+  #screen .dkd-front .dkd-scene:after{background:linear-gradient(#030817c9 0,#02092362 18%,transparent 39%,transparent 62%,#030814d6 96%)}
+  .dkd-shelf{padding-bottom:clamp(6px,1.2dvh,14px)}
+  .dkd-shelf-header{margin-bottom:2px}
+  .dkd-shelf h2{font-size:clamp(17px,4.5vw,23px)}
+  .dkd-steps{font-size:13px}
+  .dkd-steps button{width:32px;height:32px}
+  #screen .dkd-shelf .dkd-covers{padding-block:9px 11px}
+  #screen .dkd-covers .game-tile{flex-basis:clamp(116px,min(38vw,17.2dvh),206px);border-radius:12px;aspect-ratio:1.35}
+  #screen .dkd-covers .game-tile.selected{box-shadow:0 0 0 2px #030e24,0 0 0 4px #c2f2ff,0 0 18px #418eff80}
+  #screen .dkd-wordmark{max-width:100%;overflow-wrap:anywhere}
+  body.dkd-mobile-ui #screen .project-rail{height:111px;margin-top:9px}
+  body.dkd-mobile-ui #screen .projects-body{top:calc(var(--dkd-mobile-header) + 120px);bottom:var(--dkd-foot)}
+  body.dkd-mobile-ui #screen .dkd-welcome,body.dkd-mobile-ui #screen .dkd-media-home{top:calc(var(--dkd-mobile-header) + 14px);bottom:var(--dkd-foot);padding:0 var(--dkd-side) 25px}
+  body.dkd-mobile-ui #screen .project-feature-translate h1{font-size:clamp(23px,7vw,35px)}
+  #screen .project-tile.translate .project-tile-mark{font-size:10px}
+}
+@media(max-width:900px) and (max-height:755px){
+  :root{--dkd-mobile-header:calc(92px + env(safe-area-inset-top));--dkd-foot:calc(62px + env(safe-area-inset-bottom))}
+  .dkd-copy p{display:none}
+  .dkd-tools{gap:.18em}
+  .dkd-meta span{gap:5px}
+  .dkd-mast{grid-template-rows:1fr 40px}
+  .dkd-copy .dkd-wordmark{font-size:min(12.5vw,7.3dvh)}
+  .dkd-launch-row{gap:11px}
+}
+@media(max-width:900px) and (max-height:605px) and (orientation:portrait){
+  :root{--dkd-foot:56px}
+  .dkd-copy .dkd-meta{display:none}
+  .dkd-scene{height:53%}
+  .dkd-shelf-header{display:none}
+  .dkd-copy{--dkd-button:42px}
+  .dkd-shelf{padding-bottom:0}
+  #screen .dkd-covers .game-tile{aspect-ratio:1.7;flex-basis:104px}
+}
+@media(min-width:901px) and (max-height:670px), (min-aspect-ratio:2/1) and (min-width:901px){
+  .dkd-copy p{display:none}
+  #screen .dkd-covers .game-tile{aspect-ratio:1.9}
+  .dkd-shelf{padding-bottom:5px}
+  body #screen .dkd-front{--dkd-header:12dvh}
+}
+.dkd-wordmark,.dkd-cover-name{word-spacing:.09em}
+.dkd-signature{letter-spacing:-.04em}
+.dkd-index{color:#ccd9e9;text-shadow:0 1px 5px #030818}
+.dkd-steps button{background:#0d19389e;backdrop-filter:blur(8px)}
+#screen .dkd-steps button:hover{background:#34527a}
+.dkd-front[data-game="drabornplatform"] .dkd-scene img{object-position:73% 35%}
+body.dkd-mobile-ui #system-footer{padding:4px 10px calc(4px + env(safe-area-inset-bottom))}
+body.dkd-mobile-ui .mobile-nav-item{height:100%;font:550 10px var(--dkd-face)}
+body.dkd-mobile-ui .mobile-nav-item.mobile-ps{height:46px;width:46px}
+body.dkd-mobile-ui #screen .project-copy{padding:15px 18px 20px;display:flex;gap:12px;font-family:var(--dkd-face)}
+body.dkd-mobile-ui #screen .project-kicker{order:0;font-size:10px;gap:8px;letter-spacing:.06em}
+body.dkd-mobile-ui #screen .project-status{font-size:10px}
+body.dkd-mobile-ui #screen .project-copy h1{order:1;font-size:clamp(22px,6.7vw,32px);margin:0}
+body.dkd-mobile-ui #screen .project-subtitle{order:2;font-size:14px;font-weight:500;line-height:1.45;margin:0}
+body.dkd-mobile-ui #screen .project-actions{order:3;margin:1px 0 0}
+body.dkd-mobile-ui #screen .project-description{order:4;font-size:13px;font-weight:500}
+body.dkd-mobile-ui #screen .project-features{order:5;margin-top:0}
+body.dkd-mobile-ui #screen .project-actions a{font-size:14px;min-height:46px;padding:11px 12px}
+body.dkd-mobile-ui #screen .project-showcase{max-height:27dvh}
+body.dkd-mobile-ui #screen .project-tile .tile-label{display:none}
+#screen .dkd-media-home{margin-top:0}
+@media(min-width:901px) and (max-aspect-ratio:3/2){
+  .dkd-front .dkd-scene{bottom:17%}
+  body #screen .dkd-front{--dkd-art-pos:73% center}
+  .dkd-copy{width:46vw}
+  .dkd-meta{margin-top:1.15dvh}
+  .dkd-launch{min-width:max(165px,16vw)}
+}
+@media(max-width:900px) and (orientation:portrait){
+  #screen .dkd-front .dkd-scene:after{background:linear-gradient(#030817d8,#02092366 19%,transparent 36%,transparent 56%,#030814d4 84%)}
+  .dkd-steps{gap:9px}
+  .dkd-steps button{width:36px;height:36px}
+  .dkd-shelf-header{margin-bottom:0}
+  #screen .dkd-front .dkd-wordmark{font-size:min(12.3vw,7.1dvh)}
+  #screen .dkd-front[data-game="shift-error"] .dkd-wordmark{font-size:min(10.7vw,6dvh)}
+  #screen .dkd-front[data-game="drabornplatform"] .dkd-wordmark{font-size:min(11.9vw,6.5dvh)}
+  .dkd-launch-row{gap:12px}
+  .dkd-launch{min-width:min(46vw,206px)}
+  .dkd-launch .icon{width:1em;height:1em}
+}
+@media(max-height:740px) and (max-width:900px) and (orientation:portrait){
+  body.dkd-mobile-ui #screen .project-copy{gap:9px}
+  body.dkd-mobile-ui #screen .project-kicker span:first-child{display:none}
+  body.dkd-mobile-ui #screen .project-kicker{order:4}
+  body.dkd-mobile-ui #screen .project-showcase{max-height:25dvh}
+}
+@media(max-width:900px) and (orientation:landscape){
+  :root{--dkd-mobile-header:calc(50px + env(safe-area-inset-top));--dkd-foot:calc(47px + env(safe-area-inset-bottom));--dkd-side:max(4vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+  body #screen .dkd-front{--dkd-gap:12px}
+  #screen .dkd-mast{display:flex;font-size:clamp(12px,1.8vw,16px)}
+  .dkd-signature small{display:none}
+  .dkd-tabs{gap:2.25vw;margin:0 auto}
+  .dkd-tools{gap:3px}
+  .dkd-tools button{width:2.35em}
+  #screen .dkd-front .dkd-scene{top:0;bottom:auto;height:88%;mask-image:none}
+  #screen .dkd-front .dkd-scene img{object-position:70% 31%}
+  #screen .dkd-front .dkd-scene:after{background:linear-gradient(0deg,#030814 0%,#030814ab 21%,transparent 45%),linear-gradient(90deg,#020714cc,transparent 73%),linear-gradient(#020714d4,transparent 25%)}
+  .dkd-spotlight{align-items:center;justify-content:start;padding:0 var(--dkd-inset)}
+  .dkd-copy{width:48%;--dkd-button:clamp(34px,10.1dvh,46px);text-align:left}
+  #screen .dkd-front .dkd-wordmark{margin:0;font-size:min(6.4vw,11dvh)}
+  #screen .dkd-front[data-game="shift-error"] .dkd-wordmark{font-size:min(5.4vw,9dvh)}
+  .dkd-copy p{display:none}
+  .dkd-copy .dkd-meta{font-size:12px;justify-content:flex-start;margin-top:1.7dvh}
+  .dkd-launch-row{justify-content:flex-start;margin-top:2.8dvh}
+  .dkd-launch,.dkd-round{font-size:13px}
+  .dkd-launch{min-width:calc(3.45*var(--dkd-button))}
+  .dkd-shelf{padding-bottom:0}
+  .dkd-shelf-header{display:none}
+  #screen .dkd-shelf .dkd-covers{padding-block:8px 10px}
+  #screen .dkd-covers .game-tile{flex-basis:max(98px,calc((100% - 72px)/7));aspect-ratio:1.65;border-radius:9px}
+  body.dkd-mobile-ui .mobile-nav-item{flex-direction:row;gap:7px;font-size:11px}
+  body.dkd-mobile-ui .mobile-nav-item.mobile-ps{width:36px;height:36px}
+  body.dkd-mobile-ui .mobile-nav-item .icon{width:18px;height:18px}
+  body.dkd-mobile-ui #screen .project-rail{height:75px;margin-top:0;padding-block:6px}
+  body.dkd-mobile-ui #screen .project-tile{flex-basis:8.6vw;height:54px;border-radius:11px}
+  body.dkd-mobile-ui #screen .project-tile.selected{flex-basis:9.8vw;height:60px}
+  body.dkd-mobile-ui #screen .project-tile-mark{font-size:9px;letter-spacing:.04em}
+  body.dkd-mobile-ui #screen .projects-body{top:calc(var(--dkd-mobile-header) + 75px)}
+  body.dkd-mobile-ui #screen .project-feature{display:grid;grid-template-columns:1fr 1fr}
+  body.dkd-mobile-ui #screen .project-copy{order:0;gap:9px}
+  body.dkd-mobile-ui #screen .project-showcase{order:1;max-height:none;aspect-ratio:auto}
+  body.dkd-mobile-ui #screen .project-kicker{order:4}
+  body.dkd-mobile-ui #screen .project-actions a{min-height:40px;font-size:13px;padding:9px}
+  body.dkd-mobile-ui #screen .project-copy h1{font-size:24px}
+}
+@media(max-height:359px) and (orientation:landscape){
+  .dkd-copy .dkd-meta{display:none}
+}
+@media(max-width:610px) and (orientation:landscape){
+  .dkd-signature span,.dkd-steps{display:none}
+}
+@media(max-width:352px) and (orientation:portrait){
+  .dkd-signature small{display:none}
+  .dkd-signature{font-size:1.18em}
+  .dkd-tools button{width:2.3em}
+}
+@media(prefers-reduced-motion:reduce){
+ .dkd-front *{animation:none!important;transition:none!important}
+}
+#console.reduced-motion .dkd-front *{animation:none!important;transition:none!important}
+#console.high-contrast .dkd-copy{color:#fff;text-shadow:0 1px 4px #000}
+#console.high-contrast .dkd-scene{opacity:.68}

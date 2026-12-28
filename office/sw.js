@@ -8,6 +8,6 @@ self.addEventListener("activate",event=>event.waitUntil((async()=>{
  await Promise.all(clients.map(client=>{
   const url=new URL(client.url);
   if(url.origin!==self.location.origin||!/^\/office(?:\/|$)/.test(url.pathname))return;
-  return client.navigate("/DraBornLand/Office/"+url.search+url.hash).catch(()=>{});
+  return client.navigate("/DraBornGames/DraBornLand/Office/"+url.search+url.hash).catch(()=>{});
  }));
 })()));

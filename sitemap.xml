@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.draborneagle.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DogancanKartal/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/Hakkimizda/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/Support/</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornGames/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornGames/LastMile/</loc>
@@ -41,8 +41,35 @@
     <lastmod>2026-10-25</lastmod>
   </url>
   <url>
-    <loc>https://www.draborneagle.com/DraBornLand/Office/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornLand/Office/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornWorld/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornVerse/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornLand/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornLands/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornGames/DraBornCraft/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornSurvival/</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornSea/</loc>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornNews/</loc>
