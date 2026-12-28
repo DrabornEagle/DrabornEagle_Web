@@ -18,7 +18,7 @@ export function bolumTahta(o) {
     tebesirler: [], T: () => 0, cerceveX: gx(TAHTA.x1 - 0.004), disari: false,
     // başlık açılışta silik bir iz; adam canlanıp el sallarken kendiliğinden yeniden, parlak yazılır
     /** Açılış: masal onun derdini söyler. Kafa çizilince söz artık doğru değildir, harfler toza döner */
-    basladi(oy) { if (oy.kafalar.length) return; const A = dikey ? { x: -1.739, y: 1.549, boy: 0.031, ara: 0.074 } : { x: -1.420, y: 1.412, boy: 0.047, ara: 0.088 }; masal = [['Bir varmış,', 0.45, 0.75], ['kafası', 1.35, 0.45], ['yokmuş.', 1.90, 0.50]].map(([m, bekle, sure], i) => oy.yaz(m, { x: A.x, y: A.y - i * A.ara, boy: A.boy, kalin: A.boy * 0.125, sure, bekle, tohum: 11 + i * 6 })); },
+    basladi(oy) { if (oy.kafalar.length) return; const A = dikey ? { x: -1.739, y: 1.549, boy: 0.031, ara: 0.074 } : { x: -1.434, y: 1.359, boy: 0.038, ara: 0.078 }; masal = [['Bir varmış,', 0.45, 0.75], ['kafası', 1.35, 0.45], ['yokmuş.', 1.90, 0.50]].map(([m, bekle, sure], i) => oy.yaz(m, { x: A.x, y: A.y - i * A.ara, boy: A.boy, kalin: A.boy * 0.125, sure, bekle, tohum: 11 + i * 6 })); },
     uyanIlk: 3.3, ilkKafa(oyun) { if (masal) { const S = new Set(masal.flatMap(Y => Y.e)); oyun.b.elIz = oyun.b.elIz.filter(e => !S.has(e)); oyun.yazilar = oyun.yazilar.filter(Y => !masal.includes(Y)); for (const e of S) for (let i = 0; i < e.n.length; i += 5) oyun.c3?.toz?.(gx(e.n[i][0]), gy(e.n[i][1]), hat, { n: 7, vx: 0.5, vy: 0.35 }); if (S.size) oyun.olay('toz_oldu', { siddet: 0.45 }); masal = null; } oyun.yaz('Tebeşir', { ...BASLIK, sure: 1.1, bekle: 2.7 }); },
     baslik: { ...BASLIK, kalin: 0.0150, silik: 0.17 },
     cizgiBasladi(L, oy) { cizBek = oy.asama === 'oyna' && oy.g.durum === 'kenar'; },      // beklerken çizildi: yol olursa sevinir

@@ -50,7 +50,7 @@ export class Oyun {
 
   // ---------------------------------------------------------------- imleç
   /** parmak: dokunuşla geliyor; tebeşirin ucu parmağın üstünde durur (silgi parmağın altında kalır) */
-  imlecGit(u, v, parmak = false) { const m = this.imlec; m.hu = u; m.hv = v; m.parmak = parmak; m.u = u; m.v = parmak && !this.bol.silgiElde && !this.sonucK ? v - this._parmakPay(v) : v; m.var = true; m.son = this.ta; }
+  imlecGit(u, v, parmak = false) { const m = this.imlec; m.hu = u; m.hv = v; m.parmak = parmak; m.u = u; m.v = parmak && this.parmakUstte?.() !== false && this.asama !== 'kafa' && !this.bol.silgiElde && !this.sonucK ? v - this._parmakPay(v) : v; m.var = true; m.son = this.ta; }
   basla_(u, v, dokun = false, parmak = false) { this.ses?.uyandir?.(); const m = this.imlec; m.dokun = dokun; this.imlecGit(u, v, parmak); this.uc.hazir = false; m.bas = true; m.yeni = true; m.gir = parmak ? 1 : 0; m.girSn = this.bas0 ? 0.13 : 0.30; }
   /** parmakPay (ekran boyunun payı, baslat.js) kadar yukarı; kenarlarda erir: uç ekrandan çıkmaz, en alta da ulaşır */
   _parmakPay(v) { const o = this.parmakPay || 0; return o > 0 ? o * kis(Math.min(v, 1 - v) / (2 * o), 0, 1) : 0; }

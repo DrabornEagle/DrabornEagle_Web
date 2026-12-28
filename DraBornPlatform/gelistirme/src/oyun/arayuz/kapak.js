@@ -5,7 +5,7 @@ window.ileti = metin => {
   $('ileti').querySelector('p').textContent = metin;
   $('ileti').hidden = false;
 };
-$('hafif').onclick = () => {
+$('hizli').onclick = $('hafif').onclick = () => {
   const u = new URL(location.href);
   u.searchParams.set('mod','hafif');
   location.replace(u);
@@ -13,6 +13,7 @@ $('hafif').onclick = () => {
 window.onerror = () => { if (!window.hazir) window.ileti('Oyun açılamadı. Tekrar deneyebilirsin.'); };
 let tohum = 1453;
 const rast = () => (tohum = (Math.imul(1664525,tohum) + 1013904223) >>> 0) / 4294967296;
+const mobil = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints>1 || /Android|Mobile/i.test(navigator.userAgent);
 const beyaz = '#fcfbed', sari = '#ffdb68', pus = '#cadacf', koyu = '#173831';
 function kagit(w,h) {
   const c = document.createElement('canvas');
@@ -20,7 +21,8 @@ function kagit(w,h) {
   return c.getContext('2d', {willReadFrequently:true});
 }
 function doku() {
-  const c = kagit(1024,768);
+  const c = kagit(mobil?640:1024,mobil?480:768);
+  if(mobil)c.scale(.625,.625);
   c.fillStyle = '#1b4038'; c.fillRect(0,0,1024,768);
   // Keçe izleri ve toz için farklı boyda gürültü katmanları.
   for (const [w,h,a] of [[7,7,.16],[22,16,.08],[42,65,.045],[160,145,.047],[512,475,.053],[1024,768,.085]]) {
@@ -34,11 +36,11 @@ function doku() {
   }
   c.globalCompositeOperation='source-over';
   c.strokeStyle='#edf5e8'; c.lineCap='round';
-  for(let j=0;j<90;j++) {
+  for(let j=0;j<(mobil?35:90);j++) {
     const x = rast()*1250-130, y = rast()*770, a = (rast()-.5)*1.3;
     c.save(); c.translate(x,y); c.rotate(a);
-    for(let i=0;i<52;i++) {
-      c.globalAlpha=.0015+rast()*.005; c.lineWidth=.5+rast()*5;
+    for(let i=0;i<(mobil?24:52);i++) {
+      c.globalAlpha=(.0015+rast()*.005)*(mobil?2.6:1); c.lineWidth=.5+rast()*5;
       const y0 = rast()*61;
       c.beginPath(); c.moveTo(-120*rast(),y0);
       c.quadraticCurveTo(95,y0-43+rast()*5,150+rast()*152,y0-29);
@@ -66,7 +68,8 @@ function toz(c, siddet=1) {
   c.putImageData(p,0,0);
 }
 function firca() {
-  const c=kagit(810,252);
+  const c=kagit(mobil?405:810,mobil?126:252);
+  if(mobil)c.scale(.5,.5);
   c.fillStyle=sari;
   c.fill(new Path2D('M49 26 Q398 5 762 21 Q792 25 794 68 L790 187 Q786 229 753 229 Q366 246 50 230 Q12 227 16 179 L17 58 Q20 28 49 26'));
   for(let i=0;i<570;i++){
@@ -78,14 +81,14 @@ function firca() {
     c.quadraticCurveTo(320,y-8,810-rast()*54-g,y-5+rast()*12);c.stroke();
   }
   toz(c,.72);
-  document.documentElement.style.setProperty('--firca','url('+c.canvas.toDataURL()+')');
+  document.documentElement.style.setProperty('--firca','url('+c.canvas.toDataURL('image/webp',.9)+')');
 }
 firca();
 const kapak=$('kapak');
 function ciz(){
   if($('menu').hidden) return;
   tohum=83;
-  const w=innerWidth,h=innerHeight,k=Math.min(devicePixelRatio||1,2,2300/Math.max(w,h));
+  const w=innerWidth,h=innerHeight,k=Math.min(devicePixelRatio||1,mobil?1.5:2,(mobil?1152:2300)/Math.max(w,h));
   kapak.width=Math.round(w*k);kapak.height=Math.round(h*k);
   const tahta=kapak.getContext('2d');
   tahta.scale(k,k); tahta.drawImage(zemin,0,0,w,h);

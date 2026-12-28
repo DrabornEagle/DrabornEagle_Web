@@ -134,11 +134,14 @@ export function arayuz(baslat) {
     $('asama').textContent=metin;
     $('ilerleme').value=y;
   }
+  $('basla').querySelector('span').textContent='Oyna';
+  $('basla').disabled=false;
   $('basla').onclick = async () => {
     if (oyun || yukleniyor) return;
     yukleniyor=true;
     $('basla').hidden=$('nasil').hidden=$('ayar').hidden=true;
     $('yukleme').hidden=false;
+    const bekleme=setTimeout(()=>{ if (mod.value!=='hafif') $('hizli').hidden=false; },4500);
     try {
       oyun = await baslat({
         tuval:$('tuval'), mod:mod.value, etkin, ilerle, bilgi,
@@ -155,6 +158,6 @@ export function arayuz(baslat) {
     } catch (e) {
       console.error(e); ses?.c?.suspend().catch(()=>{});
       window.ileti('Oyun açılamadı. İnternet bağlantını ve tarayıcı ayarlarını kontrol et.');
-    }
+    } finally { clearTimeout(bekleme); }
   };
 }

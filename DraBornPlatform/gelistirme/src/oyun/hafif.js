@@ -21,6 +21,8 @@ export function hafifKur(tuval,en,boy,ses) {
   bolumler[4]=o=>{
     const b=BOLUMLER[4](o);
     b.kur=()=>{};
+    // Basitleştirilmiş geçişte ilk kareden itibaren uzay kamerasını kullan.
+    b.uzayPayi=()=>1;
     b.cizdir=L=>{katman.uzayAdam=L;};
     return b;
   };
@@ -220,7 +222,7 @@ function ciz(c,o,k,{uzay,bak}) {
   };
   c.lineCap=c.lineJoin='round';
   fon(c,o,w,h);
-  if(!o.gidis && o.tahtada) tahta(c,o,k,w,h,yansit);
+  if(!o.gidis && (o.tahtada || o.sonucK)) tahta(c,o,k,w,h,yansit);
   if(!o.gidis && !o.tahtada && !B.kendiFizik){
     const sira=B.ad==='sinif', cati=B.ad==='cati';
     for(const z of B.zemin){
@@ -229,6 +231,7 @@ function ciz(c,o,k,{uzay,bak}) {
       const a=n[0],b=n.at(-1);
       if (a[0]>w*1.3||b[0]<-w*.3)continue;
       const s=birim(...z[0]);
+      if (!Number.isFinite(s) || s<1 || !a.every(Number.isFinite) || !b.every(Number.isFinite)) continue;
       c.beginPath(); c.moveTo(...a);
       for (const q of n)c.lineTo(...q);
       const alt=sira?Math.max(a[1],b[1])+.22*s:h+2;
@@ -238,11 +241,11 @@ function ciz(c,o,k,{uzay,bak}) {
         for(const x of [a[0]+.1*s,b[0]-.23*s]) resim(c,x,alt-.02*s,.12*s,s*4,'#453d32');
       }else if(cati){
         yol(c,n,Math.max(4,s*.18),'#9f5347');
-        for(let x=a[0]+s*.4;x<b[0]-s*.25;x+=s*.95) {
+        for(let x=Math.max(-w,a[0]+s*.4);x<Math.min(w,b[0]-s*.25);x+=s*.95) {
           for(let j=1;j<4;j++)resim(c,x,Math.max(a[1],b[1])+s*j*.9,s*.34,s*.45,taneler(x+j)>.74?'#ffca7b':'#665060');
         }
       }else{
-        for(let x=a[0]+s*.18;x<b[0];x+=s*.26)resim(c,x,Math.max(a[1],b[1])+s*.15,s*.03,s*taneler(x),'#43506a');
+        for(let x=Math.max(-w,a[0]+s*.18);x<Math.min(w,b[0]);x+=s*.26)resim(c,x,Math.max(a[1],b[1])+s*.15,s*.03,s*taneler(x),'#43506a');
       }
       yol(c,n,Math.max(1.8,s*.046),sira?'#fed799':ak);
     }

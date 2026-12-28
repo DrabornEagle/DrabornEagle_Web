@@ -164,10 +164,16 @@ export class OyunSes {
       .catch(e => { console.warn('Ses açılamadı', ad, e.message); return null; })
       .finally(() => { delete this.isler[ad]; });
   }
-  async hazirla() {
+  async hazirla(mobil=false) {
     if (!this.c) return this; if (this._haz) return this._haz;
     return this._haz = (async () => {
       await Promise.all(['el', 'tebesir', 'silgi'].map(a => this._coz(a))); await this._elKur();
+      if (mobil) {
+        // İlerideki bölüm seslerini aynı anda çözmek mobilde oyunu kilitleyebilir.
+        this.tamam = Promise.all(['saat','dokunus','topla','toz'].map(a=>this._coz(a)));
+        this._uygula();
+        return this;
+      }
       const B = BILGI; await Promise.all([...Object.keys(B).filter(a => B[a].tur === 'efekt'), 'saat', 'ort_sinif', 'm_tahta'].map(a => this._coz(a))); this._uygula();
       this.tamam = Promise.all(['gerilim', 'ger_kece', 'ger_tel', 'ruzgar'].map(a => this._coz(a))); return this;
     })();
@@ -191,6 +197,13 @@ export class OyunSes {
   _dilim(ad, no) { const b = this.b[ad], B = BILGI[ad] || {}; if (!b) return null; const n = B.n || 1; if (no === undefined || no === null) { let s = this.sayac[ad] ?? -1, i; do i = Math.floor(Math.random() * n); while (n > 1 && i === s); no = this.sayac[ad] = i; } const d = B.d || b.duration, P = B.pay ?? .05; if (B.tam) return [P, b.duration - P]; no = kis(no, 0, n - 1); (this.bas ||= {}); const a = ad + no; if (this.bas[a] === undefined) { const x = b.getChannelData(0), i0 = Math.max(0, Math.floor((P - .03 + no * d) * b.sampleRate)), i1 = Math.min(x.length, Math.floor((P + (no + (B.n ? .9 : .2)) * d) * b.sampleRate)); let m = 0; for (let i = i0; i < i1; i++) m = Math.max(m, Math.abs(x[i])); let i = i0; while (i < i1 && Math.abs(x[i]) < m * .03) i++; this.bas[a] = Math.max(i0, i - 48) / b.sampleRate; } return [this.bas[a], B.n ? P + (no + 1) * d - this.bas[a] - .005 : b.duration - this.bas[a]]; }
   _cal({ s, g = 0, h = 1, o = 0, y = 0, b: gec = 0, no = null }, { x = 0, k = 1, hedef = this.gE } = {}) {
     if (s === 'tik') { const T = BILGI.tik; return this._cal2('el', T.a + (no ?? (this.tikS = ((this.tikS ?? 0) + 1 + Math.floor(Math.random() * (T.n - 1))) % T.n)) * T.d, T.d - .01, g, h * (1 + o * (Math.random() * 2 - 1)), y, gec, x, k, hedef); }
+    if (!this.b[s] && HAM[s]) {
+      if (!this.isler[s]) {
+        const an=this.c.currentTime;
+        this._coz(s).then(b=>{if (b && this.acik && this.c.currentTime-an<.35) this._cal({s,g,h,o,y,b:gec,no},{x,k,hedef});});
+      }
+      return null;
+    }
     const d = this._dilim(s, no); if (!d) return null; return this._cal2(s, d[0], d[1], g + (BILGI[s].g || 0), h * (1 + o * (Math.random() * 2 - 1)), y, gec, x, k, hedef);
   }
   _cal2(ad, a, L, g, h, y, gec, x, k, hedef) {

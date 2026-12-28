@@ -6,8 +6,10 @@ import { hafifKur } from './hafif.js';
 
 const bekle = () => new Promise(resolve => requestAnimationFrame(() => setTimeout(resolve, 0)));
 
+const dokunmatik=matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints>1 ||
+  /Android|Mobile|iPad|iPhone/i.test(navigator.userAgent);
 function goruntu(tuval, mod) {
-  if (mod==='hafif' || (mod==='auto' && (navigator.deviceMemory || 8)<=2)) return null;
+  if (mod==='hafif' || (mod==='auto' && ((navigator.deviceMemory || 8)<=4 || dokunmatik || navigator.connection?.saveData))) return null;
   const gl=tuval.getContext('webgl2',{alpha:false,antialias:false,stencil:false,powerPreference:'high-performance'});
   if (!gl) return null;
   const bilgi=gl.getExtension('WEBGL_debug_renderer_info');
@@ -66,17 +68,16 @@ function giris(tuval, oyun, etkin) {
 async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
   const ses=new KUR.Ses();
   sesiBagla(ses);
-  ses.hazirla().catch(e=>console.warn('Ses hazırlığı',e));
+  ses.hazirla(dokunmatik).catch(e=>console.warn('Ses hazırlığı',e));
   ilerle(6,'Tahta hazırlanıyor…');
   await bekle();
-  const dokunmatik=matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints>1;
   const gl=goruntu(tuval,mod);
   const hafif=!gl;
   let olcek=1, dunya, oyun;
   function boyut() {
     const w=innerWidth,h=innerHeight;
-    const ust=hafif ? 1760 : dokunmatik ? 1280 : 1920;
-    const kat=Math.min(devicePixelRatio||1, 2, ust/Math.max(w,h))*olcek;
+    const ust=dokunmatik ? (hafif ? 1080 : 1120) : (hafif ? 1600 : 1920);
+    const kat=Math.min(devicePixelRatio||1, dokunmatik?1.5:2, ust/Math.max(w,h))*olcek;
     return [w,h].map(n=>Math.max(64,Math.round(n*kat/2)*2));
   }
   const [en,boy]=boyut();
@@ -116,13 +117,13 @@ async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
     setTimeout(yenidenBoyutla,320);
   });
   function uyum(ms) {
-    if(hafif || ms<=0 || ms>=500) return;
+    if(ms<=0 || ms>=500) return;
     ornekler.push(ms);
     if(ornekler.length<40) return;
     const ortanca=ornekler.sort((a,b)=>a-b)[20];ornekler=[];
     iyi=ortanca<18?iyi+1:0;
     let yenisi=olcek;
-    if(ortanca>26) yenisi=Math.max(.5,olcek*.84);
+    if(ortanca>(hafif && dokunmatik ? 36 : 26)) yenisi=Math.max(hafif?.68:.5,olcek*.84);
     else if(iyi>5) {yenisi=Math.min(1,olcek*1.08);iyi=0;}
     if(yenisi!==olcek){olcek=yenisi;ayarla();}
   }
@@ -143,6 +144,8 @@ async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
     if(!etkin()) return;
     try {
       const ms=zaman?Math.max(0,t-zaman):0;
+      // 90, 120 ve 144 Hz telefonlarda gereksiz tam ekran çizimlerini atla.
+      if (dokunmatik && zaman && ms<15) {istek=requestAnimationFrame(tik);return;}
       zaman=t;
       const onceki=oyun.bol;
       let kalan=Math.min(ms,200)/1000;
@@ -162,12 +165,8 @@ async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
     oyunuTemizle(oyun); oyun.sifirla(); oyun.acilis=.38;
   }
   ayarla();
-  const imlecGit=oyun.imlecGit.bind(oyun);
-  // Kafa tam parmağın altında çizilir, yol çizerken tebeşirin ucu görünür kalır.
-  oyun.imlecGit=(u,v,parmak)=>{
-    imlecGit(u,v,parmak);
-    if(parmak && (!pay() || oyun.asama==='kafa')) oyun.imlec.v=v;
-  };
+  // Kafa doğrudan parmağın altında, yol ise tercihe göre biraz yukarıda.
+  oyun.parmakUstte=pay;
   oyun.tik(.016);oyun.ciz();
   window.oyun=oyun;window.durum=oyun.durum;
   ilerle(100,'Hazır!');
