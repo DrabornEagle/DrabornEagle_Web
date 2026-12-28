@@ -13,7 +13,7 @@ const directories = [
   'DraBornGames/LastMile', 'DraBornGames/shifterror', 'DraBornQuiz', 'DraBornGarage',
   'DraBornGate', 'DraBornLand/Office', 'DraBornNews', 'DraBornOdds',
   'DraBornOdds/App', 'DraBornPark', 'DraBornPortal', 'DraBornPortal/App',
-  'DraBornSeries', 'DraBornStyle', 'DraBornBuy', 'DraBornZikir', 'DraBornAPK', 'draborngo',
+  'DraBornSeries', 'DraBornStyle', 'DraBornBuy', 'DraBornZikir', 'DraBornAPK', 'draborngo', 'DraBornChalk',
   'DraBornStudio', 'DraBornStudio/Coconut-app', 'DraBornStudio/Banana-edits', 'DraBornStudio/clipboard-app'
 ];
 const sitemapPath = resolve(root, 'sitemap.xml');
