@@ -6,7 +6,7 @@ import { Adam } from './adam.js';
 import { TahtaAdam } from './tahta_ciz.js';
 import { ileriBak, duvarPayi, binis } from './bakis.js';
 import { TAHTA } from '../cekirdek/dunya.js';
-import { SILGI, SILGI_YERI } from '../cekirdek/kalem.js';
+import { SILGI, SILGI_YERI } from '../cekirdek/silgi.js';
 import { diz } from '../yazi/yazi.js';
 import { Sonuc, Harita } from './sonuc.js';
 import { oneriYol } from './oneri.js';

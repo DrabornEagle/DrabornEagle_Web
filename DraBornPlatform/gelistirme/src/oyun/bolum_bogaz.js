@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import { KIYI, KARSI_X, DENIZ_Y, RIHTIM_Y } from '../cekirdek/dunya.js';
 import { yerH, rast, fbm } from '../sahne/bogaz/arazi.js';
 import { Kur } from '../sahne/bogaz/yapilar.js';
-import { kurAg } from '../sahne/bogaz/simgeag.js';
+import { kurAg } from '../sahne/bogaz/ag.js';
 import { Hat } from './hat.js';
 import { KopruOrgusu, Serit } from './bogaz_kopru.js';
 import { GokKafa } from './bogaz_gok.js';

@@ -1,6 +1,5 @@
 import { arayuz } from './arayuz/ekran.js';
-import { dunyaKur } from './dunya.js';
-import { KUR } from './kur.js';
+import { OyunSes } from './ses.js';
 import { Oyun } from './oyun.js';
 import { hafifKur } from './hafif.js';
 
@@ -66,7 +65,7 @@ function giris(tuval, oyun, etkin) {
 }
 
 async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
-  const ses=new KUR.Ses();
+  const ses=new OyunSes(dokunmatik);
   sesiBagla(ses);
   ses.hazirla(dokunmatik).catch(e=>console.warn('Ses hazırlığı',e));
   ilerle(6,'Tahta hazırlanıyor…');
@@ -86,6 +85,8 @@ async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
     const yeni=tuval.cloneNode(false);tuval.replaceWith(yeni);tuval=yeni;
     ({dunya,oyun}=hafifKur(tuval,en,boy,ses));
   } else {
+    ilerle(8,'3B sahneler yükleniyor…');
+    const { dunyaKur, KUR }=await import('./ucboyut.js');
     const basamak={gok:'Gökyüzü',sinif:'Sınıf',sokak:'Sokak',bogaz:'Boğaz',galaksi:'Galaksi',tahta:'Tahta',tebesir:'Tebeşir'};
     dunya=await dunyaKur(KUR.moduller,{
       tuval,en,boy,msaa:dokunmatik?0:2,kalite:dokunmatik?.6:1,
@@ -100,7 +101,15 @@ async function calistir({tuval, mod, etkin, pay, ilerle, bilgi, sesiBagla}) {
   let istek=0, zaman=0, boyutIstegi=0, ornekler=[], iyi=0;
   function ayarla() {
     const [w,h]=boyut();
+    const yonDegisti=(w<h)!==(dunya.motor.w<dunya.motor.h);
     if(w!==dunya.motor.w || h!==dunya.motor.h) dunya.boyut(w,h);
+    // İlk çizgi henüz başlamadıysa masal metnini yeni yöne göre yerleştir.
+    if (yonDegisti && oyun.bi===0 && !oyun.bas0 && !oyun.imlec.bas &&
+        oyun.asama==='kafa' && !oyun.kafaV.length && !oyun.ucanKafa) {
+      const acilis=oyun.acilis;
+      oyun.sifirla();
+      oyun.acilis=acilis;
+    }
     oyun.parmakPay=Math.min(38,innerHeight*.074)/innerHeight;
   }
   function yenidenBoyutla(){

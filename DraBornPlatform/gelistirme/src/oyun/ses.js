@@ -132,7 +132,7 @@ function tebesirDsp(SR) {
 }
 
 export class OyunSes {
-  constructor() {
+  constructor(mobil=false) {
     this.b = {}; this.isler = {}; this.ist = { ortam: null, ortamSn: 1, muzik: null, guc: 1, gerilim: 0, yagmur: 0, kay: 0 }; this.k = 1; this.sessiz = false; this.son = {}; this.top = { i: 0, t: -9 }; this.cizen = null; this.yol = 0; this.kuyruk = []; this.sayac = {};
     try { this.c = new (globalThis.AudioContext || globalThis.webkitAudioContext)({ sampleRate: 48000, latencyHint: 'interactive' }); } catch (e) { console.warn('ses kapali:', e?.message || e); this.c = null; return; }
     const c = this.c, kazanc = (d, hedef) => { const g = c.createGain(); g.gain.value = d; if (hedef) g.connect(hedef); return g; };
@@ -144,7 +144,7 @@ export class OyunSes {
     this.gE = kazanc(db(DUZEY.efekt), this.ana); this.kis_ = kazanc(1, this.ana); this.cek_ = kazanc(1, this.ana); this.sus_ = kazanc(1, this.cek_);          // kis_: olay müziği kısar; sus_: ortam ve müziği susturan "sessizlik"; cek_: uçuşta çekilir
     this.kis_.disconnect(); this.kis_.connect(this.sus_); this.mS = c.createBiquadFilter(); this.mS.type = 'lowpass'; this.mS.frequency.value = 18000; this.mS.Q.value = .3; this.gM = kazanc(db(DUZEY.muzik), this.mS); this.mS.connect(this.kis_); this.gO = kazanc(db(DUZEY.ortam), this.sus_); this.gerO = kazanc(.72, this.cek_); this.gerY = kazanc(0, this.gerO); this.gG = kazanc(0, this.gerY); this.gK = kazanc(0, this.gerY); this.gKs = c.createBiquadFilter(); this.gKs.type = 'peaking'; this.gKs.Q.value = .8; this.gKs.gain.value = 7; this.gKs.frequency.value = 600; this.gKs.connect(this.gK); this.gL = kazanc(0, this.gerY); this.gN = kazanc(1, this.gerY); this.gR = kazanc(0, this.ana);
     // yankı: küçük oda ile geniş açık alan arası; dünya değişince boyu değişir
-    this.yk = [this._yanki(.55, .22, .5, 3), this._yanki(2.6, .75, .32, 9)].map(ir => { const v = c.createConvolver(), g = kazanc(0, this.ana); v.buffer = ir; v.connect(g); return { v, g }; }); this.yG = kazanc(1); this.yk.forEach(q => this.yG.connect(q.v)); this.yk[0].g.gain.value = 1;
+    this.yk = [this._yanki(mobil ? .12 : .55, .22, .5, 3), this._yanki(mobil ? .32 : 2.6, .75, .32, 9)].map(ir => { const v = c.createConvolver(), g = kazanc(0, this.ana); v.buffer = ir; v.connect(g); return { v, g }; }); this.yG = kazanc(1); this.yk.forEach(q => this.yG.connect(q.v)); this.yk[0].g.gain.value = 1;
     c.onstatechange = () => this._uyandi();
     if (globalThis.addEventListener && !globalThis.document?.getElementById('basla')) { const u = () => this.uyandir(); for (const a of ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click']) addEventListener(a, u, { capture: true, passive: true }); document.addEventListener('visibilitychange', () => { if (!this.uyandiMi) return; document.hidden ? c.suspend() : c.resume(); }); }
   }

@@ -11,7 +11,7 @@ const tipler = { '.js':'text/javascript', '.html':'text/html', '.m4a':'audio/mp4
 const sunucu = createServer((istek, yanit) => {
   const yol = new URL(istek.url, 'http://localhost').pathname;
   const ad = yol.slice(adres.length) || 'index.html';
-  if (!yol.startsWith(adres) || !/^(index\.html|tebesir\.js|gelistirme\/varlik\/[a-zA-Z0-9_/-]+\.(m4a|bin))$/.test(ad)) {
+  if (!yol.startsWith(adres) || !/^(index\.html|tebesir\.js|paketler\/[a-zA-Z0-9_-]+\.js|gelistirme\/varlik\/[a-zA-Z0-9_/-]+\.(m4a|bin))$/.test(ad)) {
     yanit.writeHead(404).end();
     return;
   }
@@ -33,6 +33,14 @@ async function ac(mobil) {
   p.setDefaultTimeout(45000);
   p.on('pageerror', e=>hatalar.push(e.message));
   p.on('response', r=>{ if(r.status()>=400) hatalar.push(r.status()+' '+r.url()); });
+  if (mobil) await p.addInitScript(()=>{
+    const getContext=HTMLCanvasElement.prototype.getContext;
+    window.glDenendi=false;
+    HTMLCanvasElement.prototype.getContext=function(tur,...args) {
+      if(tur.startsWith('webgl')) window.glDenendi=true;
+      return getContext.call(this,tur,...args);
+    };
+  });
   await p.goto(url);
   assert.match(await p.title(),/Tebeşir/);
   if (mobil) {
@@ -48,6 +56,10 @@ async function ac(mobil) {
   assert.ok(await p.evaluate(()=>window.hazir),await p.innerText('#ileti'));
   await p.waitForFunction(()=>window.oyun.ta>3.8);
   assert.equal(await p.evaluate(()=>window.oyun.asama),'kafa');
+  if(mobil) {
+    assert.ok(await p.evaluate(()=>!window.glDenendi && !window.oyun.b.r));
+    assert.ok(await p.evaluate(()=>performance.getEntriesByType('resource').every(e=>!e.name.includes('ucboyut-'))));
+  }
   return p;
 }
 

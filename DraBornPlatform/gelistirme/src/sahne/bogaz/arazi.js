@@ -21,7 +21,12 @@ export const KIYI_K = pur(egri(KARSI, 22), 31), KIYI_B = pur(egri(BIZIM, 22), 47
 export const IZ = { x0: -4700, z0: -2700, a: 16, nx: 388, nz: 560 };
 { IZ.x1 = IZ.x0 + IZ.a * (IZ.nx - 1); IZ.z1 = IZ.z0 + IZ.a * (IZ.nz - 1); }
 const N = IZ.nx * IZ.nz, D = new Float32Array(N).fill(1e9), ID = new Int32Array(N).fill(-1); export const YAKA = new Uint8Array(N), YAKIN = new Uint8Array(N);   // 0 su, 1 karşı, 2 bizim
-{ const S = [], ek = E => { for (let i = 1; i < E.length; i++) S.push(E[i - 1][0], E[i - 1][1], E[i][0], E[i][1]); }; ek(KIYI_K); ek(KIYI_B); const M = S.length / 4, { nx, nz, a, x0, z0 } = IZ;
+// Hafif modda bu ızgaraya ancak Boğaz görünürken gerek var.
+let hazir = false;
+export function araziHazirla() {
+  if (hazir) return;
+  hazir = true;
+  const S = [], ek = E => { for (let i = 1; i < E.length; i++) S.push(E[i - 1][0], E[i - 1][1], E[i][0], E[i][1]); }; ek(KIYI_K); ek(KIYI_B); const M = S.length / 4, { nx, nz, a, x0, z0 } = IZ;
   const uz = (k, x, z) => { const q = k * 4, ax = S[q], az = S[q + 1], dx = S[q + 2] - ax, dz = S[q + 3] - az, t = kis(((x - ax) * dx + (z - az) * dz) / (dx * dx + dz * dz)); const ex = ax + dx * t - x, ez = az + dz * t - z; return ex * ex + ez * ez; };
   for (let k = 0; k < M; k++) { const q = k * 4, L = Math.hypot(S[q + 2] - S[q], S[q + 3] - S[q + 1]), n = Math.ceil(L / a) + 1; for (let j = 0; j <= n; j++) { const x = S[q] + (S[q + 2] - S[q]) * j / n, z = S[q + 1] + (S[q + 3] - S[q + 1]) * j / n, i0 = Math.round((x - x0) / a), j0 = Math.round((z - z0) / a); for (let e = -1; e <= 1; e++) for (let f = -1; f <= 1; f++) { const i = i0 + e, m = j0 + f; if (i < 0 || m < 0 || i >= nx || m >= nz) continue; const p = m * nx + i, d = uz(k, x0 + i * a, z0 + m * a); if (d < D[p]) { D[p] = d; ID[p] = k; } } } }
   const gec = (i, j, di, dj) => { const e = i + di, f = j + dj; if (e < 0 || f < 0 || e >= nx || f >= nz) return; const k = ID[f * nx + e]; if (k < 0) return; const p = j * nx + i, d = uz(k, x0 + i * a, z0 + j * a); if (d < D[p]) { D[p] = d; ID[p] = k; } };
@@ -29,13 +34,15 @@ const N = IZ.nx * IZ.nz, D = new Float32Array(N).fill(1e9), ID = new Int32Array(
   const boya = (E, kap, no) => { const P = [...E, ...kap]; for (let j = 0; j < nz; j++) { const z = z0 + j * a + 0.013, K = []; for (let i = 0; i < P.length; i++) { const p = P[i], q = P[(i + 1) % P.length]; if ((p[1] > z) !== (q[1] > z)) K.push(p[0] + (q[0] - p[0]) * (z - p[1]) / (q[1] - p[1])); } K.sort((x, y) => x - y); for (let k = 0; k + 1 < K.length; k += 2) { const i0 = Math.max(0, Math.ceil((K[k] - x0) / a)), i1 = Math.min(nx - 1, Math.floor((K[k + 1] - x0) / a)); for (let i = i0; i <= i1; i++) YAKA[j * nx + i] = no; } } };
   boya(KIYI_K, [[-9000, -2800], [-9000, 6600]], 1); boya(KIYI_B, [[3000, 6600], [3000, -2800]], 2);
   for (let p = 0; p < N; p++) D[p] = Math.sqrt(D[p]) * (YAKA[p] ? 1 : -1);
-  const YK = YAKA.slice(); for (let p = 0; p < N; p++) if (!YAKA[p] && D[p] > -40) YK[p] = ID[p] * 1 < KIYI_K.length - 1 ? 1 : 2; YAKIN.set(YK); }
+  const YK = YAKA.slice(); for (let p = 0; p < N; p++) if (!YAKA[p] && D[p] > -40) YK[p] = ID[p] * 1 < KIYI_K.length - 1 ? 1 : 2; YAKIN.set(YK);
+  for (let j = 0, p = 0; j < IZ.nz; j++) for (let i = 0; i < IZ.nx; i++, p++) YUK[p] = yer(IZ.x0 + i * IZ.a, IZ.z0 + j * IZ.a);
+}
 const ikili = (A, x, z) => { const u = kis((x - IZ.x0) / IZ.a, 0, IZ.nx - 1.001), v = kis((z - IZ.z0) / IZ.a, 0, IZ.nz - 1.001), i = Math.floor(u), j = Math.floor(v), f = u - i, g = v - j, p = j * IZ.nx + i; return kar(kar(A[p], A[p + 1], f), kar(A[p + IZ.nx], A[p + IZ.nx + 1], f), g); };
 /** kıyıya uzaklık (m): karada artı */
-export const kiyi = (x, z) => ikili(D, x, z);
+export const kiyi = (x, z) => { if (!hazir) araziHazirla(); return ikili(D, x, z); };
 export const KIYI_IZ = D;
 /** 0 su, 1 karşı yaka, 2 bizim yaka */
-export const yaka = (x, z) => YAKIN[kis(Math.round((z - IZ.z0) / IZ.a), 0, IZ.nz - 1) * IZ.nx + kis(Math.round((x - IZ.x0) / IZ.a), 0, IZ.nx - 1)];
+export const yaka = (x, z) => { if (!hazir) araziHazirla(); return YAKIN[kis(Math.round((z - IZ.z0) / IZ.a), 0, IZ.nz - 1) * IZ.nx + kis(Math.round((x - IZ.x0) / IZ.a), 0, IZ.nx - 1)]; };
 
 // ---- yolun yakını: sokak modülünün bandı ----
 const YB = (() => { const a = []; for (const p of YOL.P) if (p.y < -4 && p.x > KIYI.x + 0.5 && (!a.length || a[a.length - 1][0] - p.x > 2)) a.push([p.x, p.z]); a.push([KIYI.x, KIYI.z]); return a; })();
@@ -59,6 +66,6 @@ export function yer(x, z) {
   let h = Y0 + genel(x, z, s, 2); if (z > -420 && z < 640 && x > KIYI.x - 2) { const d = x > -40 ? Math.max(0, Math.abs(z) - 60) : yolUzak(x, z), sol = z > 0 && x < -30 ? yum(60, 100, z) * (1 - yum(430, 640, z)) : 0, w = Math.max(1 - yum(88, 330, d), sol); if (w > 0) h = kar(h, zemin(x) - 8.5 * sol * yum(80, 190, d) * yum(-36, -100, x) * (1 - yum(-330, -430, x)), w); } return h;   // solda küçük vadi: sınıftan deniz ve güneşin yolu görünsün
 }
 /** arazi ızgarası: her IZ düğümünde yükseklik (denizin altı dahil) */
-export const YUK = (() => { const A = new Float32Array(N); for (let j = 0, p = 0; j < IZ.nz; j++) for (let i = 0; i < IZ.nx; i++, p++) A[p] = yer(IZ.x0 + i * IZ.a, IZ.z0 + j * IZ.a); return A; })();
+export const YUK = new Float32Array(N);
 /** ızgaradan hızlı yükseklik */
-export const yerH = (x, z) => ikili(YUK, x, z);
+export const yerH = (x, z) => { if (!hazir) araziHazirla(); return ikili(YUK, x, z); };

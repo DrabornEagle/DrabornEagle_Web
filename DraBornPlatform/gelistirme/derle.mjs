@@ -41,13 +41,17 @@ function gom(js) {
   return js.replace(/<\/script/gi, '<\\/script').replace(/<!--/g, '<\\!--');
 }
 const derle = async (g, sec = {}) => (await esbuild.build({ ...ayar, entryPoints: [g], ...sec })).outputFiles[0].text;
-const js = await derle(path.resolve(giris), { plugins: web ? [isci, harici] : [isci] });
+const oyun = await esbuild.build({
+  ...ayar, entryPoints:[path.resolve(giris)], plugins:web?[isci,harici]:[isci],
+  ...(web && {splitting:true, format:'esm', outdir:hedef, entryNames:'tebesir', chunkNames:'paketler/[name]-[hash]'})
+});
+const js = oyun.outputFiles[0].text;
 fs.mkdirSync(hedef, { recursive: true });
 const oku = f => fs.readFileSync(path.join(arayuz, f), 'utf8');
 let html = ana ? oku('index.html') : oku('../deneme.html');
 if (ana) {
   const css = await derle(path.join(arayuz, 'stil.css'), { loader: { '.woff2': 'dataurl' } });
-  const kapak = await derle(path.join(arayuz, 'kapak.js'));
+  const kapak = await derle(path.join(arayuz, 'kapak.js'), { loader: { '.webp': 'dataurl' } });
   html = html.replace('/*STIL*/', () => css).replace('/*KAPAK*/', () => gom(kapak));
 }
 const lisans = ['LICENSE', 'LICENSE-three', 'LICENSE-fflate', 'LICENSE-PatrickHand']
@@ -55,8 +59,18 @@ const lisans = ['LICENSE', 'LICENSE-three', 'LICENSE-fflate', 'LICENSE-PatrickHa
 html = html.replace('<!doctype html>', () => '<!doctype html>\n<!--\n' + lisans + '\n-->\n');
 if (web) {
   const surum = createHash('sha256').update(js).digest('hex').slice(0, 12);
-  fs.writeFileSync(path.join(hedef, 'tebesir.js'), js);
-  html = html.replace('<script>/*KOD*/</script>', '<script defer src="./tebesir.js?v=' + surum + '" onerror="ileti(\'Oyun dosyası indirilemedi. Bağlantını kontrol et.\')"></script>');
+  const dizin=path.join(hedef,'paketler');
+  fs.mkdirSync(dizin,{recursive:true});
+  const yeni=new Set(oyun.outputFiles.map(f=>f.path));
+  for(const f of oyun.outputFiles) fs.writeFileSync(f.path,f.contents);
+  for(const ad of fs.readdirSync(dizin)) {
+    const yol=path.join(dizin,ad);
+    if (/^(?:chunk|ucboyut)-[0-9A-Z]{8}\.js$/.test(ad) && !yeni.has(yol)) fs.unlinkSync(yol);
+  }
+  const onYukle=[...js.matchAll(/from\s*["'](\.\/paketler\/[^"']+\.js)["']/g)]
+    .map(m=>'<link rel="modulepreload" href="'+m[1]+'">').join('\n  ');
+  html=html.replace('</head>',()=>onYukle+'\n</head>');
+  html = html.replace('<script>/*KOD*/</script>', '<script type="module" src="./tebesir.js?v=' + surum + '" onerror="ileti(\'Oyun dosyası indirilemedi. Bağlantını kontrol et.\')"></script>');
 } else {
   html = html.replace('/*KOD*/', () => gom(js));
 }

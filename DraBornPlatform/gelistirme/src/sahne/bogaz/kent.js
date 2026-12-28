@@ -1,7 +1,8 @@
 // Kent üreteci: arazinin eğimini izleyen sokaklar, sokağa dizilen yapılar, lambalar, yanan pencereler, korular. Saf JS, tek tohum.
-import { kis, kar, yum, rast, eg, fbm, IZ, kiyi, yaka, yerH, yolUzak, KIYI_K, KIYI_B } from './arazi.js';
+import { araziHazirla, kis, kar, yum, rast, eg, fbm, IZ, kiyi, yaka, yerH, yolUzak, KIYI_K, KIYI_B } from './arazi.js';
 import { KIYI, KARSI_X, DENIZ_Y } from '../../cekirdek/dunya.js';
 
+araziHazirla();
 // ---- simge yapıların yerleri ----
 export const CAMI = [ // x, z, boy (ana kubbe yarıçapı m), minare sayısı, dönme
   { x: -2150, z: -395, r: 14, m: 2, a: 0.35, h: 70 }, { x: -2150, z: 345, r: 14.5, m: 4, a: -0.25, h: 63 }, { x: -2060, z: 1100, r: 12, m: 2, a: 0.1, h: 56 }, { x: -372, z: 742, r: 12.5, m: 2, a: 0.25, h: 60 },

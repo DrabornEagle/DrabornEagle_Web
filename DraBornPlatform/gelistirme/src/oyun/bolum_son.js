@@ -5,7 +5,7 @@ import { Hat } from './hat.js';
 import { Z, kis, yum, kar } from '../cekirdek/plan.js';
 import { TAHTA, OLUK } from '../cekirdek/dunya.js';
 import { MERKEZ } from '../cekirdek/desen.js';
-import { SILGI } from '../cekirdek/kalem.js';
+import { SILGI } from '../cekirdek/silgi.js';
 import { titre } from '../cekirdek/kamera.js';
 import { dokulKur, dokumGLSL, DOKUM } from '../nesne/tahta/dokul.js';
 const V = (x, y, z) => new THREE.Vector3(x, y, z), U = 0.20, W = TAHTA.x1 - TAHTA.x0, H = TAHTA.y1 - TAHTA.y0, RAD = Math.PI / 180;

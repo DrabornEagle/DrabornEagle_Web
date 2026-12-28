@@ -1,3 +1,17 @@
+# DraBornPlatform web sürümü
+
+Bu sürüm, [Avenox Tebeşir](https://github.com/avenoxai/opus-astra-oyunlar/tree/e133627b791d7c398aec366c2af3bad117945919/tebesir-oyunu) projesinin MIT lisanslı kaynakları üzerine kuruludur. Oyun varlıkları ve sesler kaynak projeden gelir. Menü, telefon kontrolleri, hafif çizim modu, yükleme düzeni ve tarayıcı testleri bu uyarlama için eklendi.
+
+| Ek bileşen | Kullanım | Lisans |
+|---|---|---|
+| Patrick Hand, Fontsource paketi | Türkçe menü ve yardım ekranları | [SIL OFL 1.1](LICENSE-PatrickHand) |
+| fflate | Tarayıcının desteklemediği sıkıştırmayı açma | [MIT](LICENSE-fflate) |
+| Playwright | Geliştirme, test ve menü dokularının hazırlanması | Apache-2.0 |
+
+Aşağıdaki not, kaynak projenin ilk sürümündeki varlıkları ve üretim koşullarını anlatır.
+
+---
+
 # Kaynaklar
 
 Oyunda internetten indirilmiş model, doku, görsel, yazı tipi ya da ses yok. Görüntü kodla çizilir; sınıfın ve sokağın modeli ile ışık haritaları da filmin kendi kodundan çıktı. Üretilen varlıkların hepsi sestir ve hepsi yarışmanın üretim köprüsüyle (`arac/uret.mjs`) yapıldı.

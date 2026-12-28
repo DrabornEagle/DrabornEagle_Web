@@ -47,8 +47,8 @@ export function kalem(T, ta, el = null) {
 }
 
 // ---- Silgi ----------------------------------------------------------------------------------
-export const SILGI = { en: 0.15, boy: 0.055, yuk: 0.042 };                       // m (uzun kenar, kısa kenar, kalınlık)
-export const SILGI_YERI = V(0.98, OLUK.y + SILGI.yuk / 2, 0.092);                // olukta durduğu yer (orta noktası)
+import { SILGI, SILGI_YERI } from './silgi.js';
+export { SILGI, SILGI_YERI };
 // 'sil' adımında silginin tahtadaki izi: [t (adım içi sn), x, y] ; keçe yüzü tahtaya basık
 // Galaksi nasıl döndüyse silgi de öyle döner: sözün çevresinde içten dışa sarmal, sonra soldaki çetele. Söz tahtada kalır.
 const SIL_M = [0.35, 1.56], SIL_SARMAL = [0.75, 4.35], SIL_TUR = 2.75, SIL_AC0 = 1.15;       // merkez, sarmalın süresi (sn), tur, başlangıç açısı

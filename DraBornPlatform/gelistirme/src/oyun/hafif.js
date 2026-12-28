@@ -9,7 +9,10 @@ import { Vector3 } from 'three';
 export function hafifKur(tuval,en,boy,ses) {
   const dunya=dunyaVekil(en,boy);
   dunya.b.kalite=.6;
-  const c=tuval.getContext('2d',{alpha:false,willReadFrequently:true});
+  // Sabit zemin CSS katmanında kalır. Tahta için her karede iki tam ekran
+  // tuvali kopyalamaya gerek kalmadan doğrudan saydam katmana çizeriz.
+  tuval.style.background='#173831 var(--doku) center / 100% 100% no-repeat';
+  const c=tuval.getContext('2d');
   dunya.boyut=(w,h)=>{
     dunya.motor.w=tuval.width=w;
     dunya.motor.h=tuval.height=h;
@@ -54,8 +57,6 @@ function resim(c,x,y,a,b,renk){
 class Cizimler {
   constructor(){
     this.temizle();
-    this.kagit=document.createElement('canvas');
-    this.murekkep=this.kagit.getContext('2d',{willReadFrequently:true});
   }
   temizle(){
     this.id=0;this.izler=new Map();this.kirinti=[];this.tahta=[];this.kisi=null;this.kalem=null;
@@ -95,7 +96,7 @@ class Cizimler {
 function fon(c,o,w,h) {
   const bol=o.bol.ad, t=o.ta;
   if (bol==='tahta'||bol==='son'||bol==='kayip') {
-    c.drawImage(window.tahtaDoku,0,0,w,h);
+    c.clearRect(0,0,w,h);
     return;
   }
   const sinif=bol==='sinif',cati=bol==='cati',bogaz=bol==='bogaz';
@@ -144,11 +145,9 @@ function fon(c,o,w,h) {
   c.globalAlpha=.15;c.drawImage(window.tahtaDoku,0,0,w,h);c.globalAlpha=1;
 }
 
-// Çizgiler ayrı saydam katmanda. Silgi ve kafa taşınırken sadece mürekkep silinir.
-function tahta(c,o,k,w,h,yansit) {
-  if(k.kagit.width!==w||k.kagit.height!==h){k.kagit.width=w;k.kagit.height=h;}
-  const p=k.murekkep;
-  p.clearRect(0,0,w,h);p.lineCap=p.lineJoin='round';
+// Silgi ve kafa taşınırken sadece mürekkep silinir.
+function tahta(c,o,w,h,yansit) {
+  const p=c;
   const nokta=(x,y)=>yansit(v.set(x,y,TAHTA.z));
   const a=nokta(0,1),b=nokta(0,1.2),olcek=Math.abs(a[1]-b[1])/.2;
   if(o.bol.ad==='son' && !o.sonucK) {
@@ -182,7 +181,6 @@ function tahta(c,o,k,w,h,yansit) {
       p.globalAlpha=1;
     }
   }
-  c.drawImage(k.kagit,0,0);
   if (o.bol.ad==='tahta'){
     const [x,y]=nokta(TAHTA.x1,0);
     if (x<w && x>0) {
@@ -222,7 +220,7 @@ function ciz(c,o,k,{uzay,bak}) {
   };
   c.lineCap=c.lineJoin='round';
   fon(c,o,w,h);
-  if(!o.gidis && (o.tahtada || o.sonucK)) tahta(c,o,k,w,h,yansit);
+  if(!o.gidis && (o.tahtada || o.sonucK)) tahta(c,o,w,h,yansit);
   if(!o.gidis && !o.tahtada && !B.kendiFizik){
     const sira=B.ad==='sinif', cati=B.ad==='cati';
     for(const z of B.zemin){

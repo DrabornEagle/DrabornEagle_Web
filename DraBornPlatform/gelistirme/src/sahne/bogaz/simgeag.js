@@ -7,7 +7,8 @@ import { CAMI, KOPRU, SARAY, AGAC, FENER } from './kent.js';
 import { yerH, rast } from './arazi.js';
 import { Kur, cami, kopru, saray } from './yapilar.js';
 
-export function kurAg(k) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(k.P, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(k.N, 3)); g.setAttribute('renk', new THREE.Float32BufferAttribute(k.R, 4)); g.setAttribute('du', new THREE.Float32BufferAttribute(k.U, 4)); return g; }
+import { kurAg } from './ag.js';
+export { kurAg };
 /** tip: 0 düz, 1 taş (projektörlü), 2 kurşun kubbe, 3 kasnak pencereleri, 4 minare, 5 köprü kirişi, 6 yol yüzeyi, 7 köprü kulesi, 8 vapur penceresi */
 export const simgeMalzeme = ortak => new THREE.ShaderMaterial({ glslVersion: THREE.GLSL3, side: THREE.DoubleSide, uniforms: ortak,
   vertexShader: `in vec4 renk, du; ${AYNA_VS} out vec3 wp, nn; out vec4 rk, dk; void main(){ vec4 w = modelMatrix*vec4(position, 1.0); wp = w.xyz; nn = mat3(modelMatrix)*normal; rk = renk; dk = du; gl_Position = perde(wp); }`,
