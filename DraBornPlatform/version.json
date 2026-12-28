@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "code": 1,
+  "build": "2d9cf569206e917f",
+  "files": {
+    "game.webmanifest": "8ed09986e5af4d57931b61234460e16c3e47c8d953f6d3395379cb35dba6273c",
+    "index.html": "b2cf5f82d6974427db951ee69c786fbc226fed5f9812321c474b68863af71db7",
+    "lucide-license.txt": "3c57143f22dac950efebf84002e360bba5458c7b90fe583b0667aaaef1a7256e",
+    "rubik-license.txt": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb",
+    "sw.js": "4c8662a780b043fd1068f33b348b027bff573f97d59765be2965ad1f4e65488e",
+    "three-license.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "art/icon.png": "adeb8bb84a089fbd9a7d5ab244069193a9294c794e5148609815cb2da9d708a5",
+    "art/islands.webp": "6db4056e4e3e4790a62ff58f156013fd36d5114c76b69ffe58acf4ef8cb73184",
+    "art/items.webp": "5936802ec79153587aa4d8d865e1698228c7af360704b37df373107e034b2e80",
+    "art/mobile.webp": "3225414f5df0247717ffc99aa24dca6a4e171722633e6e9cd33fb2ac6e381496",
+    "art/title.webp": "e1ab5ec9b9ad20c169c9bc6abfa7c67a9575629131cb1ab4c6d0606e3cf5987f",
+    "assets/game-CUGH0lqP.js": "bbca4622caf71763e051a372cd8a34684bba5d50e5e2953f675ebe60ca4c3cfe",
+    "assets/index-D4EKAgoz.css": "3655df91dcc762d07204c30afc855c51301a18473e1ce1a679f8350bf5224f78",
+    "assets/index-DRMu9rJm.js": "2e409893e35f136655b2ce48d80f3f0c652cccf11fe9c52604098111fc5c2da7",
+    "assets/models-_Xo5Kmim.js": "447361dd588d3daa5a099189e4c6934e5b5cfa82a0ca8be1d0a13651c975b0da",
+    "assets/rubik-latin-ext-wght-normal-CdgcdyM0.woff2": "2e26e4b19932e6895f5bc81645a3339d2ed2ff755e4d88cec3e8d86836b90648",
+    "assets/rubik-latin-wght-normal-BGr5iPY7.woff2": "174597b3164a860da107e8d264fc280f5d0067158c62254c5294b638a6e2e96f",
+    "sound/eclipse.mp3": "22bdbb40633d3f257f508f31e95ca65016e2bb8ba923cc6626a779fb673f89b3",
+    "sound/sky.mp3": "8ac334accf4f4119015395b57b72f3ce9fec9da8cb61c9795d4200dd92114dab"
+  }
+}
