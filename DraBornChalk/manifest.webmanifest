@@ -1,0 +1,38 @@
+{
+  "name": "DraBornChalk",
+  "short_name": "DraBornChalk",
+  "description": "Sen çiz, o yürüsün. Tebeşirle oynanan bir çöp adam macerası.",
+  "lang": "tr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#1b231b",
+  "theme_color": "#1b231b",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "simge/simge-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "simge/simge-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "simge/simge-maske-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
