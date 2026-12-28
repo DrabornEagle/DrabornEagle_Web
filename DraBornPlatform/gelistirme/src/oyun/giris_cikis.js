@@ -1,0 +1,4 @@
+// Geliştirme: tahtanın sonundan başla, robot çerçeveyi aşan çizgiyi çeker, sınıfa çıkış incelenir
+import { baslat } from './baslat.js'; import { KUR } from './kur.js'; import { botla } from './baslat_bot.js'; import { KAFA1 } from './bot.js'; import { bolumTahta } from './bolum_tahta.js';
+baslat({ ...KUR, hazirOnce: o => { const kf = KAFA1.map(z => ({ x: z.map(q => q[0]), y: z.map(q => q[1]), p: z.map(() => 0.8) })); o.adam.kafaKoy(kf); o.kafalar.push(kf); o.acilis = 1; o.bas0 = true; const X = 18.6; o.g.koy(X, 0.75); o.enX = o.kX = X; o.asama = 'oyna'; botla(o, {});
+  const tik = o.tik.bind(o), iz = []; let son = ''; o.tik = dt => { tik(dt); const a = o.bol.ad + ':' + o.asama + (o.kopus ? ':' + (o.kopus.kirik ? 'kirik' : 'esner') + (o.kopus.indi ? ':indi' : '') + (o.kopus.bitti ? ':bitti' : '') : ''); if (a !== son) { son = a; iz.push(o.ta.toFixed(2) + ' ' + a + (o.kopus ? ' p' + o.kopus.par.length : '')); } o.durum.iz = iz; }; } });

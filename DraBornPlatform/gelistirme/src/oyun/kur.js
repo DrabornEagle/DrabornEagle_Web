@@ -1,0 +1,4 @@
+// Oyunun parça listesi: hangi modüller yüklenir, bölümler hangi sırada.
+import { bolumTahta } from './bolum_tahta.js'; import { bolumSinif } from './bolum_sinif.js'; import { bolumCati } from './bolum_cati.js'; import { bolumBogaz } from './bolum_bogaz.js'; import { bolumUzay } from './bolum_uzay.js'; import { bolumSon } from './bolum_son.js'; import { Cizgi3B } from './cizgi3b.js'; import { OyunSes } from './ses.js';
+import * as gok from '../sahne/gok.js'; import * as sinif from '../sahne/sinif.js'; import * as tahta from '../nesne/tahta.js'; import * as tebesir from '../nesne/tebesir.js'; import * as sokak from '../sahne/sokak.js'; import * as bogaz from '../sahne/bogaz.js'; import * as galaksi from '../sahne/galaksi.js';
+export const KUR = { moduller: { gok, sinif, sokak, bogaz, tahta, tebesir, galaksi }, bolumler: [bolumTahta, bolumSinif, bolumCati, bolumBogaz, bolumUzay, bolumSon], C3: Cizgi3B, Ses: OyunSes };

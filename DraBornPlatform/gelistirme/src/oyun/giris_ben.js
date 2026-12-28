@@ -1,0 +1,2 @@
+import { baslat } from './baslat.js'; import { KUR } from './kur.js'; import { KAFA1 } from './bot.js';
+baslat({ ...KUR, Ses: null, hazirOnce: o => { const kf = KAFA1.map(z => ({ x: z.map(q => q[0]), y: z.map(q => q[1]), p: z.map(() => 0.8) })); o.adam.kafaKoy(kf); o.kafalar.push(kf); o.acilis = 1; o.bas0 = true; o.bolumAc(3); o.g.koy(9, (o._zeminY(9) ?? 0.5) + 0.05); o.enX = o.kX = 9; const t0 = performance.now(); o.bol.T = () => 63.2 + (performance.now() - t0) / 1000; } });

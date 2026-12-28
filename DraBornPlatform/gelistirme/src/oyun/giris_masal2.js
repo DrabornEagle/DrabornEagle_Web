@@ -1,0 +1,4 @@
+// Geliştirme: "Az gitmiş," ve "uz gitmiş," arka arkaya; sonunda ikisi de yeniden açılır (robotla)
+import { baslat } from './baslat.js'; import { KUR } from './kur.js'; import { botla } from './baslat_bot.js'; import { KAFA1 } from './bot.js';
+const PLAN = [[1, 0], [2, 4.8], [2, 12.6], [1, 16.0]];
+baslat({ ...KUR, hazirOnce: o => { const kf = KAFA1.map(z => ({ x: z.map(q => q[0]), y: z.map(q => q[1]), p: z.map(() => 0.8) })); o.adam.kafaKoy(kf); o.kafalar.push(kf); o.acilis = 1; o.bas0 = true; o.bolumAc(1); botla(o, { kaydet: false }); let t = 0, i = 1; const tik = o.tik.bind(o); o.tik = dt => { t += dt; if (i < PLAN.length && t > PLAN[i][1]) { o.kv = null; o.bolumAc(PLAN[i++][0]); } tik(dt); o.durum.cagri = o.w.motor.r.info?.render?.calls; o.durum.doku = o.w.motor.r.info?.memory?.textures; o.durum.geo = o.w.motor.r.info?.memory?.geometries; }; } });

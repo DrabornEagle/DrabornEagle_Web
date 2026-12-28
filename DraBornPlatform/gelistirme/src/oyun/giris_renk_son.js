@@ -1,0 +1,4 @@
+// Geliştirme: renkli tebeşirlerle sonuç tahtası (yol haritası ve yerleşim denetimi)
+import { baslat } from './baslat.js'; import { KUR } from './kur.js'; import { Z } from '../cekirdek/plan.js'; import { KAFA2, KAFA3 } from './bot.js'; import H from '../../../gecici/harita.json';
+const kf = K => K.map(z => ({ x: z.map(q => q[0]), y: z.map(q => q[1]), p: z.map(() => 0.8) }));
+baslat({ ...KUR, hazirOnce: o => { const k = H.kafalar[0]; o.adam.kafaKoy(k); o.acilis = 1; o.bas0 = true; o.renkler = new Set([1, 3]); o.bolumAc(5); o.kafalar = [kf(KAFA2), kf(KAFA3), k]; o.izler = H.izler; o.haritaZ = H.haritaZ; o.olumler = H.olumler; o.gecen = 193.4; const S = o.bol.S, a = o.bol.adam; o.b.elIz.push({ tur: 'sil', T: 0, bitti: true, n: [] }); S.evre = 'yazi'; S.te = 3; S.yazT = 3; S.T = Z('silgi', 6.6); S.sil = 1; o.bol.izgara.silinen = 1; S.indi = true; a.tut = null; a.durum = 'dur'; a.Y = (0.8745 - 0.86) / 0.2; a.aci = 0; a.olcek = 1; } });

@@ -1,0 +1,10 @@
+// Geliştirme: Boğaz'ın sonundan sonuç tahtasına (giris_uzson.json: { bolum, sonda, kayip, kafa, gecen, renk, anlar }). Yarım saniyede bir sıradaki ana atlar, 0: gerçek zaman
+import { baslat } from './baslat.js'; import { KUR } from './kur.js'; import { botla } from './baslat_bot.js'; import { KAFA1, KAFA2, KAFA3 } from './bot.js'; import P from './giris_uzson.json'; import H from '../../../gecici/harita.json';
+const kf = K => K.map(z => ({ x: z.map(q => q[0]), y: z.map(q => q[1]), p: z.map(() => 0.8) })), KK = [kf(KAFA2), kf(KAFA3), kf(KAFA1)];
+baslat({ ...KUR, hazirOnce: o => {
+  o.adam.kafaKoy(KK[2]); o.acilis = 1; o.bas0 = true; o.asama = 'oyna'; o.bolumAc(P.bolum); o.kafalar = Array.from({ length: P.kafa || 1 }, (_, i) => KK[(i + 3 - (P.kafa || 1) % 3 + 2) % 3]); o.gecen = P.gecen || 190; o.izler = H.izler; const hz = o.haritaZ; o.haritaZ = H.haritaZ.slice(); if (P.bolum < 4) o.haritaZ[P.bolum] = hz[P.bolum]; o.olumler = H.olumler; for (let i = 0; i < (P.renk || 0); i++) o.renkler.add(i + 1);
+  if (P.sonda) { const X = o.bol.bitis - P.sonda, D = o.bol.duraklar.at(-1); o.g.koy(X, D.Y + 1.5); const y = o._zeminY(X) ?? D.Y; o.g.koy(X, y + 0.05); o.enX = o.kX = X; o.kY = y; }
+  botla(o, { kaydet: false }); if (P.kayip) o._kayipTahta();
+  const SIRA = ['uzay:giris', 'uzay:kos', 'uzay:kirik', 'uzay:tutun', 'uzay:donus', 'son:sil', 'son:yutuldu', 'son:kurtuldu', 'son:sessiz', 'son:yazi', 'son:bitti', 'kayip:undefined'], tik = o.tik.bind(o), bekle = e => { const B = o.bol, a = SIRA.indexOf(e[0] + ':' + e[1]), s = SIRA.indexOf(B.ad + ':' + B.S?.evre); return s < a || (s === a && (B.ad === 'kayip' || e[1] === 'bitti' ? o.sonucK?.t ?? 0 : B.S?.te ?? 0) < +e[2]); }; let n = 0, gercek = 0; const iz = []; let son = '';
+  o.tik = dt => { if (window.hazir) { gercek += dt; if (gercek >= n * 0.5 && n < P.anlar.length) { const a = P.anlar[n++]; if (a === 'KAYIP') o._kayipTahta(); else if (a) { const e = a.split(':'); for (let z = 0; z < 7200 && bekle(e); z++) tik(1 / 60); } } } tik(dt); const a = o.bol.ad + ':' + (o.bol.S?.evre || o.asama); if (a !== son) { son = a; iz.push(gercek.toFixed(2) + ' ' + a); } o.durum.iz = iz; };
+} });
