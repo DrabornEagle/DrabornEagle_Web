@@ -7,7 +7,8 @@ Son güncelleme: 2026-12-29
 - DraBornRun `/DraBornRun/` adresinde yayında (yapı 261229.0944), 83 dosya özetiyle doğrulandı.
 - `drabornrun-web-sync.yml` oyun deposundaki `dist/` klasörünü kopyalar. Her saatin 27. dakikasına kurulu, ama GitHub geciktirebilir (benzer DraBornSurvival akışı yaklaşık 8 saatte bir çalışıyor).
 - Eşitleme 2026-12-29 10:41 UTC'de elle başlatıldı: 83 dosya doğrulandı, "Zaten güncel". Hemen eşitlemek için Actions, "DraBornRun web sync", "Run workflow".
-- DraBornGames sayfasına DraBornRun kartı eklendi ve yayında.
+- DraBornPS Games ve DraBornGames artık DraBornSurvival, DraBornRun, DraBornRunner ve DraBornPlatform ile başlıyor. İki yeni konsol kapağı `DraBornPS/assets/wallpapers/` altında.
+- `CLAUDE.md` ve bu dosya oluşturuldu.
 - DraBornRun gizlilik, koşullar, hesap silme ve destek sayfaları `DraBornGames/DraBornRun/` klasöründe. `DraBornRun/` içine konmaz: eşitleme siler ve o adres telefonda uygulamayı açar. Oyun, Ayarlar sayfasından bunlara bağlanır.
 - Hesap silme formu doğrudan oyun sunucusuna gider (giriş, sonra silme); yerel sunucuda uçtan uca denendi.
 

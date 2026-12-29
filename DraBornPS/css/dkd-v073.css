@@ -71,6 +71,12 @@ body #screen .dkd-front{
   font:800 1em/1.13 DKDCinzel,Georgia,serif;letter-spacing:-.046em;
   background:linear-gradient(180deg,#fff 13%,#eaf8ff 50%,#accded 80%,#7396c6);
   color:transparent;background-clip:text;filter:drop-shadow(0 2px 1px #294b795e) drop-shadow(0 0 22px #458fff30)}
+[data-game="drabornrun"] .dkd-wordmark strong,[data-id="drabornrun"] .dkd-cover-name strong{
+  font-style:italic;color:#85ffff;letter-spacing:.025em;text-shadow:0 .055em #1251c1,0 .085em #ab26bc,0 3px 18px #100428}
+[data-game="drabornrunner"] .dkd-wordmark strong,[data-id="drabornrunner"] .dkd-cover-name strong{
+  font-style:italic;color:#ffdb9c;text-shadow:0 .05em #ac421a,0 3px 18px #1d1233}
+.dkd-front[data-game="drabornrun"] .dkd-scene img{object-position:64% 15%}
+.dkd-front[data-game="drabornrunner"] .dkd-scene img{object-position:76% 23%}
 [data-game="drabornplatform"] .dkd-wordmark strong{letter-spacing:-.055em;font-style:italic;color:#ffe16a;text-shadow:0 .048em #aa4916,0 4px 20px #26120580}
 [data-game="last-mile"] .dkd-wordmark,[data-game="apex"] .dkd-wordmark{font-style:italic}
 [data-game="shift-error"] .dkd-wordmark{font-size:clamp(46px,5.2vw,120px);display:block}
@@ -198,9 +204,12 @@ body.dkd-mobile-ui #game-host .external-game-bar button{font-size:0;gap:0;min-he
   .dkd-shelf h2{font-size:clamp(17px,4.5vw,23px)}
   .dkd-steps{font-size:13px}
   .dkd-steps button{width:32px;height:32px}
-  #screen .dkd-shelf .dkd-covers{padding-block:9px 11px}
-  #screen .dkd-covers .game-tile{flex-basis:clamp(116px,min(38vw,17.2dvh),206px);border-radius:12px;aspect-ratio:1.35}
+  #screen .dkd-shelf .dkd-covers{padding-block:9px 11px;--dkd-gap:clamp(10px,3vw,15px)}
+  #screen .dkd-covers .game-tile{flex-basis:min(calc((100% - 2 * var(--dkd-gap))/3),17.2dvh,206px);border-radius:12px;aspect-ratio:1.04}
   #screen .dkd-covers .game-tile.selected{box-shadow:0 0 0 2px #030e24,0 0 0 4px #c2f2ff,0 0 18px #418eff80}
+  #screen .dkd-covers .dkd-cover-name{font-size:11.6cqw}
+  #screen .dkd-covers .dkd-series-name{font-size:6.2cqw}
+  #screen .dkd-covers .game-tile:after{background:linear-gradient(0deg,#010517f5,transparent 54%)}
   #screen .dkd-wordmark{max-width:100%;overflow-wrap:anywhere}
   body.dkd-mobile-ui #screen .project-rail{height:111px;margin-top:9px}
   body.dkd-mobile-ui #screen .projects-body{top:calc(var(--dkd-mobile-header) + 120px);bottom:var(--dkd-foot)}
@@ -224,7 +233,7 @@ body.dkd-mobile-ui #game-host .external-game-bar button{font-size:0;gap:0;min-he
   .dkd-shelf-header{display:none}
   .dkd-copy{--dkd-button:42px}
   .dkd-shelf{padding-bottom:0}
-  #screen .dkd-covers .game-tile{aspect-ratio:1.7;flex-basis:104px}
+  #screen .dkd-covers .game-tile{aspect-ratio:1.7;flex-basis:min(104px,calc((100% - 2 * var(--dkd-gap))/3))}
 }
 @media(min-width:901px) and (max-height:670px), (min-aspect-ratio:2/1) and (min-width:901px){
   .dkd-copy p{display:none}

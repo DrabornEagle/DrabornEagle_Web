@@ -13,10 +13,11 @@ for (const name of ['catalog','dkd-games','projects']) {
 const {DKD} = context;
 const names = array => Array.from(array, entry=>entry.title);
 
-test('The home carousel and games portal start with Survival and Platform', () => {
-  const games = DKD.catalog.slice(0,2);
-  assert.deepEqual(names(games), ['DraBornSurvival','DraBornPlatform']);
-  assert.deepEqual(Array.from(games, game=>game.id),Array.from(DKD.featuredGames.slice(0,2)));
+test('The home carousel and games portal start with Survival, Run, Runner and Platform', () => {
+  const order = ['DraBornSurvival','DraBornRun','DraBornRunner','DraBornPlatform'];
+  const games = DKD.catalog.slice(0,order.length);
+  assert.deepEqual(names(games), order);
+  assert.deepEqual(Array.from(games, game=>game.id),Array.from(DKD.featuredGames.slice(0,order.length)));
   assert.equal(new Set(DKD.catalog.map(game=>game.id)).size, DKD.catalog.length);
   for (const game of games) {
     assert.ok(game.external && game.installed);
@@ -27,7 +28,8 @@ test('The home carousel and games portal start with Survival and Platform', () =
   }
   const portal = read('DraBornGames/index.html').toString();
   const links = Array.from(portal.matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
-  assert.deepEqual(links.slice(0,2),Array.from(games,game=>game.externalUrl));
+  assert.deepEqual(links.slice(0,order.length),Array.from(games,game=>game.externalUrl));
+  assert.equal(new Set(links).size,links.length);
   for (const name of ['World','Verse','Land','Lands','Craft','Land/Office']) {
     assert.ok(links.includes('./DraBorn'+name+'/'));
   }
@@ -48,6 +50,7 @@ test('Projects opens on Sea and uses the requested order, covers and destination
 
 for (const [path, manifest] of [
   ['DraBornSurvival','version'], ['DraBornPlatform','version'],
+  ['DraBornRun','version'], ['DraBornRunner','manifest'],
   ['DraBornGames/DraBornVerse','client'], ['DraBornGames/DraBornLands','version']
 ]) {
   test(path + ' matches the offline updater manifest', () => {
@@ -56,8 +59,9 @@ for (const [path, manifest] of [
     for (const [file,expected] of Object.entries(files)) {
       const data=read(path+'/'+file);
       const hash = createHash('sha256').update(data).digest('hex');
-      assert.equal(hash, expected.h ?? expected, file);
-      if (expected.s !== undefined) assert.equal(data.length,expected.s,file);
+      assert.equal(hash, expected.h ?? expected.sha256 ?? expected, file);
+      const size = expected.s ?? expected.size;
+      if (size !== undefined) assert.equal(data.length,size,file);
     }
   });
 }
