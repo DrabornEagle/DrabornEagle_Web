@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#091922">
+<meta name="description" content="Üç biyomun muhafızlarını yen, kendi kampını kur ve arkadaşlarınla boyutlar arasında hayatta kal.">
+<title>DraBornCraft 2D Pixel</title>
+<link rel="icon" href="./art/icon.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="preload" as="image" href="./art/dawn.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="launcher">
+ <div class="panorama"></div><div class="shade"></div><canvas id="embers"></canvas>
+ <header>
+  <div class="brand"><i class="pixel i4"></i><span>DRABORN<span>EAGLE</span></span></div>
+  <nav><button class="square" data-do="sound" title="Müzik" aria-label="Müzik"></button><button class="square" data-do="fullscreen" title="Tam ekran" aria-label="Tam ekran"></button><span class="divider"></span><button id="login" data-do="login"></button></nav>
+ </header>
+ <section class="mast">
+  <h1><img src="./art/logo.png" alt="DraBorn Craft"><span class="star"></span></h1>
+  <div class="subtitle"><b></b><span>2D PIXEL</span><b></b></div>
+  <div class="choices">
+   <button data-do="play" class="play"><i class="pixel i0"></i><span>OYNA</span><u></u></button>
+   <button data-do="online"><i class="pixel i1"></i><span>ÇOK OYUNCULU</span><u></u></button>
+   <button data-do="hero"><i class="pixel i2"></i><span>KARAKTERİM</span><u></u></button>
+   <button data-do="settings"><i class="pixel i3"></i><span>AYARLAR</span><u></u></button>
+  </div>
+ </section>
+ <footer>
+  <button id="version" data-do="version"><strong>v0.1</strong><span class="divider"></span><em></em><span id="status">Sunucu aranıyor</span></button>
+  <button id="textures" data-do="textures"><i class="pixel i5"></i><span>Full HD Doku Paketi</span><span id="dl"></span></button>
+ </footer>
+</main>
+<main id="game" hidden>
+ <canvas id="view"></canvas><canvas id="layer"></canvas>
+ <div id="hud">
+  <div id="vitals" class="glass"><button data-do="bag" aria-label="Envanter" id="face"></button><div id="bars"></div></div>
+  <div id="place" class="glass"></div><div id="hudbuttons"></div>
+  <div id="boss" class="glass" hidden></div>
+  <div id="quest" class="glass"></div>
+  <div id="stick"><div></div></div>
+  <div id="action"></div>
+  <div id="tools"></div>
+  <div id="keys"></div>
+ </div>
+ <div id="map" hidden>
+  <div id="mapnav"></div><div id="maptools"></div><div id="mapinfo" class="glass"></div>
+ </div>
+</main>
+<div id="curtain"></div>
+<div id="veil" hidden><section role="dialog" aria-modal="true" id="panel" aria-labelledby="title"></section></div>
+<div role="status" id="toast"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
