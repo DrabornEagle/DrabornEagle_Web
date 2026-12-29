@@ -25,8 +25,8 @@ DKD.topbar = () => `<header class="dkd-mast">
 </header>`;
 DKD.gameLogo = game => {
   const id = game.id;
-  if (id==='drabornsurvival' || id==='drabornplatform') {
-    return `<span class="dkd-series-name">DraBorn</span><strong>${id==='drabornsurvival'?'Survival':'Platform'}</strong>`;
+  if (game.title.startsWith('DraBorn')) {
+    return `<span class="dkd-series-name">DraBorn</span><strong>${DKD.escape(game.title.slice('DraBorn'.length))}</strong>`;
   }
   if (id==='shift-error') return 'SHIFT<em>//</em>ERROR';
   return DKD.escape(game.title);
