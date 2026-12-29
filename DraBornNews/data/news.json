@@ -1,7 +1,115 @@
 {
-  "generatedAt": "2026-12-29T17:49:16.613755Z",
+  "generatedAt": "2026-12-29T23:19:59.739291Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "6fa8104ccd4ee6132c",
+      "title": "Legion K7 98 MKB klavye 542 saat kullanım ile geliyor",
+      "summary": "Legion K7 98 MKB kablosuz klavye modeli 8000mAh gibi devasa bir batarya kapasitesi ile günlerce kullanıma olanak tanıyor ve yüksek performans sunuyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/legion-k7-98-mkb-tanitildi-iste-ozellikleri-ve-fiyati--214821",
+      "publishedAt": "2026-12-29T22:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214821/1200x675legion-k7-98-mkb-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "0a5b0c3e11a87618a7",
+      "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
+      "summary": "Google'ın iki yeni yapay zeka modeli Gemini 4 Hydrogen ve Carbon'a ait kaynak kodları bir siber saldırıyla çalındı. Şirket, olayı doğrularken henüz tüm detayları açıklamadı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
+      "publishedAt": "2026-12-29T21:40:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214824/1200x675google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "07dceb0147e34d85c5",
+      "title": "Çin, kripto para madenciliği ekipmanlarının üretimini ve satışını yasaklamaya hazırlanıyor",
+      "summary": "Çin, kripto para madenciliği yasağını genişletmeye hazırlanıyor. Yeni düzenleme kabul edilirse Bitcoin madencilik cihazlarının üretimi, satışı, depolanması ve onarılması da yasak kapsamına girecek.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/cin-kripto-para-ekipmanlarinin-uretimini-ve-satisini-yasakliyor--214820",
+      "publishedAt": "2026-12-29T20:50:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214820/1200x675cin-kripto-para-ekipmanlarinin-uretimini-ve-satisini-yasakliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "5d12a8b3d2503565f9",
+      "title": "Elektrik hatlarının kapasitesini yüzde 18 artıran kaplama geliştirildi",
+      "summary": "Suudi Arabistanlı araştırmacılar, güneş ışığının %92'sini yansıtan ve üretilen ısıyı dışarı atan özel bir kaplama geliştirdi. Teknoloji, elektrik iletim kapasitesini %18'e kadar artırabiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/elektrik-hatlarinin-kapasitesini-yuzde-18-artiran-kaplama-gelistirildi--214817",
+      "publishedAt": "2026-12-29T19:55:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214817/1200x675elektrik-hatlarinin-kapasitesini-yuzde-18-artiran-kaplama-gelistirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "36f6f1228f4cc5d3b6",
+      "title": "Meta'nın Muse Network'ü, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor",
+      "summary": "Meta'nın yeni sistemi, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor. Böylece asistanlar takvimleri karşılaştırıp ortak planlar yapabiliyor ve günlük işleri üstlenebiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor--214808",
+      "publishedAt": "2026-12-29T19:34:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214808/1200x675meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "c93300a67feca83fc2",
+      "title": "Galaxy S27 Ultra’nın 3x yakınlaştırma performansı hayal kırıklığı yaratabilir",
+      "summary": "Samsung'un Galaxy S27 Ultra'da özel 3x telefoto kamerayı kaldırarak 200 MP ana kameradan kırpma yöntemine geçeceği iddia ediliyor. Ancak yeni sistem, öncekinden kötü performans verebilir.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir--214813",
+      "publishedAt": "2026-12-29T19:11:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214813/1200x675galaxy-s27-ultra-nin-3x-zum-performansi-bekleneni-veremeyebilir.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "872c26c6ebc933ae5f",
+      "title": "Dans edip şarkı söyleyebilen “android” robot NORA tanıtıldı",
+      "summary": "AgiBot, bale yapabilen, şarkı söyleyen ve insanlarla etkileşim kurabilen android robotu NORA'yı tanıttı. Robot, gerçekçi yüz ifadeleri ve gelişmiş hareket kabiliyetiyle öne çıkıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi--214812",
+      "publishedAt": "2026-12-29T18:35:00Z",
+      "category": "Mobil",
+      "image": "https://www.donanimhaber.com/images/images/haber/214812/1200x675dans-edip-sarki-soyleyebilen-android-robot-nora-tanitildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "55ed20844de98fd75f",
+      "title": "GPS'e ihtiyaç duymadan konumunu bulabilen robot geliştirildi",
+      "summary": "MIT araştırmacıları, robotların uydu bağlantısına ihtiyaç duymadan coğrafi konumlarını belirlemesini sağlayan Meridian sistemini geliştirdi. Peki sistem nasıl çalışıyor?",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi--214814",
+      "publishedAt": "2026-12-29T18:13:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214814/1200x675gps-e-ihtiyac-duymadan-konumunu-bulabilen-robot-gelistirildi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "505c2ce135b7b586ac",
+      "title": "Güney Kore otoyolları elektrik santraline dönüştürüyor",
+      "summary": "Güney Kore, otoyol kenarlarına kurduğu 19 güneş enerjisi santralini devreye aldı. Toplam 11 MW kapasiteye sahip tesisler, atıl durumdaki alanları elektrik üretim üslerine dönüştürüyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/guney-kore-otoyollari-elektrik-santraline-donusturuyor--214815",
+      "publishedAt": "2026-12-29T17:55:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214815/1200x675guney-kore-otoyollari-elektrik-santraline-donusturuyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "9f0cee40af4d49437f",
       "title": "Orijinal Unreal Tournament, Unreal Engine 5 ile yeniden yapıldı: Ücretsiz oynanabiliyor",
@@ -195,6 +303,30 @@
       "editorial": false
     },
     {
+      "id": "2270658696fa7f50e7",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "3a38614c1e110685cf",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "source": "Google Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "2026-12-29T15:00:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
       "id": "a1f6108de923234966",
       "title": "GTA 6 Oyuncularının Beklediği Özellik Geliyor: O Sinir Bozucu Efekt Kaldırılabilecek!",
       "summary": "Henüz yayımlanmayan ayarın videosuna göre rahatsız edici efekt araç sürerken de belirgin biçimde hafifliyor.",
@@ -291,18 +423,6 @@
       "editorial": false
     },
     {
-      "id": "55f873721691c9e576",
-      "title": "PS4 için Discord sesli sohbet ve 120Hz modu yayınlandı",
-      "summary": "PS4 için geliştirilen yeni modlar 120Hz görüntü çıkışı, 4 kat kare oluşturma ve Discord sesli sohbet desteği getiriyor. Red Dead Redemption 2 ise 110 FPS'e ulaşıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi--214792",
-      "publishedAt": "2026-12-29T13:21:58Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214792/1200x675ps4-icin-discord-sesli-sohbet-ve-120hz-modu-yayinlandi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
       "id": "0f5abf8bb4cb58e21e",
       "title": "Dünya’nın Manyetik Kalkanında Dev Bir Delik Büyüyor: NASA’nın Takibinde",
       "summary": "Güney Atlantik semalarında Dünya’nın manyetik alanı giderek zayıflıyor. Yeryüzündeki yaşamı doğrudan etkilemeyen bu bölge, uzaydaki araçlar için ise yakından izlenen bir risk alanı.",
@@ -359,54 +479,6 @@
       "publishedAt": "2026-12-29T13:02:49Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/705082/705082-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "06eb0bdd3d8744a0c7",
-      "title": "Leapmotor 1 milyon satışa ulaştı: Yeni hedef 1,4 milyon",
-      "summary": "Çinli otomobil üreticisi Leapmotor, 2026 yılı için belirlediği 1 milyon adetlik satış hedefine ulaştı. Ancak satışlardaki hızlı büyümeye rağmen şirketin karlılığı geriliyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/leapmotor-1-milyon-satisa-ulasti-yeni-hedef-1-4-milyon--214790",
-      "publishedAt": "2026-12-29T12:42:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214790/1200x675leapmotor-1-milyon-satisa-ulasti-yeni-hedef-1-4-milyon.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "cfa0af16b90db0ba91",
-      "title": "GTA 6'nın gizli grafik ayarları ortaya çıktı: Rockstar'dan geri adım!",
-      "summary": "Rockstar Games, GTA 6'nın eleştirilen kararma ve sarı filtre efektlerinde değişikliğe gidebilir. Sızdırılan bir video, vignette efektini azaltan yeni ayarı gösteriyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/gta-6-nin-gizli-grafik-ayarlari-ortaya-cikti--214791",
-      "publishedAt": "2026-12-29T12:20:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214791/1200x675gta-6-nin-gizli-grafik-ayarlari-ortaya-cikti.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3d9f787ab3702ef387",
-      "title": "Anthropic, Claude'un mobil uygulamalarında da gizlice veri topladı",
-      "summary": "Anthropic'in Claude Desktop'ta ortaya çıkan gizli veri toplama testinin Android ve iOS uygulamalarında da yürütüldüğü anlaşıldı. Şirket, topladığı verileri silmeye başladığını açıkladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/anthropic-claude-un-mobil-uygulamalarinda-gizlice-veri-topladi--214789",
-      "publishedAt": "2026-12-29T12:10:30Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214789/1200x675anthropic-claude-un-mobil-uygulamalarinda-gizlice-veri-topladi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "667874da51104c32f0",
-      "title": "RTX 40 ekran kartlarında gizli CUDA çekirdekleri açıldı",
-      "summary": "Modcular, Nvidia RTX 40 serisinde devre dışı bırakılan CUDA çekirdeklerini etkinleştirmeyi başardı. RTX 4080'e 256, RTX 4090'a ise 512 ek çekirdek kazandırılabilir.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi--214793",
-      "publishedAt": "2026-12-29T11:58:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214793/1200x675rtx-40-ekran-kartlarinda-gizli-cuda-cekirdekleri-acildi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -491,66 +563,6 @@
       "publishedAt": "2026-12-29T11:17:31Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/704719/704719-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "58328ee9cd18deab15",
-      "title": "Laptopu sürekli şarjda kullanmak zararlı mı? Pil ömrünü uzatmanın yolları",
-      "summary": "Laptopu şarjda kullanmak gerçekten zararlı mı? Batarya sağlığı hakkında doğru bilinen yanlışları açıklıyor, oyun ve günlük kullanım için tercih edilebilecek modelleri sıralıyoruz.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/laptopu-surekli-sarjda-kullanmak-zararli-mi--214752",
-      "publishedAt": "2026-12-29T11:14:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214752/1200x675laptopu-surekli-sarjda-kullanmak-zararli-mi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "4fb4adf29a8cf900be",
-      "title": "Yapay zeka, bilim dünyasındaki sahtekarlıkları ortaya çıkarmaya başladı",
-      "summary": "Kanser araştırmalarından ALS çalışmalarına kadar birçok alandaki bilimsel makaleler incelemeye takıldı. Yapay zeka, yüzlerce yayında şüpheli veriler ve bilimsel tutarsızlıklar ortaya çıkardı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yapay-zeka-bilim-dunyasindaki-sahtekarliklari-ortaya-cikariyor--214785",
-      "publishedAt": "2026-12-29T10:50:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214785/1200x675yapay-zeka-bilim-dunyasindaki-sahtekarliklari-ortaya-cikariyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "f37d2f480b637f4007",
-      "title": "DeepSeek ve Qwen'i sollayan Ling-3.3-Flash ücretsiz yayınlandı: 560 milyar parametreye sahip",
-      "summary": "560 milyar parametreye sahip Ling-3.3-Flash, açık ağırlıklı yapay zekâ modelleri arasında üst sıralara yerleşti. Çok modlu model 1 milyon tokenlık bağlam penceresi sunuyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi--214787",
-      "publishedAt": "2026-12-29T10:29:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214787/1200x675deepseek-ve-qwen-i-gecen-ling-3-3-flash-ucretsiz-indirmeye-acildi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "3331b87046dd3fd6e7",
-      "title": "Windows 11, Windows XP döneminden kalma işlemcilerde çalıştırıldı",
-      "summary": "Windows 11, 2004 yılında çıkan tek çekirdekli AMD Athlon 64 işlemcide çalıştırıldı. Geliştiriciler, Microsoft'un işlemci gereksinimlerini aşarak eski bilgisayarlara destek sağladı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/23-yillik-islemcide-windows-11-calistirildi-peki-nasil--214786",
-      "publishedAt": "2026-12-29T10:08:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214786/1200x67523-yillik-islemcide-windows-11-calistirildi-peki-nasil.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "11ef8e44a526e810c0",
-      "title": "Çin'in yeni ekran kartı MTT S180 tanıtıldı: 96 GB VRAM!",
-      "summary": "Moore Threads MTT S180 ekran kartı 96 GB VRAM ve 57,6 TFLOPS işlem gücüyle tanıtıldı. Model, DLSS'e rakip MTAGR teknolojisiyle de geliyor. İşte detaylar...",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/cin-in-yeni-ekran-karti-mtt-s180-tanitildi-96-gb-vram--214784",
-      "publishedAt": "2026-12-29T09:44:00Z",
-      "category": "Donanım",
-      "image": "https://www.donanimhaber.com/images/images/haber/214784/1200x675cin-in-yeni-ekran-karti-mtt-s180-tanitildi-96-gb-vram.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1023,30 +1035,6 @@
       "editorial": false
     },
     {
-      "id": "82c960500bae17b2a7",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "3f047fbfba8735ce1f",
-      "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "summary": "In this Ads Decoded episode, we talk lead generation, including how to balance lead quality and lead volume.",
-      "source": "Google Blog",
-      "sourceUrl": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "publishedAt": "2026-12-16T20:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-socia.max-600x600.format-webp.webp",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "5b5a97fd8aed472f4f",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-09T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "70b5f85577803d02bb",
+      "title": "Making sites using Cloudflare easier to find",
+      "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/ai-discovery/",
+      "publishedAt": "2026-12-08T19:06:08Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png",
       "language": "en",
       "editorial": false
     }
