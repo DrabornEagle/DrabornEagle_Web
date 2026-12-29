@@ -13,7 +13,7 @@ const directories = [
   'DraBornGames/LastMile', 'DraBornGames/shifterror', 'DraBornQuiz', 'DraBornGarage',
   'DraBornGate', 'DraBornGames/DraBornLand/Office',
   'DraBornGames/DraBornWorld', 'DraBornGames/DraBornVerse', 'DraBornGames/DraBornLand',
-  'DraBornGames/DraBornLands', 'DraBornGames/DraBornCraft', 'DraBornSurvival', 'DraBornSea', 'DraBornNews', 'DraBornOdds',
+  'DraBornGames/DraBornLands', 'DraBornGames/DraBornCraft', 'DraBornSurvival', 'DraBornRun', 'DraBornSea', 'DraBornNews', 'DraBornOdds',
   'DraBornOdds/App', 'DraBornPark', 'DraBornPortal', 'DraBornPortal/App',
   'DraBornSeries', 'DraBornStyle', 'DraBornBuy', 'DraBornZikir', 'DraBornAPK', 'draborngo', 'DraBornChalk',
   'DraBornStudio', 'DraBornStudio/Coconut-app', 'DraBornStudio/Banana-edits', 'DraBornStudio/clipboard-app'

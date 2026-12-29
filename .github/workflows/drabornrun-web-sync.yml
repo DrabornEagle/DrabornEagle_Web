@@ -1,0 +1,44 @@
+# DraBornRun oyununun hazır web dosyalarını (dist/) kendi klasörüne kopyalar.
+# Oyun deposunda yeni sürüm çıkınca en geç bir saat içinde www.draborneagle.com/DraBornRun da güncellenir.
+name: DraBornRun web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: drabornrun-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/checkout@v5
+        with:
+          repository: DrabornEagle/DraBornRun
+          path: oyun
+          persist-credentials: false
+      - name: Doğrula, kopyala ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          node -e '
+            const fs=require("fs"),c=require("crypto"),v=JSON.parse(fs.readFileSync("oyun/dist/version.json","utf8"));
+            for(const [f,q] of Object.entries(v.files)){const h=c.createHash("sha256").update(fs.readFileSync("oyun/dist/"+f)).digest("hex");if(h!==q)throw new Error(f+" sürüm kaydıyla uyuşmuyor");}
+            console.log("sürüm",v.version,v.build,Object.keys(v.files).length,"dosya doğrulandı")'
+          rsync -a --delete oyun/dist/ DraBornRun/
+          rm -rf oyun
+          git add -A DraBornRun
+          if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "build(drabornrun): $(node -p "require('./DraBornRun/version.json').build")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main
