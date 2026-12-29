@@ -1,5 +1,5 @@
 # DraBornRun oyununun hazır web dosyalarını (dist/) kendi klasörüne kopyalar.
-# Oyun deposunda yeni sürüm çıkınca en geç bir saat içinde www.draborneagle.com/DraBornRun da güncellenir.
+# Oyun deposunda yeni sürüm çıkınca en geç bir saat içinde www.draborneagle.com/DraBornGames/DraBornRun da güncellenir.
 name: DraBornRun web sync
 on:
   workflow_dispatch:
@@ -20,7 +20,9 @@ jobs:
         with: { ref: main }
       - uses: actions/checkout@v5
         with:
-          repository: DrabornEagle/DraBornRun
+          repository: DrabornEagle/DraBornGames
+          ref: main
+          sparse-checkout: DraBornRun/dist
           path: oyun
           persist-credentials: false
       - name: Doğrula, kopyala ve yayınla
@@ -29,16 +31,19 @@ jobs:
         run: |
           set -euo pipefail
           node -e '
-            const fs=require("fs"),c=require("crypto"),v=JSON.parse(fs.readFileSync("oyun/dist/version.json","utf8"));
-            for(const [f,q] of Object.entries(v.files)){const h=c.createHash("sha256").update(fs.readFileSync("oyun/dist/"+f)).digest("hex");if(h!==q)throw new Error(f+" sürüm kaydıyla uyuşmuyor");}
+            const fs=require("fs"),c=require("crypto"),v=JSON.parse(fs.readFileSync("oyun/DraBornRun/dist/version.json","utf8"));
+            for(const [f,q] of Object.entries(v.files)){const h=c.createHash("sha256").update(fs.readFileSync("oyun/DraBornRun/dist/"+f)).digest("hex");if(h!==q)throw new Error(f+" sürüm kaydıyla uyuşmuyor");}
             console.log("sürüm",v.version,v.build,Object.keys(v.files).length,"dosya doğrulandı")'
-          rsync -a --delete oyun/dist/ DraBornRun/
+          rsync -a --delete --exclude='/info/' --exclude='/privacy/' --exclude='/terms/' --exclude='/support/' --exclude='/account-deletion/' --exclude='/assets/stil.css' --exclude='/assets/hesap-sil.js' oyun/DraBornRun/dist/ DraBornGames/DraBornRun/
+          for page in info privacy terms support account-deletion; do test -s "DraBornGames/DraBornRun/$page/index.html"; done
+          test -s DraBornGames/DraBornRun/assets/stil.css
+          test -s DraBornGames/DraBornRun/assets/hesap-sil.js
           rm -rf oyun
-          git add -A DraBornRun
+          git add -A DraBornGames/DraBornRun
           if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m "build(drabornrun): $(node -p "require('./DraBornRun/version.json').build")"
+          git commit -m "build(drabornrun): $(node -p "require('./DraBornGames/DraBornRun/version.json').build")"
           git pull --rebase origin main
           git push origin HEAD:main
           gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main

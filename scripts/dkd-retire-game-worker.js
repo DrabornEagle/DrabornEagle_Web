@@ -2,7 +2,7 @@
 self.addEventListener('install', event => event.waitUntil(self.skipWaiting()));
 self.addEventListener('activate', event => event.waitUntil((async () => {
   const scope = new URL(self.registration.scope);
-  if (!/^\/DraBorn(?:World|Verse|Lands|Land\/Office)\/$/.test(scope.pathname)) return;
+  if (!/^\/DraBorn(?:Run|Runner|Platform|World|Verse|Lands|Land\/Office)\/$/.test(scope.pathname)) return;
   await self.registration.unregister();
   const clients = await self.clients.matchAll({type:'window', includeUncontrolled:true});
   await Promise.all(clients.map(client => {

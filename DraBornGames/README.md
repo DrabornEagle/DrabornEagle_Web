@@ -6,7 +6,7 @@ Oyun platformu: https://www.draborneagle.com/DraBornGames/
 - Shift Error: `shifterror/` — mevcut oyunun eksiksiz açılmış HTML dosyası.
 - Eski `Games/` adreslerinde yalnızca geriye uyumluluk yönlendirmeleri bulunur.
 
-DraBornSurvival ve DraBornPlatform site kökündeki adreslerini kullanır.
+DraBornSurvival site kökündeki adresini kullanır. DraBornRun, DraBornRunner ve DraBornPlatform bu klasördedir. Run bilgi sayfası DraBornRun/info/ altında yer alır.
 DraBornWorld, DraBornVerse, DraBornLand, DraBornLands ve DraBornCraft bu
 klasörde kendi adlarıyla yayımlanır. Office, DraBornLand/Office altında
 çalışır. Kaynaklar [DraBornGames](https://github.com/DrabornEagle/DraBornGames)

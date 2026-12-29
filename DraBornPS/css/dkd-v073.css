@@ -152,6 +152,8 @@ body.dkd-mobile-ui .mobile-nav-item{color:#a4b7d4}
 body.dkd-mobile-ui .mobile-nav-item.active{color:#bceaff;background:transparent}
 body.dkd-mobile-ui .mobile-nav-item.mobile-ps{background:linear-gradient(145deg,#fcfeff,#90d5ff);color:#091832;box-shadow:0 0 22px #5db8ff2e}
 #game-host .external-game-bar{left:50%;top:max(6px,env(safe-area-inset-top));transform:translateX(-50%);opacity:.74}
+/* Run's timer occupies the center of the HUD. */
+#game-host .external-game-frame[src="/DraBornGames/DraBornRun/"] + .external-game-bar{left:calc(50% + min(16vw,140px))}
 #game-host .external-game-bar button{min-height:32px;font:600 12px var(--dkd-face);gap:7px;padding:6px 13px}
 #game-host .external-game-bar .icon{width:16px;height:16px}
 #game-host .external-game-brand{display:none}

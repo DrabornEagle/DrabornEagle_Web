@@ -21,7 +21,8 @@ test('The home carousel and games portal start with Survival, Run, Runner and Pl
   assert.equal(new Set(DKD.catalog.map(game=>game.id)).size, DKD.catalog.length);
   for (const game of games) {
     assert.ok(game.external && game.installed);
-    assert.equal(game.externalUrl, '/' + game.title + '/');
+    const prefix = game.id === 'drabornsurvival' ? '/' : '/DraBornGames/';
+    assert.equal(game.externalUrl, prefix + game.title + '/');
     assert.ok(read('.' + game.externalUrl + 'index.html').length);
     const art = DKD.artMap[game.art];
     assert.ok(read(art.startsWith('/') ? '.' + art : 'DraBornPS/' + art).length);
@@ -49,8 +50,8 @@ test('Projects opens on Sea and uses the requested order, covers and destination
 });
 
 for (const [path, manifest] of [
-  ['DraBornSurvival','version'], ['DraBornPlatform','version'],
-  ['DraBornRun','version'], ['DraBornRunner','manifest'],
+  ['DraBornSurvival','version'], ['DraBornGames/DraBornPlatform','version'],
+  ['DraBornGames/DraBornRun','version'], ['DraBornGames/DraBornRunner','manifest'],
   ['DraBornGames/DraBornVerse','client'], ['DraBornGames/DraBornLands','version']
 ]) {
   test(path + ' matches the offline updater manifest', () => {

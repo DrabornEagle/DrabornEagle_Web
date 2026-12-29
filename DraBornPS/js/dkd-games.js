@@ -10,25 +10,25 @@ DKD.catalog.unshift(
     id: 'drabornrun', title: 'DraBornRun', art: 'run',
     tag: 'Platformer', subtitle: 'Her kapı yeni bir boyut.', multiplayer: true,
     description: 'Neon tünellerden piksel dünyalarına koş. Her kapıda değişen parkurda devlerden kaç.',
-    price: 0, size: 0, accent: '#5aeaff', installed: true, external: true, externalUrl: '/DraBornRun/'
+    price: 0, size: 0, accent: '#5aeaff', installed: true, external: true, externalUrl: '/DraBornGames/DraBornRun/', keepConsoleBar: true
   },
   {
     id: 'drabornrunner', title: 'DraBornRunner', art: 'runner',
     tag: 'Platformer', subtitle: 'Gök adalarında kovalamaca.', multiplayer: true,
     description: 'Gök adaları arasında sıçra, gizli yolları keşfet ve arkadaşlarınla Ay Canavarı’ndan kaç.',
-    price: 0, size: 0, accent: '#ffac69', installed: true, external: true, externalUrl: '/DraBornRunner/'
+    price: 0, size: 0, accent: '#ffac69', installed: true, external: true, externalUrl: '/DraBornGames/DraBornRunner/'
   },
   {
     id: 'drabornplatform', title: 'DraBornPlatform', art: 'platform',
     tag: 'Platformer', subtitle: 'Gökyüzü Macerası', multiplayer: true,
     description: 'Gökyüzü adalarında arkadaşlarınla yarış, kristalleri topla ve Ay Canavarı’ndan kaç.',
-    price: 0, size: 0, accent: '#ffc679', installed: true, external: true, externalUrl: '/DraBornPlatform/'
+    price: 0, size: 0, accent: '#ffc679', installed: true, external: true, externalUrl: '/DraBornGames/DraBornPlatform/'
   }
 );
 DKD.artMap.survival = 'assets/wallpapers/dkd-survival-v073.webp';
 DKD.artMap.run = 'assets/wallpapers/dkd-run.webp';
 DKD.artMap.runner = 'assets/wallpapers/dkd-runner.webp';
-DKD.artMap.platform = '/DraBornPlatform/art/islands.webp';
+DKD.artMap.platform = '/DraBornGames/DraBornPlatform/art/islands.webp';
 DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'last-mile', 'shift-error'];
 DKD.byFeatured = (first, second) => {
   const rank = game => {

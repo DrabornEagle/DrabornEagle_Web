@@ -1,6 +1,26 @@
 {
   "rewrites": [
     {
+      "source": "/DraBornPlatform/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornPlatform/:path*",
+      "destination": "/DraBornGames/DraBornPlatform/:path*"
+    },
+    {
+      "source": "/DraBornRunner/sw.js",
+      "destination": "/scripts/dkd-retire-game-worker.js"
+    },
+    {
+      "source": "/DraBornRunner/:path*",
+      "destination": "/DraBornGames/DraBornRunner/:path*"
+    },
+    {
+      "source": "/DraBornRun/:path*",
+      "destination": "/DraBornGames/DraBornRun/:path*"
+    },
+    {
       "source": "/DraBornWorld/sw.js",
       "destination": "/scripts/dkd-retire-game-worker.js"
     },
@@ -573,6 +593,36 @@
     {
       "source": "/DraBornLand/Office/index.html",
       "destination": "/DraBornGames/DraBornLand/Office/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornRun",
+      "destination": "/DraBornGames/DraBornRun/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornRun/index.html",
+      "destination": "/DraBornGames/DraBornRun/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornRunner",
+      "destination": "/DraBornGames/DraBornRunner/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornRunner/index.html",
+      "destination": "/DraBornGames/DraBornRunner/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornPlatform",
+      "destination": "/DraBornGames/DraBornPlatform/",
+      "permanent": true
+    },
+    {
+      "source": "/DraBornPlatform/index.html",
+      "destination": "/DraBornGames/DraBornPlatform/",
       "permanent": true
     }
   ],

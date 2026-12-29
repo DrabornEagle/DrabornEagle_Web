@@ -1,7 +1,7 @@
 // Generate aliases only in the Pages output. The repository stores one copy of each game.
 import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
-for (const name of ['DraBornWorld','DraBornVerse','DraBornLand','DraBornLand/Office','DraBornLands','DraBornCraft']) {
+for (const name of ['DraBornRun','DraBornRunner','DraBornPlatform','DraBornWorld','DraBornVerse','DraBornLand','DraBornLand/Office','DraBornLands','DraBornCraft']) {
   const path = '/DraBornGames/' + name + '/';
   const previous = new URL(name + '/', root);
   await readFile(new URL('.' + path + 'index.html', root));
@@ -18,7 +18,7 @@ for (const name of ['DraBornWorld','DraBornVerse','DraBornLand','DraBornLand/Off
 <script>location.replace("${path}" + location.search + location.hash)</script>
 <noscript><meta http-equiv="refresh" content="0;url=${path}"></noscript>
 <a href="${path}">${name} oyununa geç</a></html>`);
-  if (!['DraBornLand','DraBornCraft'].includes(name)) {
+  if (!['DraBornLand','DraBornCraft','DraBornRun'].includes(name)) {
     await copyFile(new URL('dkd-retire-game-worker.js', import.meta.url), new URL('sw.js', previous));
   }
 }

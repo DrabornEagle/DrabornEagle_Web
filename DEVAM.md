@@ -4,8 +4,10 @@ Son güncelleme: 2026-12-29
 
 ## Durum
 
+- Run, Runner ve Platform artık DraBornGames altında. Run eşitlemesi DraBornGames/DraBornRun/dist içinden yapılır. Bilgi sayfaları ve ortak dosyalar eşitleme dışında tutulur.
+
 - DraBornRun v0.2 `/DraBornRun/` adresinde yayında (yapı 261229.1119).
-- `drabornrun-web-sync.yml` oyun deposundaki `dist/` klasörünü kopyalar. Her saatin 27. dakikasına kurulu, ama GitHub geciktirebilir (benzer DraBornSurvival akışı yaklaşık 8 saatte bir çalışıyor).
+- `drabornrun-web-sync.yml` oyun deposundaki `DraBornRun/dist/` klasörünü kopyalar. Her saatin 27. dakikasına kurulu, ama GitHub geciktirebilir (benzer DraBornSurvival akışı yaklaşık 8 saatte bir çalışıyor).
 - Eşitleme 2026-12-29 11:25 UTC'de elle başlatıldı; yeni yapıyı siteye yazdı ve Pages yayınını başlattı, ikisi de başarılı. Hemen eşitlemek için Actions, "DraBornRun web sync", "Run workflow".
 - DraBornPS Games ve DraBornGames artık DraBornSurvival, DraBornRun, DraBornRunner ve DraBornPlatform ile başlıyor. İki yeni konsol kapağı `DraBornPS/assets/wallpapers/` altında.
 - `CLAUDE.md` ve bu dosya oluşturuldu.

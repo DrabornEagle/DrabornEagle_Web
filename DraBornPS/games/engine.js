@@ -32,7 +32,9 @@ DKD.launch=id=>{
  DKD.audio?.pauseMusic?.();DKD.stopGame();DKD.closeModal();DKD.closeCC(false);
  const host=document.getElementById('game-host');
  if(game.external&&game.externalUrl){
-  host.innerHTML=`<section class="external-game-session"><iframe class="external-game-frame" src="${game.externalUrl}" title="${DKD.escape(game.title)}" allow="fullscreen; autoplay; gamepad"></iframe><div class="external-game-bar"><button data-action="home" aria-label="DraBornPS Home">${DKD.icon('ps')}<span>DraBornPS</span></button><span class="external-game-brand">DraBorn<b>Games</b> · ${DKD.escape(game.title)}</span></div></section>`;
+  // Some touch games request fullscreen automatically, covering the console's Home button.
+  const fullscreenPolicy = game.keepConsoleBar ? "fullscreen 'none'" : "fullscreen";
+  host.innerHTML=`<section class="external-game-session"><iframe class="external-game-frame" src="${game.externalUrl}" title="${DKD.escape(game.title)}" allow="${fullscreenPolicy}; autoplay; gamepad"></iframe><div class="external-game-bar"><button data-action="home" aria-label="DraBornPS Home">${DKD.icon('ps')}<span>DraBornPS</span></button><span class="external-game-brand">DraBorn<b>Games</b> · ${DKD.escape(game.title)}</span></div></section>`;
   host.hidden=false;
  }else{
   const session=new DKD.GameSession(game);DKD.sessions[id]=session;DKD.activeSession=session;host.append(session.root);session.root.hidden=false;host.hidden=false;
