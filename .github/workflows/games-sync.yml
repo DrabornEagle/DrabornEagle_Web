@@ -1,0 +1,79 @@
+name: DraBornGames web
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 * * * *'
+  push:
+    branches: [work/unified-web-20261229]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: games-web
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/work/unified-web-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with:
+          repository: DrabornEagle/DraBornGames
+          ref: ${{ github.ref == 'refs/heads/main' && 'main' || '8a28e6766533d115a61a73caf27e2c69427e72e4' }}
+          path: source-games
+          persist-credentials: false
+          sparse-checkout: |
+            DraBornVerse/dist
+            DraBornRunner/dist
+            DraBornPlatform/dist
+            DraBornLand/dist
+            DraBornWorld/web
+            DraBornCraft/release/web
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Verify and synchronize game packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for game in DraBornVerse DraBornRunner DraBornPlatform DraBornLand DraBornWorld DraBornCraft; do
+            target="DraBornGames/$game"
+            case "$game" in
+              DraBornCraft) package=release/web ;;
+              DraBornWorld) package=web ;;
+              *) package=dist ;;
+            esac
+            origin="source-games/$game/$package"
+            test -s "$origin/index.html"
+            test -z "$(find "$origin" -type l -print -quit)"
+            revision=$(git -C source-games rev-parse "HEAD:$game/$package")
+            if [[ -f ".github/game-revisions/$game" && "$(cat ".github/game-revisions/$game")" == "$revision" ]]; then continue; fi
+            if [[ $game == DraBornVerse || $game == DraBornRunner || $game == DraBornPlatform ]]; then
+              node scripts/dkd-verify-game.mjs "$game" "$origin"
+            fi
+            rsync -a --delete --exclude='/Office/' --exclude='/source.json' "$origin/" "$target/"
+            if [[ $game == DraBornLand ]]; then
+              test -s "$target/Office/index.html"
+              git diff --exit-code -- "$target/Office"
+              printf '{"repository":"DrabornEagle/DraBornGames","path":"DraBornLand","commit":"%s"}\n' "$(git -C source-games rev-parse HEAD)" > "$target/source.json"
+            fi
+            mkdir -p .github/game-revisions
+            echo "$revision" > ".github/game-revisions/$game"
+            git add -A "$target" ".github/game-revisions/$game"
+          done
+          git diff --cached --quiet && exit 0
+          rm -rf source-games
+          node scripts/dkd-search-identity.mjs
+          git add -u DraBornGames/DraBorn{Land,World,Craft}/index.html
+          node scripts/dkd-search-structured-data.mjs
+          node scripts/dkd-search-sitemap.mjs
+          git add sitemap.xml
+          node --test scripts/*.test.mjs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Sync verified game clients from DraBornGames'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+          if [[ $GITHUB_REF_NAME == main ]]; then gh workflow run dkd_company_pages.yml --ref main; fi
