@@ -3,8 +3,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '13 * * * *'
-  push:
-    branches: [work/unified-web-20261229]
 permissions:
   contents: write
   actions: write
@@ -13,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sync:
-    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/work/unified-web-20261229'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -21,7 +19,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           repository: DrabornEagle/DraBornGames
-          ref: ${{ github.ref == 'refs/heads/main' && 'main' || '8a28e6766533d115a61a73caf27e2c69427e72e4' }}
+          ref: main
           path: source-games
           persist-credentials: false
           sparse-checkout: |
