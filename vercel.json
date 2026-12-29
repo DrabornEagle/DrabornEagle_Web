@@ -53,10 +53,6 @@
       "destination": "/DraBornGames/DraBornLands/:path*"
     },
     {
-      "source": "/DraBornCraft/:path*",
-      "destination": "/DraBornGames/DraBornCraft/:path*"
-    },
-    {
       "source": "/DraBornQuiz",
       "destination": "/DraBornQuiz/play.html"
     },
@@ -573,16 +569,6 @@
     {
       "source": "/DraBornLands/index.html",
       "destination": "/DraBornGames/DraBornLands/",
-      "permanent": true
-    },
-    {
-      "source": "/DraBornCraft",
-      "destination": "/DraBornGames/DraBornCraft/",
-      "permanent": true
-    },
-    {
-      "source": "/DraBornCraft/index.html",
-      "destination": "/DraBornGames/DraBornCraft/",
       "permanent": true
     },
     {

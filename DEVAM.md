@@ -4,6 +4,9 @@ Son güncelleme: 2026-12-29
 
 ## Durum
 
+- DraBornCraft v0.1 `/DraBornCraft/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft` deposudur; burada elle düzenleme. `draborncraft-web-sync.yml` her saatin 41. dakikasına kurulu (GitHub geciktirebilir), hemen eşitlemek için Actions, "DraBornCraft web sync", "Run workflow".
+- `/DraBornCraft/` artık gerçek bir sayfa: `dkd-legacy-games.mjs`, `vercel.json` ve `games-sync.yml` içindeki eski yönlendirme ve kopyalama kaldırıldı. `dkd-search-identity.mjs` bu sayfayı olduğu gibi bırakır, çünkü launcher dosyayı özetinden doğrular.
+- DraBornCraft 2D Pixel ayrı bir oyundur, `/DraBornCraft2D-Pixel/` klasöründe durur. `/DraBornGames/DraBornCraft/` ona yönlendirir. DraBornGames sayfasında ikisinin de kartı var.
 - Run, Runner ve Platform artık DraBornGames altında. Run eşitlemesi DraBornGames/DraBornRun/dist içinden yapılır. Bilgi sayfaları ve ortak dosyalar eşitleme dışında tutulur.
 
 - DraBornRun v0.2 `/DraBornRun/` adresinde yayında (yapı 261229.1119).
@@ -16,5 +19,6 @@ Son güncelleme: 2026-12-29
 
 ## Sırada
 
+- `draborncraft-web-sync` akışının ilk çalışmasını kontrol et.
 - Google Play'e ilk yüklemeden sonra Play uygulama imzalama anahtarının SHA-256 özetini `.well-known/assetlinks.json` içindeki `com.draborneagle.run` kaydına ekle (eskisini silmeden).
 - `drabornrun-web-sync` akışının zamanlanmış ilk çalışmasını kontrol et.

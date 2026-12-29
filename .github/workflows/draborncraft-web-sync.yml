@@ -1,0 +1,48 @@
+# DraBornCraft oyununun hazır web dosyalarını (dist/) sitedeki DraBornCraft klasörüne kopyalar.
+# Oyun deposuna yeni sürüm girince en geç birkaç saat içinde www.draborneagle.com/DraBornCraft da güncellenir.
+# Beklemeden eşitlemek için: Actions, "DraBornCraft web sync", "Run workflow".
+name: DraBornCraft web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: draborncraft-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/checkout@v5
+        with:
+          repository: DrabornEagle/DraBornCraft
+          sparse-checkout: dist
+          path: oyun
+          persist-credentials: false
+      - name: Doğrula, kopyala ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s oyun/dist/index.html
+          test -z "$(find oyun/dist -type l -print -quit)"
+          node -e '
+            const fs=require("fs"),c=require("crypto"),d="oyun/dist/",m=JSON.parse(fs.readFileSync(d+"manifest.json","utf8"));
+            for(const f of m.files){const h=c.createHash("sha256").update(fs.readFileSync(d+f.p)).digest("hex");if(h!==f.h)throw new Error(f.p+" sürüm kaydıyla uyuşmuyor");}
+            console.log("sürüm",m.version,m.build,m.files.length,"dosya doğrulandı")'
+          rsync -a --delete oyun/dist/ DraBornCraft/
+          rm -rf oyun
+          git add -A DraBornCraft
+          if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "build(draborncraft): $(node -p "const m=require('./DraBornCraft/manifest.json');m.version+' '+m.build")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main

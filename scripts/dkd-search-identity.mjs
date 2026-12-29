@@ -72,7 +72,7 @@ const dkdAlternateFiles = new Map([
 // These packages check index.html byte-for-byte in the offline updater.
 // Validate their canonical and structured data, and keep the exact published HTML.
 const dkdVerifiedGamePages = new Set([
-  'DraBornSurvival/', 'DraBornGames/DraBornRun/', 'DraBornGames/DraBornVerse/', 'DraBornGames/DraBornLands/'
+  'DraBornSurvival/', 'DraBornCraft/', 'DraBornGames/DraBornRun/', 'DraBornGames/DraBornVerse/', 'DraBornGames/DraBornLands/'
 ].map(dkdPath => dkdHome + dkdPath));
 
 export function dkdApplyIdentity(dkdHtml, dkdUrl) {

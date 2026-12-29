@@ -28,7 +28,6 @@ jobs:
             DraBornPlatform/dist
             DraBornLand/dist
             DraBornWorld/web
-            DraBornCraft/release/web
       - uses: actions/setup-node@v5
         with:
           node-version: 24
@@ -37,10 +36,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for game in DraBornVerse DraBornRunner DraBornPlatform DraBornLand DraBornWorld DraBornCraft; do
+          for game in DraBornVerse DraBornRunner DraBornPlatform DraBornLand DraBornWorld; do
             target="DraBornGames/$game"
             case "$game" in
-              DraBornCraft) package=release/web ;;
               DraBornWorld) package=web ;;
               *) package=dist ;;
             esac
@@ -65,7 +63,7 @@ jobs:
           git diff --cached --quiet && exit 0
           rm -rf source-games
           node scripts/dkd-search-identity.mjs
-          git add -u DraBornGames/DraBorn{Land,World,Craft}/index.html
+          git add -u DraBornGames/DraBorn{Land,World}/index.html
           node scripts/dkd-search-structured-data.mjs
           node scripts/dkd-search-sitemap.mjs
           git add sitemap.xml

@@ -7,8 +7,10 @@ Oyun platformu: https://www.draborneagle.com/DraBornGames/
 - Eski `Games/` adreslerinde yalnızca geriye uyumluluk yönlendirmeleri bulunur.
 
 DraBornSurvival site kökündeki adresini kullanır. DraBornRun, DraBornRunner ve DraBornPlatform bu klasördedir. Run bilgi sayfası DraBornRun/info/ altında yer alır.
-DraBornWorld, DraBornVerse, DraBornLand, DraBornLands ve DraBornCraft bu
-klasörde kendi adlarıyla yayımlanır. Office, DraBornLand/Office altında
+DraBornWorld, DraBornVerse, DraBornLand ve DraBornLands bu
+klasörde kendi adlarıyla yayımlanır. DraBornCraft site kökündeki /DraBornCraft/
+adresindedir ve kendi deposundan eşitlenir. Bu klasördeki DraBornCraft/ sayfası
+DraBornCraft 2D Pixel sürümüne yönlendirir. Office, DraBornLand/Office altında
 çalışır. Kaynaklar [DraBornGames](https://github.com/DrabornEagle/DraBornGames)
 deposundadır. DraBornLands için arşivden kurtarılan web sürümü kullanılır.
 

@@ -34,6 +34,7 @@ test('The home carousel and games portal start with Survival, Run, Runner and Pl
   for (const name of ['World','Verse','Land','Lands','Craft','Land/Office']) {
     assert.ok(links.includes('./DraBorn'+name+'/'));
   }
+  assert.ok(links.includes('/DraBornCraft/'));
   for (const link of links) {
     assert.ok(existsSync(new URL(link.startsWith('/') ? '.'+link+'index.html' : 'DraBornGames/'+link+'index.html', root)),link);
   }
@@ -66,3 +67,13 @@ for (const [path, manifest] of [
     }
   });
 }
+
+test('DraBornCraft matches the launcher manifest', () => {
+  const {files} = JSON.parse(read('DraBornCraft/manifest.json'));
+  assert.ok(files.some(file => file.p === 'index.html'));
+  for (const {p, h, s} of files) {
+    const data = read('DraBornCraft/' + p);
+    assert.equal(createHash('sha256').update(data).digest('hex'), h, p);
+    assert.equal(data.length, s, p);
+  }
+});
