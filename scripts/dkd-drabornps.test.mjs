@@ -13,15 +13,15 @@ for (const name of ['catalog','dkd-games','projects']) {
 const {DKD} = context;
 const names = array => Array.from(array, entry=>entry.title);
 
-test('The home carousel and games portal start with Survival, Run, Runner and Platform', () => {
-  const order = ['DraBornSurvival','DraBornRun','DraBornRunner','DraBornPlatform'];
+test('The home carousel and games portal start with Survival, Craft-Pixel, Craft2D, Run, Runner and Platform', () => {
+  const order = ['DraBornSurvival','DraBornCraft-Pixel','DraBornCraft2D','DraBornRun','DraBornRunner','DraBornPlatform'];
   const games = DKD.catalog.slice(0,order.length);
   assert.deepEqual(names(games), order);
   assert.deepEqual(Array.from(games, game=>game.id),Array.from(DKD.featuredGames.slice(0,order.length)));
   assert.equal(new Set(DKD.catalog.map(game=>game.id)).size, DKD.catalog.length);
   for (const game of games) {
     assert.ok(game.external && game.installed);
-    const prefix = game.id === 'drabornsurvival' ? '/' : '/DraBornGames/';
+    const prefix = ['drabornsurvival','draborncraft-pixel','draborncraft2d'].includes(game.id) ? '/' : '/DraBornGames/';
     assert.equal(game.externalUrl, prefix + game.title + '/');
     assert.ok(read('.' + game.externalUrl + 'index.html').length);
     const art = DKD.artMap[game.art];
@@ -67,12 +67,12 @@ for (const [path, manifest] of [
   });
 }
 
-test('DraBornCraft2D follows the first four games and matches its patch list', () => {
-  assert.equal(DKD.catalog[4].id, 'draborncraft2d');
-  assert.equal(DKD.catalog[4].externalUrl, '/DraBornCraft2D/');
+test('DraBornCraft2D follows Craft-Pixel and matches its patch list', () => {
+  assert.equal(DKD.catalog[2].id, 'draborncraft2d');
+  assert.equal(DKD.catalog[2].externalUrl, '/DraBornCraft2D/');
   assert.ok(read('DraBornPS/' + DKD.artMap.craft2d).length);
   const links = Array.from(read('DraBornGames/index.html').toString().matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
-  assert.equal(links[4], '/DraBornCraft2D/');
+  assert.equal(links[2], '/DraBornCraft2D/');
   const {files, build} = JSON.parse(read('DraBornCraft2D/manifest.json'));
   assert.ok(files.length > 50);
   assert.ok(read('DraBornCraft2D/index.html').toString().includes(`__BUILD="${build}"`));
@@ -83,12 +83,12 @@ test('DraBornCraft2D follows the first four games and matches its patch list', (
   }
 });
 
-test('DraBornCraft Pixel is sixth in both lists and its synced copy is complete', () => {
-  assert.equal(DKD.catalog[5].id, 'draborncraft-pixel');
-  assert.equal(DKD.catalog[5].externalUrl, '/DraBornCraft-Pixel/');
-  assert.ok(read('.' + DKD.artMap[DKD.catalog[5].art]).length);
+test('DraBornCraft Pixel is second in both lists and its synced copy is complete', () => {
+  assert.equal(DKD.catalog[1].id, 'draborncraft-pixel');
+  assert.equal(DKD.catalog[1].externalUrl, '/DraBornCraft-Pixel/');
+  assert.ok(read('.' + DKD.artMap[DKD.catalog[1].art]).length);
   const links = Array.from(read('DraBornGames/index.html').toString().matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
-  assert.equal(links[5], '/DraBornCraft-Pixel/');
+  assert.equal(links[1], '/DraBornCraft-Pixel/');
   assert.match(JSON.parse(read('DraBornCraft-Pixel/version.json')).build, /^\d{6}\.\d{4}$/);
   const page = read('DraBornCraft-Pixel/index.html').toString();
   for (const [, file] of page.matchAll(/(?:src|href)="\.\/([^"?#]+)"/g)) assert.ok(read('DraBornCraft-Pixel/' + file).length, file);

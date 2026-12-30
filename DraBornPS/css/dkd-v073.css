@@ -345,3 +345,6 @@ body.dkd-mobile-ui #screen .project-tile .tile-label{display:none}
 #console.reduced-motion .dkd-front *{animation:none!important;transition:none!important}
 #console.high-contrast .dkd-copy{color:#fff;text-shadow:0 1px 4px #000}
 #console.high-contrast .dkd-scene{opacity:.68}
+
+[data-game="draborncraft-pixel"] .dkd-wordmark strong,
+[data-id="draborncraft-pixel"] .dkd-cover-name strong{font-size:.84em;white-space:nowrap}
