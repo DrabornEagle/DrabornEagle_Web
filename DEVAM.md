@@ -6,10 +6,10 @@ Son güncelleme: 2026-12-30
 
 - DraBornCraft Pixel v0.1 `/DraBornCraft-Pixel/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft-Pixel` deposu, burada elle düzenlenmez.
 - `draborncraft-pixel-web-sync.yml` oyun deposunun son GitHub yayınını indirir, SHA-256 ile doğrular ve klasörü yeniler (15 dakikada bir, ya da elle). Yayın yokken hiçbir şeye dokunmaz. İlk yayın oyun deposunda Actions, "Yayın", "Run workflow" ile açılır.
-- DraBornPS ve DraBornGames sıralamasında ikinci oyun DraBornCraft-Pixel. Kapağı kendi klasöründeki `art/umbrax.webp`.
+- DraBornPS ve DraBornGames sıralamasında ikinci oyun DraBornCraft-Pixel. Kapağı `DraBornPS/assets/wallpapers/dkd-craft-umbrax.webp`.
 - DraBornCraft2D v0.1 `/DraBornCraft2D/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft2D` deposu, burada elle düzenlenmez.
 - `draborncraft2d-web-sync.yml` oyun deposunun `live` dalını kopyalar (her saatin 41. dakikası, ya da elle). `live` dalı 2026-12-30'da oluştu.
-- DraBornPS ve DraBornGames sıralamasında üçüncü oyun DraBornCraft2D. Kapağı `DraBornPS/assets/wallpapers/dkd-craft2d.webp`.
+- DraBornPS ve DraBornGames sıralamasında üçüncü oyun DraBornCraft2D. Kapağı `DraBornPS/assets/wallpapers/dkd-craft2d-gokyutan.webp`.
 - `assetlinks.json` içine `com.draborneagle.craft2d` kaydı eklendi.
 - DraBornGames'teki DraBornCraft kartının kapağı `DraBornPS/assets/wallpapers/dkd-craft-pixel.webp`, kart Pixel oyununa yönlenir.
 - `DraBornCraft2D-Pixel` ayrı bir oyundur, bu işte dokunulmadı.

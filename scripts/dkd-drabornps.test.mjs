@@ -86,7 +86,7 @@ test('DraBornCraft2D follows Craft-Pixel and matches its patch list', () => {
 test('DraBornCraft Pixel is second in both lists and its synced copy is complete', () => {
   assert.equal(DKD.catalog[1].id, 'draborncraft-pixel');
   assert.equal(DKD.catalog[1].externalUrl, '/DraBornCraft-Pixel/');
-  assert.ok(read('.' + DKD.artMap[DKD.catalog[1].art]).length);
+  assert.ok(read('DraBornPS/' + DKD.artMap[DKD.catalog[1].art]).length);
   const links = Array.from(read('DraBornGames/index.html').toString().matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
   assert.equal(links[1], '/DraBornCraft-Pixel/');
   assert.match(JSON.parse(read('DraBornCraft-Pixel/version.json')).build, /^\d{6}\.\d{4}$/);

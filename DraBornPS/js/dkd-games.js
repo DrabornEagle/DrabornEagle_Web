@@ -41,8 +41,8 @@ DKD.artMap.survival = 'assets/wallpapers/dkd-survival-v073.webp';
 DKD.artMap.run = 'assets/wallpapers/dkd-run.webp';
 DKD.artMap.runner = 'assets/wallpapers/dkd-runner.webp';
 DKD.artMap.platform = '/DraBornGames/DraBornPlatform/art/islands.webp';
-DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d.webp';
-DKD.artMap.craftpixel3 = '/DraBornCraft-Pixel/art/umbrax.webp';
+DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d-gokyutan.webp';
+DKD.artMap.craftpixel3 = 'assets/wallpapers/dkd-craft-umbrax.webp';
 DKD.featuredGames = ['drabornsurvival', 'draborncraft-pixel', 'draborncraft2d', 'drabornrun', 'drabornrunner', 'drabornplatform', 'last-mile', 'shift-error'];
 DKD.byFeatured = (first, second) => {
   const rank = game => {

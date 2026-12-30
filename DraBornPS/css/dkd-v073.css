@@ -348,3 +348,11 @@ body.dkd-mobile-ui #screen .project-tile .tile-label{display:none}
 
 [data-game="draborncraft-pixel"] .dkd-wordmark strong,
 [data-id="draborncraft-pixel"] .dkd-cover-name strong{font-size:.84em;white-space:nowrap}
+.dkd-front[data-game="draborncraft-pixel"] .dkd-scene img{object-position:66% 24%}
+.dkd-front[data-game="draborncraft2d"] .dkd-scene img{object-position:74% 12%}
+@media(max-width:900px) and (orientation:portrait){
+  .dkd-front:is([data-game="draborncraft-pixel"],[data-game="draborncraft2d"]) .dkd-scene{
+    top:11%;height:47%;mask-image:linear-gradient(transparent,#000 16%,#000 60%,transparent)
+  }
+  .dkd-front[data-game="draborncraft2d"] .dkd-scene img{object-position:83% top}
+}
