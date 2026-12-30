@@ -7,6 +7,18 @@ DKD.catalog.unshift(
     price: 0, size: 0, accent: '#8de7ff', installed: true, external: true, externalUrl: '/DraBornSurvival/'
   },
   {
+    id: 'draborncraft-pixel', title: 'DraBornCraft-Pixel', art: 'craftpixel3',
+    tag: 'Survival', subtitle: 'Üç boyut, tek dünya.', multiplayer: true,
+    description: 'Aynı dünyayı 2D, 2.5D ve 3D olarak oyna. Arkadaşına katıl, on bir dev bossla dövüş ve Dünya Yutan Umbrax’ı durdur.',
+    price: 0, size: 0, accent: '#ff9f3a', installed: true, external: true, externalUrl: '/DraBornCraft-Pixel/'
+  },
+  {
+    id: 'draborncraft2d', title: 'DraBornCraft2D', art: 'craft2d',
+    tag: 'Survival', subtitle: 'Dünyayı katla.', multiplayer: true,
+    description: '2D ile 2.5D arasında katlanan dünyada evini kur, arkadaşlarınla sekiz dev koruyucuyu yen ve Gökyutan’ı durdur.',
+    price: 0, size: 0, accent: '#ffb347', installed: true, external: true, externalUrl: '/DraBornCraft2D/'
+  },
+  {
     id: 'drabornrun', title: 'DraBornRun', art: 'run',
     tag: 'Platformer', subtitle: 'Her kapı yeni bir boyut.', multiplayer: true,
     description: 'Neon tünellerden piksel dünyalarına koş. Her kapıda değişen parkurda devlerden kaç.',
@@ -23,27 +35,15 @@ DKD.catalog.unshift(
     tag: 'Platformer', subtitle: 'Gökyüzü Macerası', multiplayer: true,
     description: 'Gökyüzü adalarında arkadaşlarınla yarış, kristalleri topla ve Ay Canavarı’ndan kaç.',
     price: 0, size: 0, accent: '#ffc679', installed: true, external: true, externalUrl: '/DraBornGames/DraBornPlatform/'
-  },
-  {
-    id: 'draborncraft2d', title: 'DraBornCraft2D', art: 'craft2d',
-    tag: 'Survival', subtitle: 'Dünyayı katla.', multiplayer: true,
-    description: '2D ile 2.5D arasında katlanan dünyada evini kur, arkadaşlarınla sekiz dev koruyucuyu yen ve Gökyutan’ı durdur.',
-    price: 0, size: 0, accent: '#ffb347', installed: true, external: true, externalUrl: '/DraBornCraft2D/'
-  },
-  {
-    id: 'draborncraft-pixel', title: 'DraBornCraft Pixel', art: 'craftpixel3',
-    tag: 'Survival', subtitle: 'Üç boyut, tek dünya.', multiplayer: true,
-    description: 'Aynı dünyayı 2D, 2.5D ve 3D olarak oyna. Arkadaşına katıl, on bir dev bossla dövüş ve Dünya Yutan Umbrax’ı durdur.',
-    price: 0, size: 0, accent: '#ff9f3a', installed: true, external: true, externalUrl: '/DraBornCraft-Pixel/'
   }
 );
 DKD.artMap.survival = 'assets/wallpapers/dkd-survival-v073.webp';
 DKD.artMap.run = 'assets/wallpapers/dkd-run.webp';
 DKD.artMap.runner = 'assets/wallpapers/dkd-runner.webp';
 DKD.artMap.platform = '/DraBornGames/DraBornPlatform/art/islands.webp';
-DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d.webp';
-DKD.artMap.craftpixel3 = '/DraBornCraft-Pixel/art/umbrax.webp';
-DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'draborncraft2d', 'draborncraft-pixel', 'last-mile', 'shift-error'];
+DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d-gokyutan.webp';
+DKD.artMap.craftpixel3 = 'assets/wallpapers/dkd-craft-umbrax.webp';
+DKD.featuredGames = ['drabornsurvival', 'draborncraft-pixel', 'draborncraft2d', 'drabornrun', 'drabornrunner', 'drabornplatform', 'last-mile', 'shift-error'];
 DKD.byFeatured = (first, second) => {
   const rank = game => {
     const position = DKD.featuredGames.indexOf(game.id || game);

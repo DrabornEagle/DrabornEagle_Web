@@ -345,3 +345,23 @@ body.dkd-mobile-ui #screen .project-tile .tile-label{display:none}
 #console.reduced-motion .dkd-front *{animation:none!important;transition:none!important}
 #console.high-contrast .dkd-copy{color:#fff;text-shadow:0 1px 4px #000}
 #console.high-contrast .dkd-scene{opacity:.68}
+
+[data-game="draborncraft-pixel"] .dkd-wordmark strong,
+[data-id="draborncraft-pixel"] .dkd-cover-name strong{font-size:.84em;white-space:nowrap}
+.dkd-front[data-game="draborncraft-pixel"] .dkd-scene img{object-position:66% 24%}
+.dkd-front[data-game="draborncraft2d"] .dkd-scene img{object-position:74% 12%}
+@media(max-width:900px) and (orientation:portrait){
+  .dkd-front:is([data-game="draborncraft-pixel"],[data-game="draborncraft2d"]) .dkd-scene{
+    top:11%;height:47%;mask-image:linear-gradient(transparent,#000 16%,#000 60%,transparent)
+  }
+  .dkd-front[data-game="draborncraft2d"] .dkd-scene img{object-position:83% top}
+}
+
+html,html:fullscreen,html::backdrop{background-color:var(--dkd-space);color-scheme:dark}
+body.dkd-mobile-ui #system-footer{background-color:var(--dkd-space)}
+.dkd-tools .dkd-mobile-fullscreen{display:none}
+@media(max-width:900px){
+  .dkd-tools .dkd-mobile-fullscreen{display:flex}
+  .dkd-mobile-fullscreen[aria-pressed="true"]{color:var(--dkd-ice);background:#94deff20}
+  .dkd-tools:has(.dkd-mobile-fullscreen){gap:.15em}
+}

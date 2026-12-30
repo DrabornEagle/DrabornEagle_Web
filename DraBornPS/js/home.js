@@ -7,6 +7,11 @@ DKD.consoleMark = () => `<svg class="dkd-mark" viewBox="0 0 62 41" fill="current
   <path d="M0 3h20l8 8h-15zM8 15h13l10 10 9-10h12L31 39zM62 3H41l-8 8h15z"/>
   <path d="M23 3h13l-5 5zM24 13h14l-7 8z" fill="#80deff"/>
 </svg>`;
+document.addEventListener('fullscreenchange', () => {
+  document.querySelectorAll('.dkd-mobile-fullscreen').forEach(button => {
+    button.setAttribute('aria-pressed', String(Boolean(document.fullscreenElement)));
+  });
+});
 DKD.topbar = () => `<header class="dkd-mast">
   <button class="dkd-signature" data-action="home" aria-label="DraBornPS Home">
     ${DKD.consoleMark()}<span>DraBorn<b>PS</b></span><small>v${document.documentElement.dataset.dkdVersion}</small>
@@ -16,6 +21,7 @@ DKD.topbar = () => `<header class="dkd-mast">
     <a class="dkd-support-tab" href="/Support/">Support</a>
   </nav>
   <div class="dkd-tools">
+    ${document.fullscreenEnabled ? `<button class="dkd-mobile-fullscreen" data-action="fullscreen" aria-label="Tam ekran" aria-pressed="${Boolean(document.fullscreenElement)}" title="Tam ekran">${DKD.icon('resize')}</button>` : ''}
     <button data-action="search" aria-label="Search">${DKD.icon('search')}</button>
     <button class="dkd-hub-link" data-action="welcome" aria-label="Welcome Hub">${DKD.icon('welcome')}</button>
     <button data-action="settings" aria-label="Settings">${DKD.icon('settings')}</button>

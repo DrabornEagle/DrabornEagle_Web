@@ -29,6 +29,6 @@ Sitenin ortak bir build adımı yoktur. Sığ klonda site haritası tarihleri ya
 
 - Eşitlenen klasörleri burada elle düzenleme (ör. `DraBornRun/`, `DraBornCraft-Pixel/`). Kaynak deposunda değiştir, eşitleme üzerine yazar.
 - Yeni sayfayı `scripts/dkd-search-sitemap.mjs` listesine ekle; sayfanın kendi canonical adresi olsun.
-- Oyun kartında mevcut `dkd-` sınıflarını kullan. Metinler Türkçe. İlk dört kartın sırası DraBornSurvival, DraBornRun, DraBornRunner ve DraBornPlatform. DraBornPS ile DraBornGames aynı sırayı kullanır.
+- Oyun kartında mevcut `dkd-` sınıflarını kullan. Metinler Türkçe. İlk altı kartın sırası DraBornSurvival, DraBornCraft-Pixel, DraBornCraft2D, DraBornRun, DraBornRunner ve DraBornPlatform. DraBornPS ile DraBornGames aynı sırayı kullanır.
 - `assetlinks.json` içindeki diğer uygulama kayıtlarını koru.
 - Şifre, anahtar ya da kullanıcı verisi ekleme.

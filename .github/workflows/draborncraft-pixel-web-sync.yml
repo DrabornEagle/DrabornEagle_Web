@@ -3,6 +3,10 @@
 name: DraBornCraft Pixel web sync
 on:
   workflow_dispatch:
+  # GitHub zamanlanmış çalıştırmaları saatlerce atlayabiliyor. Sitedeki sık çalışan akışlar bitince de denetler.
+  workflow_run:
+    workflows: ['DKD DrabornEagle public web', 'DraBornGames web', 'DraBornNews feed', 'DraBornBuy web sync', 'DraBornStyle web sync', 'DraBornSeries web sync', 'DraBornSurvival web sync', 'DraBornCraft2D web sync']
+    types: [completed]
   schedule:
     - cron: '7,22,37,52 * * * *'
 permissions:
