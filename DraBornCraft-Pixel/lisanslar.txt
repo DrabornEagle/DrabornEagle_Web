@@ -1,0 +1,15 @@
+DraBornCraft Pixel, aşağıdaki açık kaynaklı çalışmaları kullanır.
+
+three.js
+  MIT Lisansı. Telif hakkı three.js yazarları. https://github.com/mrdoob/three.js
+
+Jersey 10 yazı tipi
+  SIL Open Font License 1.1. https://fonts.google.com/specimen/Jersey+10
+
+Barlow Semi Condensed yazı tipi
+  SIL Open Font License 1.1. https://fonts.google.com/specimen/Barlow+Semi+Condensed
+
+FluidR3 GM ses bankası (müziklerin çalgı sesleri)
+  MIT Lisansı. Telif hakkı Frank Wen ve katkıda bulunanlar.
+
+Oyunun kodu, karakterleri, dokuları, muhafızları ve besteleri bu proje için sıfırdan üretildi.

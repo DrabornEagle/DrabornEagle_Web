@@ -29,6 +29,12 @@ DKD.catalog.unshift(
     tag: 'Survival', subtitle: 'Dünyayı katla.', multiplayer: true,
     description: '2D ile 2.5D arasında katlanan dünyada evini kur, arkadaşlarınla sekiz dev koruyucuyu yen ve Gökyutan’ı durdur.',
     price: 0, size: 0, accent: '#ffb347', installed: true, external: true, externalUrl: '/DraBornCraft2D/'
+  },
+  {
+    id: 'draborncraft-pixel', title: 'DraBornCraft Pixel', art: 'craftpixel3',
+    tag: 'Survival', subtitle: 'Üç boyut, tek dünya.', multiplayer: true,
+    description: 'Aynı dünyayı 2D, 2.5D ve 3D olarak oyna. Arkadaşına katıl, sekiz dev muhafızla dövüş ve Dünya Yutan Umbrax’ı durdur.',
+    price: 0, size: 0, accent: '#ff9f3a', installed: true, external: true, externalUrl: '/DraBornCraft-Pixel/'
   }
 );
 DKD.artMap.survival = 'assets/wallpapers/dkd-survival-v073.webp';
@@ -36,7 +42,8 @@ DKD.artMap.run = 'assets/wallpapers/dkd-run.webp';
 DKD.artMap.runner = 'assets/wallpapers/dkd-runner.webp';
 DKD.artMap.platform = '/DraBornGames/DraBornPlatform/art/islands.webp';
 DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d.webp';
-DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'draborncraft2d', 'last-mile', 'shift-error'];
+DKD.artMap.craftpixel3 = '/DraBornCraft-Pixel/art/umbrax.webp';
+DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'draborncraft2d', 'draborncraft-pixel', 'last-mile', 'shift-error'];
 DKD.byFeatured = (first, second) => {
   const rank = game => {
     const position = DKD.featuredGames.indexOf(game.id || game);

@@ -82,3 +82,14 @@ test('DraBornCraft2D follows the first four games and matches its patch list', (
     assert.equal(data.length, s, p);
   }
 });
+
+test('DraBornCraft Pixel is sixth in both lists and its synced copy is complete', () => {
+  assert.equal(DKD.catalog[5].id, 'draborncraft-pixel');
+  assert.equal(DKD.catalog[5].externalUrl, '/DraBornCraft-Pixel/');
+  assert.ok(read('.' + DKD.artMap[DKD.catalog[5].art]).length);
+  const links = Array.from(read('DraBornGames/index.html').toString().matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
+  assert.equal(links[5], '/DraBornCraft-Pixel/');
+  assert.match(JSON.parse(read('DraBornCraft-Pixel/version.json')).build, /^\d{6}\.\d{4}$/);
+  const page = read('DraBornCraft-Pixel/index.html').toString();
+  for (const [, file] of page.matchAll(/(?:src|href)="\.\/([^"?#]+)"/g)) assert.ok(read('DraBornCraft-Pixel/' + file).length, file);
+});

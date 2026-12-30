@@ -1,0 +1,35 @@
+# DraBornCraft Pixel'in yayınlanan web dosyalarını www.draborneagle.com/DraBornCraft-Pixel klasörüne kopyalar.
+# Kaynak: oyun deposundaki son GitHub yayını (Android launcher ile aynı manifest.json ve paketler).
+name: DraBornCraft Pixel web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: draborncraft-pixel-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: İndir, doğrula ve kopyala
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          node scripts/dkd-sync-draborncraft-pixel.mjs
+          git add -A DraBornCraft-Pixel
+          if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "build(draborncraft-pixel): $(node -p "require('./DraBornCraft-Pixel/version.json').build")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main
