@@ -18,5 +18,15 @@
         "E5:4F:54:9D:A7:9E:8B:22:E4:8A:E1:D9:C3:8F:4F:D7:75:6A:0F:28:74:79:3D:9F:1D:3A:BB:64:CC:CC:9B:EB"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.draborneagle.craft2d",
+      "sha256_cert_fingerprints": [
+        "83:8E:D5:BD:1C:34:EF:A4:9C:32:6D:06:06:C2:FD:C5:78:7C:4C:04:D7:5F:1B:0E:C0:79:9A:D9:4E:76:7C:1A"
+      ]
+    }
   }
 ]

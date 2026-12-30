@@ -1,0 +1,20 @@
+{
+  "name": "DraBornCraft2D",
+  "short_name": "DraBornCraft2D",
+  "description": "2D ile 2.5D arasında katlanan dünyada hayatta kalma ve üretim oyunu.",
+  "lang": "tr",
+  "id": "/DraBornCraft2D/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#06100f",
+  "theme_color": "#06100f",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any" },
+    { "src": "icon-mask.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable" }
+  ]
+}

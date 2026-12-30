@@ -66,3 +66,19 @@ for (const [path, manifest] of [
     }
   });
 }
+
+test('DraBornCraft2D follows the first four games and matches its patch list', () => {
+  assert.equal(DKD.catalog[4].id, 'draborncraft2d');
+  assert.equal(DKD.catalog[4].externalUrl, '/DraBornCraft2D/');
+  assert.ok(read('DraBornPS/' + DKD.artMap.craft2d).length);
+  const links = Array.from(read('DraBornGames/index.html').toString().matchAll(/class="dkd-art-link" href="([^"]+)"/g), match=>match[1]);
+  assert.equal(links[4], '/DraBornCraft2D/');
+  const {files, build} = JSON.parse(read('DraBornCraft2D/manifest.json'));
+  assert.ok(files.length > 50);
+  assert.ok(read('DraBornCraft2D/index.html').toString().includes(`__BUILD="${build}"`));
+  for (const {p, h, s} of files) {
+    const data = read('DraBornCraft2D/' + p);
+    assert.equal(createHash('sha256').update(data).digest('hex'), h, p);
+    assert.equal(data.length, s, p);
+  }
+});

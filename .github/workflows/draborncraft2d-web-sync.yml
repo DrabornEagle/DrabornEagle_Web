@@ -1,0 +1,48 @@
+# DraBornCraft2D oyununun hazır web dosyalarını oyun deposunun "live" dalından kendi klasörüne kopyalar.
+# Oyunda yeni sürüm çıkınca www.draborneagle.com/DraBornCraft2D da güncellenir.
+name: DraBornCraft2D web sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 * * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: draborncraft2d-web-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Oyunun canlı sürümünü al
+        id: oyun
+        run: |
+          set -euo pipefail
+          URL=https://github.com/DrabornEagle/DraBornCraft2D.git
+          if ! git ls-remote --exit-code --heads "$URL" live >/dev/null; then echo 'live dalı henüz yok.'; exit 0; fi
+          git clone -q --depth 1 --branch live "$URL" "$RUNNER_TEMP/oyun"
+          echo 'var=1' >> "$GITHUB_OUTPUT"
+      - name: Doğrula, kopyala ve yayınla
+        if: steps.oyun.outputs.var == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          OYUN="$RUNNER_TEMP/oyun" node -e '
+            const fs=require("fs"),c=require("crypto"),d=process.env.OYUN+"/",m=JSON.parse(fs.readFileSync(d+"manifest.json","utf8"));
+            for(const f of m.files){const b=fs.readFileSync(d+f.p);if(b.length!==f.s||c.createHash("sha256").update(b).digest("hex")!==f.h)throw new Error(f.p+" yama listesiyle uyuşmuyor");}
+            if(!fs.readFileSync(d+"index.html","utf8").includes("rel=\"canonical\" href=\"https://www.draborneagle.com/DraBornCraft2D/\""))throw new Error("canonical adresi yanlış");
+            console.log("sürüm",m.version,m.build,m.files.length,"dosya doğrulandı")'
+          rsync -a --delete --exclude='/.git/' --exclude='/.nojekyll' "$RUNNER_TEMP/oyun/" DraBornCraft2D/
+          git add -A DraBornCraft2D
+          if git diff --cached --quiet; then echo 'Zaten güncel'; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "build(draborncraft2d): $(node -p "require('./DraBornCraft2D/manifest.json').build")"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run dkd_company_pages.yml --repo "$GITHUB_REPOSITORY" --ref main

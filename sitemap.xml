@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.draborneagle.com/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DogancanKartal/</loc>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornGames/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornGames/LastMile/</loc>
@@ -59,6 +59,10 @@
   <url>
     <loc>https://www.draborneagle.com/DraBornGames/DraBornLands/</loc>
     <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://www.draborneagle.com/DraBornCraft2D/</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://www.draborneagle.com/DraBornCraft2D-Pixel/</loc>

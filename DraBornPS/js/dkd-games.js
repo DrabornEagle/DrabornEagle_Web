@@ -23,13 +23,20 @@ DKD.catalog.unshift(
     tag: 'Platformer', subtitle: 'Gökyüzü Macerası', multiplayer: true,
     description: 'Gökyüzü adalarında arkadaşlarınla yarış, kristalleri topla ve Ay Canavarı’ndan kaç.',
     price: 0, size: 0, accent: '#ffc679', installed: true, external: true, externalUrl: '/DraBornGames/DraBornPlatform/'
+  },
+  {
+    id: 'draborncraft2d', title: 'DraBornCraft2D', art: 'craft2d',
+    tag: 'Survival', subtitle: 'Dünyayı katla.', multiplayer: true,
+    description: '2D ile 2.5D arasında katlanan dünyada evini kur, arkadaşlarınla sekiz dev koruyucuyu yen ve Gökyutan’ı durdur.',
+    price: 0, size: 0, accent: '#ffb347', installed: true, external: true, externalUrl: '/DraBornCraft2D/'
   }
 );
 DKD.artMap.survival = 'assets/wallpapers/dkd-survival-v073.webp';
 DKD.artMap.run = 'assets/wallpapers/dkd-run.webp';
 DKD.artMap.runner = 'assets/wallpapers/dkd-runner.webp';
 DKD.artMap.platform = '/DraBornGames/DraBornPlatform/art/islands.webp';
-DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'last-mile', 'shift-error'];
+DKD.artMap.craft2d = 'assets/wallpapers/dkd-craft2d.webp';
+DKD.featuredGames = ['drabornsurvival', 'drabornrun', 'drabornrunner', 'drabornplatform', 'draborncraft2d', 'last-mile', 'shift-error'];
 DKD.byFeatured = (first, second) => {
   const rank = game => {
     const position = DKD.featuredGames.indexOf(game.id || game);
