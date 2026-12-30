@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#122343">
+<title>DraBornLand • Gök Adaları | DrabornEagle</title>
+<meta name="description" content="Dört uçan ada, bir kale ve Ay Canavarı. DraBornLand haritasını tarayıcıda tek başına keşfet ya da Roblox’ta aç.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23142843' d='M1 8L16 0 31 8V24L16 32 1 24Z'/%3E%3Cpath fill='%2350edd7' d='M3 9L16 2 29 9 16 16Z'/%3E%3Cpath fill='%2311a5b1' d='M3 11L15 18V29L3 22Z'/%3E%3Cpath fill='%230578ad' d='M17 18L29 11V22L17 29Z'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://www.draborneagle.com/DraBornLand-Roblox/">
+<script>if(location.pathname.endsWith('/DraBornLand-Roblox')){const base=document.createElement('base');base.href=location.pathname+'/';document.head.append(base)}</script>
+<link rel="stylesheet" href="./ui.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="ico-cube" viewBox="0 0 32 32"><path fill="#8affda" d="M2 8 16 1l14 7-14 7z"/><path fill="#21cbb3" d="M2 11l13 6.5V31L2 24z"/><path fill="#1597b2" d="m17 17.5 13-6.5v13l-13 7z"/></symbol>
+<symbol id="ico-play" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3.2a1.6 1.6 0 0 1 2.45-1.3l14 8.8a1.53 1.53 0 0 1 0 2.6l-14 8.8A1.6 1.6 0 0 1 5 20.8Z"/></symbol>
+<symbol id="ico-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="ico-audio" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="M15 8q5 4 0 8m3-11q8 7 0 14" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ico-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="m16 9 6 6m-6 0 6-6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="ico-full" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+<symbol id="ico-back" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+<symbol id="ico-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+<symbol id="ico-up" viewBox="0 0 24 24"><path d="m4 13 8-8 8 8m-8-7v14" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+<symbol id="ico-heart" viewBox="0 0 22 20"><path d="M2 2h7v2h4V2h7v2h2v7h-3v3h-3v3h-3v3H9v-3H6v-3H3v-3H0V4h2z" fill="#ff6379"/><path fill="#ffbcc2" d="M3 4h5v2H5v2H3z"/></symbol>
+</svg>
+<canvas id="scene" aria-label="DraBornLand üç boyutlu oyun alanı"></canvas>
+<main id="menu">
+  <header>
+    <div class="brand"><svg><use href="#ico-cube"/></svg><span>WEB ÖNİZLEMESİ<small>Tek oyunculu</small></span></div>
+    <div class="options">
+      <button class="circle" id="sound" aria-label="Ses efektleri" aria-pressed="true"><svg><use href="#ico-audio"/></svg></button>
+      <button class="circle" id="full" aria-label="Tam ekran"><svg><use href="#ico-full"/></svg></button>
+    </div>
+  </header>
+  <div class="landing">
+    <div class="logo"><h1 id="title" aria-label="DraBornLand">DraBornLand</h1>
+      <div class="strap"><i></i>GÖK ADALARI<i></i></div></div>
+    <div class="buttons">
+      <button id="start" class="cta" disabled><svg><use href="#ico-play"/></svg><span>Hazırlanıyor…</span></button>
+      <a class="cta ghost" id="roblox" href="https://www.roblox.com/games/123375702156225" target="_blank" rel="noopener"><svg><use href="#ico-out"/></svg>Roblox’ta aç</a>
+      <button id="how" class="text-btn"><b>?</b>Nasıl oynanır?</button>
+      <p id="error" role="alert" hidden></p>
+    </div>
+  </div>
+  <footer><span>DRABORNEAGLE</span><span>v0.1.0</span></footer>
+</main>
+<section id="hud" hidden>
+  <div id="look"></div><div id="red"></div>
+  <div class="vitals card"><div class="row"><strong id="level">SV. 1</strong><span><svg><use href="#ico-heart"/></svg><span id="health">100</span></span></div><div class="bar"><i id="hp"></i></div><div class="bar thin"><i id="xp"></i></div></div>
+  <div class="clock card" id="clock"></div>
+  <div id="boss" class="card" hidden><span>AY CANAVARI</span><div class="bar"><i id="bossFill"></i></div></div>
+  <div class="quest card"><span id="step"></span><strong id="task"></strong><div class="bar thin"><i id="advance"></i></div></div>
+  <div class="utility"><button id="bag">Üret <kbd>E</kbd></button><button id="pause" aria-label="Duraklat"><svg><use href="#ico-pause"/></svg></button></div>
+  <div class="aim"><i></i><div id="mineBar" hidden><b></b></div></div>
+  <div id="note" role="status" hidden></div>
+  <div id="arm"></div><div id="hotbar"></div>
+  <div id="stick" class="mobile"><i></i></div>
+  <button id="jump" class="mobile" aria-label="Zıpla"><svg><use href="#ico-up"/></svg></button>
+  <button id="use" class="mobile">Kaz</button>
+  <button id="blast" hidden>Ay ışını <kbd>Q</kbd></button>
+  <div id="desktopTip">WASD · Yürü &nbsp; 1–6 · Seç &nbsp; Sol tık · Kullan &nbsp; Esc · Menü</div>
+</section>
+<div id="shade" hidden>
+  <section id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading">
+    <div class="row"><h2 id="heading">Üretim</h2><button class="circle" id="close" aria-label="Kapat">×</button></div>
+    <div id="help" hidden>
+      <p><b>01 &nbsp; Kaynak topla</b>Ortadaki artıyı bir ağacın gövdesine getir. Kazma seçiliyken basılı tut. Gri taşlardan taş, turkuaz damarlardan kristal çıkar.</p>
+      <p><b>02 &nbsp; İnşa et</b>Alttan blok seç ve bir yüzeye bak. Kale yolu korumalı, yolun iki yanına inşa edebilirsin. Kalenin turkuaz kapısı Buz Adası’na çıkar.</p>
+      <p><b>03 &nbsp; Geceye hazırlan</b>Üretimden Ay kılıcını al. Kırmızı hedeflerden kaç, yaklaşan gölgeleri kılıçla vur ve Ay ışınını kullan.</p>
+      <p id="controls"></p>
+      <small>Web kaydın bu cihazda saklanır. Roblox sürümü ayrı çalışır. Özel oyuna erişim için oluşturucu hesabı gerekir.</small>
+    </div>
+    <div id="craft" hidden><div id="stock"></div><div id="recipes"></div></div>
+    <div id="pauseMenu" hidden>
+      <button id="resume" class="cta">Devam et</button><button id="night">Geceyi dene</button><button id="return">Üsse dön</button>
+      <button id="guide">Nasıl oynanır?</button><button id="menuBack">Ana menü</button>
+      <span id="saveStatus"></span>
+    </div>
+  </section>
+</div>
+<noscript>DraBornLand için JavaScript’i etkinleştir.</noscript>
+<script type="module" src="./play.js"></script>
+</body></html>
