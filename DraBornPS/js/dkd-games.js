@@ -33,7 +33,7 @@ DKD.catalog.unshift(
   {
     id: 'draborncraft-pixel', title: 'DraBornCraft Pixel', art: 'craftpixel3',
     tag: 'Survival', subtitle: 'Üç boyut, tek dünya.', multiplayer: true,
-    description: 'Aynı dünyayı 2D, 2.5D ve 3D olarak oyna. Arkadaşına katıl, sekiz dev muhafızla dövüş ve Dünya Yutan Umbrax’ı durdur.',
+    description: 'Aynı dünyayı 2D, 2.5D ve 3D olarak oyna. Arkadaşına katıl, on bir dev bossla dövüş ve Dünya Yutan Umbrax’ı durdur.',
     price: 0, size: 0, accent: '#ff9f3a', installed: true, external: true, externalUrl: '/DraBornCraft-Pixel/'
   }
 );

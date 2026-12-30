@@ -4,7 +4,7 @@ Son güncelleme: 2026-12-30
 
 ## Durum
 
-- DraBornCraft Pixel v0.1 `/DraBornCraft-Pixel/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft-Pixel` deposu, burada elle düzenlenmez.
+- DraBornCraft Pixel `/DraBornCraft-Pixel/` klasöründe, son yayın v0.2 (11 boss). Sürümü oyun deposundan eşitleme getirir. Kaynağı `DrabornEagle/DraBornCraft-Pixel` deposu, burada elle düzenlenmez.
 - `draborncraft-pixel-web-sync.yml` oyun deposunun son GitHub yayınını indirir, SHA-256 ile doğrular ve klasörü yeniler (15 dakikada bir, ya da elle). Yayın yokken hiçbir şeye dokunmaz. İlk yayın oyun deposunda Actions, "Yayın", "Run workflow" ile açılır.
 - DraBornPS ve DraBornGames sıralamasında altıncı oyun DraBornCraft Pixel. Kapağı kendi klasöründeki `art/umbrax.webp`.
 - DraBornCraft2D v0.1 `/DraBornCraft2D/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft2D` deposu, burada elle düzenlenmez.
