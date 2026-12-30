@@ -356,3 +356,12 @@ body.dkd-mobile-ui #screen .project-tile .tile-label{display:none}
   }
   .dkd-front[data-game="draborncraft2d"] .dkd-scene img{object-position:83% top}
 }
+
+html,html:fullscreen,html::backdrop{background-color:var(--dkd-space);color-scheme:dark}
+body.dkd-mobile-ui #system-footer{background-color:var(--dkd-space)}
+.dkd-tools .dkd-mobile-fullscreen{display:none}
+@media(max-width:900px){
+  .dkd-tools .dkd-mobile-fullscreen{display:flex}
+  .dkd-mobile-fullscreen[aria-pressed="true"]{color:var(--dkd-ice);background:#94deff20}
+  .dkd-tools:has(.dkd-mobile-fullscreen){gap:.15em}
+}
