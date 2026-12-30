@@ -5,9 +5,10 @@ Son güncelleme: 2026-12-30
 ## Durum
 
 - DraBornCraft2D v0.1 `/DraBornCraft2D/` klasöründe. Kaynağı `DrabornEagle/DraBornCraft2D` deposu, burada elle düzenlenmez.
-- `draborncraft2d-web-sync.yml` oyun deposunun `live` dalını kopyalar (her saatin 41. dakikası, ya da elle). `live` dalı oluşana kadar hiçbir şey yapmadan biter.
+- `draborncraft2d-web-sync.yml` oyun deposunun `live` dalını kopyalar (her saatin 41. dakikası, ya da elle). `live` dalı 2026-12-30'da oluştu.
 - DraBornPS ve DraBornGames sıralamasında beşinci oyun DraBornCraft2D. Kapağı `DraBornPS/assets/wallpapers/dkd-craft2d.webp`.
 - `assetlinks.json` içine `com.draborneagle.craft2d` kaydı eklendi.
+- DraBornGames'teki DraBornCraft kartının kapağı `DraBornPS/assets/wallpapers/dkd-craft-pixel.webp`, kart Pixel oyununa yönlenir.
 - `DraBornCraft2D-Pixel` ayrı bir oyundur, bu işte dokunulmadı.
 
 - Run, Runner ve Platform artık DraBornGames altında. Run eşitlemesi DraBornGames/DraBornRun/dist içinden yapılır. Bilgi sayfaları ve ortak dosyalar eşitleme dışında tutulur.
@@ -22,7 +23,6 @@ Son güncelleme: 2026-12-30
 
 ## Sırada
 
-- DraBornGames'teki eski DraBornCraft kartının kapağı (`DraBornGames/DraBornCraft/kapak.jpg`) klasörle birlikte silinmiş, kart görselsiz görünüyor. Kartı kaldır ya da yeni kapak koy.
 - DraBornCraft2D Google Play'e yüklenirse Play imza anahtarının SHA-256 özetini `assetlinks.json` kaydına ekle.
 
 - Google Play'e ilk yüklemeden sonra Play uygulama imzalama anahtarının SHA-256 özetini `.well-known/assetlinks.json` içindeki `com.draborneagle.run` kaydına ekle (eskisini silmeden).
