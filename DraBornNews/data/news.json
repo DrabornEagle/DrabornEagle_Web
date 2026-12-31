@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-30T19:17:40.624296Z",
+  "generatedAt": "2026-12-31T00:35:53.466870Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "3f8ba000f8605a065f",
+      "title": "Belkin'in yarı katı hal bataryalı powerbank'i üç kat uzun ömür vadediyor",
+      "summary": "Belkin'in 10.000 mAh kapasiteli yeni powerbank modeli UltraCharge Pro Power Bank 10K, yarı katı hal batarya teknolojisiyle geleneksel powerbank'lerden ayrılıyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/belkin-yari-kati-hal-bataryali-powerbank-modelini-satisa-sundu--214865",
+      "publishedAt": "2026-12-30T20:45:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214865/1200x675belkin-yari-kati-hal-bataryali-powerbank-modelini-satisa-sundu.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "39900e8b98ba001b00",
+      "title": "World Labs'ın yeni yapay zekâsı, haritaları 3D dünyalara dönüştürüyor",
+      "summary": "World Labs'ın geliştirdiği Martel, yapay zekâ ile sanal dünya oluşturma sürecine farklı bir yaklaşım getiriyor. Sistem, kullanıcıların belirlediği harita düzenini üç boyutlu bir ortama aktarabiliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor--214860",
+      "publishedAt": "2026-12-30T20:20:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214860/1200x675world-labs-in-yapay-zek-si-haritalari-3d-dunyalara-donusturuyor.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "61b09a78260570e359",
+      "title": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
+      "summary": "Oracle, OpenAI'ın özel tasarım yapay zeka çiplerini satın almak için 15,7 milyar dolara kadar kredi kullanacak. Şirketin bu çipleri OpenAI'a kiralaması bekleniyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+      "publishedAt": "2026-12-30T19:55:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214858/1200x675oracle-openai-in-yapay-zeka-ciplerini-satin-alacak.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "f919a11f5a93583596",
+      "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
+      "summary": "Elon Musk, Sam Altman ve Mark Zuckerberg'in de aralarında bulunduğu teknoloji devleri, yapay zekanın oluşturduğu riskler ve sektöre yönelik yeni düzenlemeler hakkında ABD Kongresi'nde ifade verecek.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856",
+      "publishedAt": "2026-12-30T19:30:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214856/1200x675musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "6e6a8b2ed38f59061e",
       "title": "Matematiğin \"büyük birleşik teorisini\" gizemli bir kişi çözdü: Levent Alpöge olabilir",
@@ -503,42 +551,6 @@
       "publishedAt": "2026-12-30T12:07:34Z",
       "category": "Teknoloji",
       "image": "https://imgrosetta.webtekno.com/file/700574/700574-640xauto.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "df9205e414d28670e1",
-      "title": "Öğrenciler için tablet seçerken nelere dikkat edilmeli? Lenovo Idea Tab Pro Gen 2 neler sunuyor?",
-      "summary": "PDF okuma, not alma, ödev hazırlama ve araştırma gibi öğrenci ihtiyaçlarına yönelik Lenovo Idea Tab Pro Gen 2; 13 inç 3.5K ekran, yapay zeka özellikleri, kalem ve klavye desteği ile öne çıkıyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/lenovo-idea-tab-pro-gen-2-neler-sunuyor--213763",
-      "publishedAt": "2026-12-30T11:37:48Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/213763/1200x675lenovo-idea-tab-pro-gen-2-neler-sunuyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "99364dd6c6d0be4c2c",
-      "title": "Yurt dışından getirilen telefonlardan 2027’de alınacak TRT bandrol ücreti belli oldu",
-      "summary": "Yurt dışından getirilen cep telefonları için 2027 yılında alınacak TRT bandrol ücreti belli oldu. 20 euro olarak uygulanan ücrette yeni yılda herhangi bir artış yapılmadı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/yurt-disi-telefonlarin-2027-trt-bandrol-ucreti-aciklandi--214846",
-      "publishedAt": "2026-12-30T11:29:39Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214846/1200x675yurt-disi-telefonlarin-2027-trt-bandrol-ucreti-aciklandi.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "22d5890dac70a8382a",
-      "title": "Honor 800'ün tasarımı ve kamera özellikleri sızdırıldı",
-      "summary": "Honor 800 serisinin yeni üyesine ait tasarım görseli ve teknik özellikler ortaya çıktı. Modelin üçlü 200 MP kamera, Snapdragon 8 Elite işlemci ve geniş ekranla gelmesi bekleniyor.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/honor-800-un-tasarimi-ve-kamera-ozellikleri-sizdirildi--214840",
-      "publishedAt": "2026-12-30T11:09:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214840/1200x675honor-800-un-tasarimi-ve-kamera-ozellikleri-sizdirildi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1187,18 +1199,6 @@
       "publishedAt": "2026-12-09T14:00:00Z",
       "category": "Teknoloji",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
-      "language": "en",
-      "editorial": false
-    },
-    {
-      "id": "a17d48707c4f266df6",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "summary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "source": "Cloudflare Blog",
-      "sourceUrl": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "publishedAt": "2026-12-09T14:00:00Z",
-      "category": "Teknoloji",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png",
       "language": "en",
       "editorial": false
     }
