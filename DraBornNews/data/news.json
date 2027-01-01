@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2027-01-01T18:06:57.388120Z",
+  "generatedAt": "2027-01-01T23:29:02.105883Z",
   "sourceCount": 7,
   "items": [
+    {
+      "id": "e01882fc9578cbd522",
+      "title": "MSI 300Hz oyuncu dizüstü modelini duyurdu",
+      "summary": "MSI Katana 18 HX A14W oyuncu dizüstü bilgisayarı 300Hz seviyesine ulaşan tazeleme hızı, ekran kartında 115W pik güç, 80Wh kapasiteli batarya gibi özelliklerle geliyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/msi-katana-18-hx-a14w-tanitildi-iste-ozellikleri-ve-fiyati--214925",
+      "publishedAt": "2027-01-01T20:59:00Z",
+      "category": "Oyun",
+      "image": "https://www.donanimhaber.com/images/images/haber/214925/1200x675msi-katana-18-hx-a14w-tanitildi-iste-ozellikleri-ve-fiyati.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "caa46662bc2bc024a9",
+      "title": "Avengers: Doomsday 4K versiyonuyla internete sızdı",
+      "summary": "Marvel yeni bir sızıntıyla sarsıldı. Daha iki hafta önce vizyona giren ve sinemalara hâlâ seyirci çekmeye devam eden Avengers: Doomsday, vizyona girdikten sadece iki hafta sonra internete sızdı.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/avengers-doomsday-4k-versiyonuyla-internete-sizdi--214928",
+      "publishedAt": "2027-01-01T19:30:00Z",
+      "category": "Teknoloji",
+      "image": "https://www.donanimhaber.com/images/images/haber/214928/1200x675avengers-doomsday-4k-versiyonuyla-internete-sizdi.jpg",
+      "language": "tr",
+      "editorial": false
+    },
+    {
+      "id": "6d28aebfe36122ba04",
+      "title": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
+      "summary": "Önce Chuwi markası şimdi de Geekom markası yerel olarak büyük dil modeli çalıştırmak isteyenler için 192GB RAM bellekli mini iş istasyonları geliştiriyor.",
+      "source": "DonanımHaber",
+      "sourceUrl": "https://www.donanimhaber.com/yapay-zek-bilgisayarlarin-artis--214914",
+      "publishedAt": "2027-01-01T18:30:00Z",
+      "category": "Yapay Zeka",
+      "image": "https://www.donanimhaber.com/images/images/haber/214914/1200x675yapay-zek-bilgisayarlarin-artis.jpg",
+      "language": "tr",
+      "editorial": false
+    },
     {
       "id": "94acb46109a4d7aa44",
       "title": "Halılı evler için robot süpürge seçimi: Emiş, fırça ve halı algılama neden önemli?",
@@ -263,54 +299,6 @@
       "publishedAt": "2026-12-31T18:18:00Z",
       "category": "Teknoloji",
       "image": "https://www.donanimhaber.com/images/images/haber/214889/1200x675anthropic-in-bilimsel-kesifleri-patentlemesi-tepki-topluyor.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "155abd2b38133f002f",
-      "title": "Çinli otomobil üreticisi: İnsansı robotlar otomobillerden daha kârlı hale gelecek",
-      "summary": "XPeng CEO'su He Xiaopeng, insansı robotların 3-4 yıl içinde şirketin otomobil işinden daha fazla kâr getirebileceğini öngörüyor. Şirket, IRON robotunun seri üretimine Ocak’ta başlayacak.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/insansi-robotlar-otomobillerden-daha-karli-hale-gelecek--214894",
-      "publishedAt": "2026-12-31T17:54:00Z",
-      "category": "Mobil",
-      "image": "https://www.donanimhaber.com/images/images/haber/214894/1200x675insansi-robotlar-otomobillerden-daha-karli-hale-gelecek.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "e72359010139459459",
-      "title": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
-      "summary": "2027 yılında uygulanacak yeni vergi ve harç tarifesi Resmi Gazete'de yayımlandı. IMEI kayıt ücreti 69 bin TL'yi aşarken MTV, Özel İletişim Vergisi ve pasaport ücretleri de arttı.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
-      "publishedAt": "2026-12-31T17:32:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214911/1200x6752027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "d744e1eaff6c475858",
-      "title": "Epic Games CEO'su: \"Yapay zeka oyunlar için teknoloji olmaktan çıktı\"",
-      "summary": "Epic Games CEO'su Tim Sweeney, yapay zekânın oyun geliştirme için gerçek bir alternatife dönüştüğünü ve stüdyoların yeni teknolojilere uyum sağlamak için yalnızca birkaç ayı kaldığını söyledi.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif--214892",
-      "publishedAt": "2026-12-31T17:11:00Z",
-      "category": "Yapay Zeka",
-      "image": "https://www.donanimhaber.com/images/images/haber/214892/1200x675epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif.jpg",
-      "language": "tr",
-      "editorial": false
-    },
-    {
-      "id": "ce684b860f78e536fa",
-      "title": "Çin, Ay yüzeyi için yüksek hızlı manyetik levitasyonlu araç geliştirdi",
-      "summary": "Çinli mühendisler, Ay yüzeyinde 200 km/sa hıza ulaşması hedeflenen manyetik kaldırmalı bir araç geliştirdi. Laboratuvar test edilen sistem, gelecekte Ay üslerinde ulaşımı sağlayabilir.",
-      "source": "DonanımHaber",
-      "sourceUrl": "https://www.donanimhaber.com/cin-ay-icin-yuksek-hizli-manyetik-levitasyonlu-arac-gelistirdi--214885",
-      "publishedAt": "2026-12-31T16:50:00Z",
-      "category": "Teknoloji",
-      "image": "https://www.donanimhaber.com/images/images/haber/214885/1200x675cin-ay-icin-yuksek-hizli-manyetik-levitasyonlu-arac-gelistirdi.jpg",
       "language": "tr",
       "editorial": false
     },
@@ -1199,6 +1187,18 @@
       "publishedAt": "2026-12-09T20:27:24Z",
       "category": "Güvenlik",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "fa7e40b3a32c5d9abd",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "summary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
+      "source": "Cloudflare Blog",
+      "sourceUrl": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "publishedAt": "2026-12-09T14:00:00Z",
+      "category": "Teknoloji",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png",
       "language": "en",
       "editorial": false
     }
