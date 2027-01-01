@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T21:46:25.177997Z",
-  "sourceCount": 7,
+  "generatedAt": "2027-01-01T02:33:33.698190Z",
+  "sourceCount": 6,
   "items": [
     {
       "id": "fa300913a9783aa274",
@@ -651,18 +651,6 @@
       "editorial": false
     },
     {
-      "id": "07c93176c448719c3c",
-      "title": "How modern indie games are channeling the original PlayStation era",
-      "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky aesthetic to craft some unique, compelling, and sometimes wonderfully disturbing experiences. We spoke with several developers on how the PlayStation",
-      "source": "PlayStation Blog",
-      "sourceUrl": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "category": "Oyun",
-      "image": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg",
-      "language": "en",
-      "editorial": false
-    },
-    {
       "id": "bb655b0433d72ed23b",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
@@ -671,6 +659,18 @@
       "publishedAt": "2026-12-28T16:00:00Z",
       "category": "Teknoloji",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+      "language": "en",
+      "editorial": false
+    },
+    {
+      "id": "07c93176c448719c3c",
+      "title": "How modern indie games are channeling the original PlayStation era",
+      "summary": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we’ve come a long way since the 1990s, but since then we’ve seen a resurgence of that era’s chunky aesthetic to craft some unique, compelling, and sometimes wonderfully disturbing experiences. We spoke with several developers on how the PlayStation",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "category": "Oyun",
+      "image": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg",
       "language": "en",
       "editorial": false
     },
